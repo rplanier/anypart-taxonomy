@@ -14,7 +14,7 @@ import (
 
 // Version numbers the value reader; raise it when a change reads text differently, so installs
 // read their stored values again.
-const Version = 2
+const Version = 3
 
 // Unit is the base unit a value is measured in.
 type Unit string
@@ -109,6 +109,15 @@ func Parse(text string, opts Options) (Reading, error) {
 	rd := reader{sp: opts.Format.separators(), field: opts.Unit, bare: opts.BareExponent, symmetric: opts.Symmetric}
 	r, err := read(normalize(text), rd)
 	if err != nil {
+		// A value given in two units, as distributors write sizes ("0.100\" (2.54mm)"), reads by
+		// the first and, failing that, by the one in parentheses.
+		if m := twoUnits.FindStringSubmatch(normalize(text)); m != nil {
+			for _, part := range m[1:] {
+				if alt, aerr := read(part, rd); aerr == nil {
+					return alt, nil
+				}
+			}
+		}
 		return Reading{}, fmt.Errorf("value: %q: %w", text, err)
 	}
 	if !r.Plausible() && shouting(text) {
@@ -118,6 +127,9 @@ func Parse(text string, opts Options) (Reading, error) {
 	}
 	return r, nil
 }
+
+// twoUnits is a value followed by the same value in other units, in parentheses.
+var twoUnits = regexp.MustCompile(`^(.+?) ?\((.+)\)$`)
 
 // megaAsMilli finds an M prefix between a number and its unit.
 var megaAsMilli = regexp.MustCompile(`(\d\s*)M([A-ZΩ])`)
@@ -186,7 +198,16 @@ func read(s string, rd reader) (Reading, error) {
 		return Reading{Min: &lo, Typ: &typ, Max: &hi, Tolerance: &tol, Unit: either(t.unit, rd.field)}, nil
 	}
 	if left, right, ok := splitRange(s); ok {
-		return readRange(left, right, rd)
+		r, err := readRange(left, right, rd)
+		if err == nil {
+			return r, nil
+		}
+		// A hyphen inside a unit ("10 oz-in", "5 N-m") is no range.
+		if t, terr := readTerm(s, rd); terr == nil {
+			typ := t.number()
+			return Reading{Typ: &typ, Unit: either(t.unit, rd.field)}, nil
+		}
+		return Reading{}, err
 	}
 	t, err := readTerm(s, rd)
 	if err != nil {

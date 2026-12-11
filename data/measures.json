@@ -1,115 +1,1771 @@
 {
   "prefix_symbols": [
-    { "text": "p", "exp": -12 },
-    { "text": "n", "exp": -9 },
-    { "text": "u", "exp": -6 },
-    { "text": "µ", "exp": -6 },
-    { "text": "m", "exp": -3, "exact_case": true },
-    { "text": "k", "exp": 3 },
-    { "text": "M", "exp": 6, "exact_case": true },
-    { "text": "g", "exp": 9 }
+    {
+      "text": "p",
+      "exp": -12
+    },
+    {
+      "text": "n",
+      "exp": -9
+    },
+    {
+      "text": "u",
+      "exp": -6
+    },
+    {
+      "text": "µ",
+      "exp": -6
+    },
+    {
+      "text": "m",
+      "exp": -3,
+      "exact_case": true
+    },
+    {
+      "text": "k",
+      "exp": 3
+    },
+    {
+      "text": "M",
+      "exp": 6,
+      "exact_case": true
+    },
+    {
+      "text": "g",
+      "exp": 9
+    }
   ],
   "prefix_words": [
-    { "text": "pico", "exp": -12 },
-    { "text": "nano", "exp": -9 },
-    { "text": "micro", "exp": -6 },
-    { "text": "milli", "exp": -3 },
-    { "text": "kilo", "exp": 3 },
-    { "text": "meg", "exp": 6 },
-    { "text": "mega", "exp": 6 },
-    { "text": "giga", "exp": 9 }
+    {
+      "text": "pico",
+      "exp": -12
+    },
+    {
+      "text": "nano",
+      "exp": -9
+    },
+    {
+      "text": "micro",
+      "exp": -6
+    },
+    {
+      "text": "milli",
+      "exp": -3
+    },
+    {
+      "text": "kilo",
+      "exp": 3
+    },
+    {
+      "text": "meg",
+      "exp": 6
+    },
+    {
+      "text": "mega",
+      "exp": 6
+    },
+    {
+      "text": "giga",
+      "exp": 9
+    }
   ],
   "display_prefixes": [
-    { "exp": -12, "symbol": "p" },
-    { "exp": -9, "symbol": "n" },
-    { "exp": -6, "symbol": "µ" },
-    { "exp": -3, "symbol": "m" },
-    { "exp": 0, "symbol": "" },
-    { "exp": 3, "symbol": "k" },
-    { "exp": 6, "symbol": "M" },
-    { "exp": 9, "symbol": "G" }
+    {
+      "exp": -12,
+      "symbol": "p"
+    },
+    {
+      "exp": -9,
+      "symbol": "n"
+    },
+    {
+      "exp": -6,
+      "symbol": "µ"
+    },
+    {
+      "exp": -3,
+      "symbol": "m"
+    },
+    {
+      "exp": 0,
+      "symbol": ""
+    },
+    {
+      "exp": 3,
+      "symbol": "k"
+    },
+    {
+      "exp": 6,
+      "symbol": "M"
+    },
+    {
+      "exp": 9,
+      "symbol": "G"
+    }
   ],
   "measures": [
     {
-      "key": "resistance", "label": "Resistance", "base": "ohm", "symbol": "Ω", "display_exponents": [-3, 0, 3, 6, 9],
+      "key": "resistance",
+      "label": "Resistance",
+      "base": "ohm",
+      "symbol": "Ω",
+      "display_exponents": [
+        -3,
+        0,
+        3,
+        6,
+        9
+      ],
       "units": [
         {
-          "key": "ohm", "label": "Ohms", "symbol": "Ω", "si_prefixes": true,
-          "symbols": ["Ω"], "words": ["ohm", "ohms"],
+          "key": "ohm",
+          "label": "Ohms",
+          "symbol": "Ω",
+          "si_prefixes": true,
+          "symbols": [
+            "Ω"
+          ],
+          "words": [
+            "ohm",
+            "ohms"
+          ],
           "spellings": [
-            { "texts": ["r"], "factor": "1", "before_prefixes": true },
-            { "texts": ["kilohm", "kilohms"], "factor": "1000" },
-            { "texts": ["gigohm", "gigohms"], "factor": "1000000000" }
+            {
+              "texts": [
+                "r"
+              ],
+              "factor": "1",
+              "before_prefixes": true
+            },
+            {
+              "texts": [
+                "kilohm",
+                "kilohms"
+              ],
+              "factor": "1000"
+            },
+            {
+              "texts": [
+                "gigohm",
+                "gigohms"
+              ],
+              "factor": "1000000000"
+            }
           ]
         }
       ]
     },
     {
-      "key": "capacitance", "label": "Capacitance", "base": "farad", "symbol": "F", "display_exponents": [-12, -9, -6, 0],
-      "units": [{ "key": "farad", "label": "Farads", "symbol": "F", "si_prefixes": true, "symbols": ["f"], "words": ["farad", "farads"] }]
-    },
-    {
-      "key": "inductance", "label": "Inductance", "base": "henry", "symbol": "H", "display_exponents": [-9, -6, -3, 0],
-      "units": [{ "key": "henry", "label": "Henries", "symbol": "H", "si_prefixes": true, "symbols": ["h"], "words": ["henry", "henries", "henrys"] }]
-    },
-    {
-      "key": "voltage", "label": "Voltage", "base": "volt", "symbol": "V", "display_exponents": [-3, 0, 3],
-      "units": [{ "key": "volt", "label": "Volts", "symbol": "V", "si_prefixes": true, "symbols": ["v"], "words": ["volt", "volts"] }]
-    },
-    {
-      "key": "current", "label": "Current", "base": "ampere", "symbol": "A", "display_exponents": [-3, 0, 3],
-      "units": [{ "key": "ampere", "label": "Amps", "symbol": "A", "si_prefixes": true, "symbols": ["a"], "words": ["amp", "amps", "ampere", "amperes"] }]
-    },
-    {
-      "key": "power", "label": "Power", "base": "watt", "symbol": "W", "display_exponents": [-3, 0, 3],
-      "units": [{ "key": "watt", "label": "Watts", "symbol": "W", "si_prefixes": true, "symbols": ["w"], "words": ["watt", "watts"] }]
-    },
-    {
-      "key": "frequency", "label": "Frequency", "base": "hertz", "symbol": "Hz", "display_exponents": [0, 3, 6, 9],
-      "units": [{ "key": "hertz", "label": "Hertz", "symbol": "Hz", "si_prefixes": true, "milli_reads_mega": true, "symbols": ["hz"], "words": ["hertz"] }]
-    },
-    {
-      "key": "length", "label": "Length", "base": "metre", "symbol": "m", "display_exponents": [-3, 0],
+      "key": "capacitance",
+      "label": "Capacitance",
+      "base": "farad",
+      "symbol": "F",
+      "display_exponents": [
+        -12,
+        -9,
+        -6,
+        0
+      ],
       "units": [
-        { "key": "metre", "label": "Metres", "symbol": "m", "words": ["m", "metre", "metres", "meter", "meters"] },
-        { "key": "millimetre", "label": "Millimetres", "symbol": "mm", "factor": "0.001", "words": ["mm", "millimetre", "millimetres", "millimeter", "millimeters"] },
-        { "key": "centimetre", "label": "Centimetres", "symbol": "cm", "factor": "0.01", "words": ["cm", "centimetre", "centimetres", "centimeter", "centimeters"] },
-        { "key": "inch", "label": "Inches", "symbol": "in", "factor": "0.0254", "words": ["in", "inch", "inches", "\""] },
-        { "key": "micrometre", "label": "Micrometres", "symbol": "µm", "factor": "0.000001", "words": ["µm", "um", "micrometre", "micrometres", "micrometer", "micrometers", "micron", "microns"] },
-        { "key": "mil", "label": "Mils", "symbol": "mil", "factor": "0.0000254", "words": ["mil", "mils", "thou"] },
-        { "key": "foot", "label": "Feet", "symbol": "ft", "factor": "0.3048", "words": ["ft", "foot", "feet"] }
+        {
+          "key": "farad",
+          "label": "Farads",
+          "symbol": "F",
+          "si_prefixes": true,
+          "symbols": [
+            "f"
+          ],
+          "words": [
+            "farad",
+            "farads"
+          ]
+        }
       ]
     },
     {
-      "key": "charge", "label": "Charge", "base": "ampere_hour", "symbol": "Ah", "display_exponents": [-3, 0],
-      "units": [{ "key": "ampere_hour", "label": "Amp Hours", "symbol": "Ah", "si_prefixes": true, "symbols": ["ah"], "words": ["amphour", "amphours", "amperehour", "amperehours"] }]
-    },
-    {
-      "key": "percent", "label": "Percent", "base": "percent", "symbol": "%", "display_exponents": [0],
-      "units": [{ "key": "percent", "label": "Percent", "symbol": "%", "words": ["%", "percent"] }]
-    },
-    {
-      "key": "temperature", "label": "Temperature", "base": "celsius", "symbol": "°C", "display_exponents": [0],
+      "key": "inductance",
+      "label": "Inductance",
+      "base": "henry",
+      "symbol": "H",
+      "display_exponents": [
+        -9,
+        -6,
+        -3,
+        0
+      ],
       "units": [
-        { "key": "celsius", "label": "Celsius", "symbol": "°C", "words": ["°c", "c", "celsius", "degc", "degreesc"] },
-        { "key": "fahrenheit", "label": "Fahrenheit", "symbol": "°F", "factor": "5/9", "offset": "-32", "words": ["°f", "f", "fahrenheit", "degf", "degreesf"] },
-        { "key": "kelvin", "label": "Kelvin", "symbol": "K", "offset": "-273.15", "words": ["k", "kelvin", "kelvins"] }
+        {
+          "key": "henry",
+          "label": "Henries",
+          "symbol": "H",
+          "si_prefixes": true,
+          "symbols": [
+            "h"
+          ],
+          "words": [
+            "henry",
+            "henries",
+            "henrys"
+          ]
+        }
       ]
     },
     {
-      "key": "temperature-difference", "label": "Temperature Difference", "base": "celsius_difference", "symbol": "°C", "display_exponents": [0],
+      "key": "voltage",
+      "label": "Voltage",
+      "base": "volt",
+      "symbol": "V",
+      "display_exponents": [
+        -3,
+        0,
+        3
+      ],
       "units": [
-        { "key": "celsius_difference", "label": "Celsius", "symbol": "°C", "words": ["°c", "c", "celsius", "degc", "degreesc"] },
-        { "key": "fahrenheit_difference", "label": "Fahrenheit", "symbol": "°F", "factor": "5/9", "words": ["°f", "f", "fahrenheit", "degf", "degreesf"] },
-        { "key": "kelvin_difference", "label": "Kelvin", "symbol": "K", "words": ["k", "kelvin", "kelvins"] }
+        {
+          "key": "volt",
+          "label": "Volts",
+          "symbol": "V",
+          "si_prefixes": true,
+          "symbols": [
+            "v",
+            "vdc",
+            "vac",
+            "vp-p",
+            "vpp",
+            "vpk",
+            "vrms",
+            "vac/dc",
+            "vdc/ac"
+          ],
+          "words": [
+            "volt",
+            "volts"
+          ]
+        }
       ]
     },
     {
-      "key": "mass", "label": "Mass", "base": "gram", "symbol": "g", "display_exponents": [-6, -3, 0, 3],
+      "key": "current",
+      "label": "Current",
+      "base": "ampere",
+      "symbol": "A",
+      "display_exponents": [
+        -3,
+        0,
+        3
+      ],
       "units": [
-        { "key": "gram", "label": "Grams", "symbol": "g", "si_prefixes": true, "symbols": ["g"], "words": ["gram", "grams", "gramme", "grammes"] },
-        { "key": "ounce", "label": "Ounces", "symbol": "oz", "factor": "28.349523125", "words": ["oz", "ounce", "ounces"] },
-        { "key": "pound", "label": "Pounds", "symbol": "lb", "factor": "453.59237", "words": ["lb", "lbs", "pound", "pounds"] }
+        {
+          "key": "ampere",
+          "label": "Amps",
+          "symbol": "A",
+          "si_prefixes": true,
+          "symbols": [
+            "a"
+          ],
+          "words": [
+            "amp",
+            "amps",
+            "ampere",
+            "amperes"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "power",
+      "label": "Power",
+      "base": "watt",
+      "symbol": "W",
+      "display_exponents": [
+        -3,
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "watt",
+          "label": "Watts",
+          "symbol": "W",
+          "si_prefixes": true,
+          "symbols": [
+            "w"
+          ],
+          "words": [
+            "watt",
+            "watts"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frequency",
+      "label": "Frequency",
+      "base": "hertz",
+      "symbol": "Hz",
+      "display_exponents": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "units": [
+        {
+          "key": "hertz",
+          "label": "Hertz",
+          "symbol": "Hz",
+          "si_prefixes": true,
+          "milli_reads_mega": true,
+          "symbols": [
+            "hz"
+          ],
+          "words": [
+            "hertz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "base": "metre",
+      "symbol": "m",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "metre",
+          "label": "Metres",
+          "symbol": "m",
+          "words": [
+            "m",
+            "metre",
+            "metres",
+            "meter",
+            "meters"
+          ]
+        },
+        {
+          "key": "millimetre",
+          "label": "Millimetres",
+          "symbol": "mm",
+          "factor": "0.001",
+          "words": [
+            "mm",
+            "millimetre",
+            "millimetres",
+            "millimeter",
+            "millimeters"
+          ]
+        },
+        {
+          "key": "centimetre",
+          "label": "Centimetres",
+          "symbol": "cm",
+          "factor": "0.01",
+          "words": [
+            "cm",
+            "centimetre",
+            "centimetres",
+            "centimeter",
+            "centimeters"
+          ]
+        },
+        {
+          "key": "inch",
+          "label": "Inches",
+          "symbol": "in",
+          "factor": "0.0254",
+          "words": [
+            "in",
+            "inch",
+            "inches",
+            "\""
+          ]
+        },
+        {
+          "key": "micrometre",
+          "label": "Micrometres",
+          "symbol": "µm",
+          "factor": "0.000001",
+          "words": [
+            "µm",
+            "um",
+            "micrometre",
+            "micrometres",
+            "micrometer",
+            "micrometers",
+            "micron",
+            "microns"
+          ]
+        },
+        {
+          "key": "mil",
+          "label": "Mils",
+          "symbol": "mil",
+          "factor": "0.0000254",
+          "words": [
+            "mil",
+            "mils",
+            "thou"
+          ]
+        },
+        {
+          "key": "foot",
+          "label": "Feet",
+          "symbol": "ft",
+          "factor": "0.3048",
+          "words": [
+            "ft",
+            "foot",
+            "feet"
+          ]
+        },
+        {
+          "key": "nanometre",
+          "label": "Nanometres",
+          "symbol": "nm",
+          "factor": "0.000000001",
+          "words": [
+            "nm",
+            "nanometre",
+            "nanometres",
+            "nanometer",
+            "nanometers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wavelength",
+      "label": "Wavelength",
+      "base": "wavelength_nanometre",
+      "symbol": "nm",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "wavelength_nanometre",
+          "label": "Nanometres",
+          "symbol": "nm",
+          "words": [
+            "nm",
+            "nanometre",
+            "nanometres",
+            "nanometer",
+            "nanometers"
+          ]
+        },
+        {
+          "key": "wavelength_micrometre",
+          "label": "Micrometres",
+          "symbol": "µm",
+          "factor": "1000",
+          "words": [
+            "µm",
+            "um",
+            "micron",
+            "microns"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "charge",
+      "label": "Charge",
+      "base": "ampere_hour",
+      "symbol": "Ah",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "ampere_hour",
+          "label": "Amp Hours",
+          "symbol": "Ah",
+          "si_prefixes": true,
+          "symbols": [
+            "ah"
+          ],
+          "words": [
+            "amphour",
+            "amphours",
+            "amperehour",
+            "amperehours"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "percent",
+      "label": "Percent",
+      "base": "percent",
+      "symbol": "%",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "percent",
+          "label": "Percent",
+          "symbol": "%",
+          "words": [
+            "%",
+            "percent"
+          ]
+        },
+        {
+          "key": "ppm",
+          "label": "Parts per Million",
+          "symbol": "ppm",
+          "factor": "0.0001",
+          "words": [
+            "ppm"
+          ]
+        },
+        {
+          "key": "ppb",
+          "label": "Parts per Billion",
+          "symbol": "ppb",
+          "factor": "0.0000001",
+          "words": [
+            "ppb"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "temperature",
+      "label": "Temperature",
+      "base": "celsius",
+      "symbol": "°C",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "celsius",
+          "label": "Celsius",
+          "symbol": "°C",
+          "words": [
+            "°c",
+            "c",
+            "celsius",
+            "degc",
+            "degreesc"
+          ]
+        },
+        {
+          "key": "fahrenheit",
+          "label": "Fahrenheit",
+          "symbol": "°F",
+          "factor": "5/9",
+          "offset": "-32",
+          "words": [
+            "°f",
+            "f",
+            "fahrenheit",
+            "degf",
+            "degreesf"
+          ]
+        },
+        {
+          "key": "kelvin",
+          "label": "Kelvin",
+          "symbol": "K",
+          "offset": "-273.15",
+          "words": [
+            "k",
+            "kelvin",
+            "kelvins"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "temperature-difference",
+      "label": "Temperature Difference",
+      "base": "celsius_difference",
+      "symbol": "°C",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "celsius_difference",
+          "label": "Celsius",
+          "symbol": "°C",
+          "words": [
+            "°c",
+            "c",
+            "celsius",
+            "degc",
+            "degreesc"
+          ]
+        },
+        {
+          "key": "fahrenheit_difference",
+          "label": "Fahrenheit",
+          "symbol": "°F",
+          "factor": "5/9",
+          "words": [
+            "°f",
+            "f",
+            "fahrenheit",
+            "degf",
+            "degreesf"
+          ]
+        },
+        {
+          "key": "kelvin_difference",
+          "label": "Kelvin",
+          "symbol": "K",
+          "words": [
+            "k",
+            "kelvin",
+            "kelvins"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mass",
+      "label": "Mass",
+      "base": "gram",
+      "symbol": "g",
+      "display_exponents": [
+        -6,
+        -3,
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "gram",
+          "label": "Grams",
+          "symbol": "g",
+          "si_prefixes": true,
+          "symbols": [
+            "g"
+          ],
+          "words": [
+            "gram",
+            "grams",
+            "gramme",
+            "grammes"
+          ]
+        },
+        {
+          "key": "ounce",
+          "label": "Ounces",
+          "symbol": "oz",
+          "factor": "28.349523125",
+          "words": [
+            "oz",
+            "ounce",
+            "ounces"
+          ]
+        },
+        {
+          "key": "pound",
+          "label": "Pounds",
+          "symbol": "lb",
+          "factor": "453.59237",
+          "words": [
+            "lb",
+            "lbs",
+            "pound",
+            "pounds"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "force",
+      "label": "Force",
+      "base": "newton",
+      "symbol": "N",
+      "display_exponents": [
+        -3,
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "newton",
+          "label": "Newtons",
+          "symbol": "N",
+          "words": [
+            "n",
+            "newton",
+            "newtons"
+          ]
+        },
+        {
+          "key": "millinewton",
+          "label": "Millinewtons",
+          "symbol": "mN",
+          "words": [
+            "mn",
+            "millinewton",
+            "millinewtons"
+          ],
+          "factor": "0.001"
+        },
+        {
+          "key": "kilonewton",
+          "label": "Kilonewtons",
+          "symbol": "kN",
+          "words": [
+            "kn",
+            "kilonewton",
+            "kilonewtons"
+          ],
+          "factor": "1000"
+        },
+        {
+          "key": "pound_force",
+          "label": "Pounds-Force",
+          "symbol": "lbf",
+          "words": [
+            "lbf",
+            "lbsf",
+            "pound-force",
+            "pounds-force"
+          ],
+          "factor": "4.4482216152605"
+        },
+        {
+          "key": "kilogram_force",
+          "label": "Kilograms-Force",
+          "symbol": "kgf",
+          "words": [
+            "kgf",
+            "kilogram-force",
+            "kilograms-force"
+          ],
+          "factor": "9.80665"
+        },
+        {
+          "key": "gram_force",
+          "label": "Grams-Force",
+          "symbol": "gf",
+          "words": [
+            "gf",
+            "gram-force",
+            "grams-force"
+          ],
+          "factor": "0.00980665"
+        },
+        {
+          "key": "ounce_force",
+          "label": "Ounces-Force",
+          "symbol": "ozf",
+          "words": [
+            "ozf",
+            "ounce-force",
+            "ounces-force"
+          ],
+          "factor": "0.27801385095378125"
+        }
+      ]
+    },
+    {
+      "key": "torque",
+      "label": "Torque",
+      "base": "newton_metre",
+      "symbol": "N·m",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "newton_metre",
+          "label": "Newton Metres",
+          "symbol": "N·m",
+          "words": [
+            "n·m",
+            "n-m",
+            "n.m",
+            "nm",
+            "newton-metre",
+            "newton-meter",
+            "newton-metres",
+            "newton-meters"
+          ]
+        },
+        {
+          "key": "millinewton_metre",
+          "label": "Millinewton Metres",
+          "symbol": "mN·m",
+          "words": [
+            "mn·m",
+            "mn-m",
+            "mn.m",
+            "mnm"
+          ],
+          "factor": "0.001"
+        },
+        {
+          "key": "newton_centimetre",
+          "label": "Newton Centimetres",
+          "symbol": "N·cm",
+          "words": [
+            "n·cm",
+            "n-cm",
+            "ncm"
+          ],
+          "factor": "0.01"
+        },
+        {
+          "key": "kilogram_force_centimetre",
+          "label": "Kilogram-Force Centimetres",
+          "symbol": "kgf·cm",
+          "words": [
+            "kgf·cm",
+            "kgf-cm",
+            "kgfcm",
+            "kg·cm",
+            "kg-cm",
+            "kgcm"
+          ],
+          "factor": "0.0980665"
+        },
+        {
+          "key": "ounce_inch",
+          "label": "Ounce-Inches",
+          "symbol": "oz·in",
+          "words": [
+            "oz·in",
+            "oz-in",
+            "ozin",
+            "oz.in",
+            "ozf-in",
+            "ozf·in"
+          ],
+          "factor": "0.00706155181422604375"
+        },
+        {
+          "key": "pound_inch",
+          "label": "Pound-Inches",
+          "symbol": "lb·in",
+          "words": [
+            "lb·in",
+            "lb-in",
+            "lbin",
+            "lbf-in",
+            "lbf·in",
+            "in-lb",
+            "in-lbs",
+            "in-lbf"
+          ],
+          "factor": "0.112984829027617"
+        },
+        {
+          "key": "pound_foot",
+          "label": "Pound-Feet",
+          "symbol": "lb·ft",
+          "words": [
+            "lb·ft",
+            "lb-ft",
+            "lbft",
+            "lbf-ft",
+            "ft-lb",
+            "ft-lbs",
+            "ft-lbf"
+          ],
+          "factor": "1.3558179483314004"
+        }
+      ]
+    },
+    {
+      "key": "rotational-speed",
+      "label": "Rotational Speed",
+      "base": "rpm",
+      "symbol": "RPM",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "rpm",
+          "label": "RPM",
+          "symbol": "RPM",
+          "words": [
+            "rpm",
+            "r/min",
+            "rev/min",
+            "revolutions per minute"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pressure",
+      "label": "Pressure",
+      "base": "pascal",
+      "symbol": "Pa",
+      "display_exponents": [
+        0,
+        3,
+        6
+      ],
+      "units": [
+        {
+          "key": "pascal",
+          "label": "Pascals",
+          "symbol": "Pa",
+          "words": [
+            "pa",
+            "pascal",
+            "pascals"
+          ]
+        },
+        {
+          "key": "kilopascal",
+          "label": "Kilopascals",
+          "symbol": "kPa",
+          "words": [
+            "kpa",
+            "kilopascal",
+            "kilopascals"
+          ],
+          "factor": "1000"
+        },
+        {
+          "key": "megapascal",
+          "label": "Megapascals",
+          "symbol": "MPa",
+          "words": [
+            "mpa",
+            "megapascal",
+            "megapascals"
+          ],
+          "factor": "1000000"
+        },
+        {
+          "key": "bar",
+          "label": "Bar",
+          "symbol": "bar",
+          "words": [
+            "bar",
+            "bars"
+          ],
+          "factor": "100000"
+        },
+        {
+          "key": "millibar",
+          "label": "Millibar",
+          "symbol": "mbar",
+          "words": [
+            "mbar",
+            "millibar",
+            "millibars"
+          ],
+          "factor": "100"
+        },
+        {
+          "key": "psi",
+          "label": "PSI",
+          "symbol": "psi",
+          "words": [
+            "psi",
+            "lb/in²",
+            "lbf/in²"
+          ],
+          "factor": "6894.757293168361"
+        },
+        {
+          "key": "inch_of_water",
+          "label": "Inches of Water",
+          "symbol": "inH₂O",
+          "factor": "249.08891",
+          "words": [
+            "inh2o",
+            "in h2o",
+            "inh₂o",
+            "\"h2o",
+            "inches of water"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "angle",
+      "label": "Angle",
+      "base": "degree",
+      "symbol": "°",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "degree",
+          "label": "Degrees",
+          "symbol": "°",
+          "words": [
+            "°",
+            "deg",
+            "degree",
+            "degrees"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "flow",
+      "label": "Flow",
+      "base": "litre_per_minute",
+      "symbol": "L/min",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "litre_per_minute",
+          "label": "Litres per Minute",
+          "symbol": "L/min",
+          "words": [
+            "l/min",
+            "lpm",
+            "litres per minute",
+            "liters per minute",
+            "litre/min",
+            "liter/min"
+          ]
+        },
+        {
+          "key": "millilitre_per_minute",
+          "label": "Millilitres per Minute",
+          "symbol": "mL/min",
+          "words": [
+            "ml/min",
+            "millilitres per minute",
+            "milliliters per minute"
+          ],
+          "factor": "0.001"
+        },
+        {
+          "key": "cubic_foot_per_minute",
+          "label": "Cubic Feet per Minute",
+          "symbol": "CFM",
+          "words": [
+            "cfm",
+            "ft³/min",
+            "ft3/min"
+          ],
+          "factor": "28.316846592"
+        },
+        {
+          "key": "cubic_metre_per_hour",
+          "label": "Cubic Metres per Hour",
+          "symbol": "m³/h",
+          "words": [
+            "m³/h",
+            "m3/h",
+            "m³/hr",
+            "m3/hr"
+          ],
+          "factor": "50/3"
+        },
+        {
+          "key": "gallon_per_minute",
+          "label": "Gallons per Minute",
+          "symbol": "GPM",
+          "factor": "3.785411784",
+          "words": [
+            "gpm",
+            "gal/min"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "base": "metre_per_second",
+      "symbol": "m/s",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "metre_per_second",
+          "label": "Metres per Second",
+          "symbol": "m/s",
+          "words": [
+            "m/s",
+            "mps"
+          ]
+        },
+        {
+          "key": "millimetre_per_second",
+          "label": "Millimetres per Second",
+          "symbol": "mm/s",
+          "words": [
+            "mm/s"
+          ],
+          "factor": "0.001"
+        },
+        {
+          "key": "inch_per_second",
+          "label": "Inches per Second",
+          "symbol": "in/s",
+          "words": [
+            "in/s",
+            "ips"
+          ],
+          "factor": "0.0254"
+        },
+        {
+          "key": "foot_per_minute",
+          "label": "Feet per Minute",
+          "symbol": "ft/min",
+          "words": [
+            "ft/min",
+            "fpm"
+          ],
+          "factor": "0.00508"
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "label": "Time",
+      "base": "second",
+      "symbol": "s",
+      "display_exponents": [
+        -12,
+        -9,
+        -6,
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "second",
+          "label": "Seconds",
+          "symbol": "s",
+          "si_prefixes": true,
+          "symbols": [
+            "s"
+          ],
+          "words": [
+            "sec",
+            "secs",
+            "second",
+            "seconds"
+          ]
+        },
+        {
+          "key": "minute",
+          "label": "Minutes",
+          "symbol": "min",
+          "factor": "60",
+          "words": [
+            "min",
+            "mins",
+            "minute",
+            "minutes"
+          ]
+        },
+        {
+          "key": "hour",
+          "label": "Hours",
+          "symbol": "h",
+          "factor": "3600",
+          "words": [
+            "h",
+            "hr",
+            "hrs",
+            "hour",
+            "hours"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decibel",
+      "label": "Decibels",
+      "base": "decibel",
+      "symbol": "dB",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel",
+          "label": "Decibels",
+          "symbol": "dB",
+          "words": [
+            "db",
+            "decibel",
+            "decibels"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decibel-milliwatt",
+      "label": "Power Level",
+      "base": "decibel_milliwatt",
+      "symbol": "dBm",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel_milliwatt",
+          "label": "dBm",
+          "symbol": "dBm",
+          "words": [
+            "dbm"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decibel-isotropic",
+      "label": "Antenna Gain",
+      "base": "decibel_isotropic",
+      "symbol": "dBi",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel_isotropic",
+          "label": "dBi",
+          "symbol": "dBi",
+          "words": [
+            "dbi"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decibel-carrier",
+      "label": "Carrier Level",
+      "base": "decibel_carrier",
+      "symbol": "dBc",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel_carrier",
+          "label": "dBc",
+          "symbol": "dBc",
+          "words": [
+            "dbc"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phase-noise",
+      "label": "Phase Noise",
+      "base": "decibel_carrier_per_hertz",
+      "symbol": "dBc/Hz",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel_carrier_per_hertz",
+          "label": "dBc/Hz",
+          "symbol": "dBc/Hz",
+          "words": [
+            "dbc/hz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sound-level",
+      "label": "Sound Level",
+      "base": "decibel_a",
+      "symbol": "dBA",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "decibel_a",
+          "label": "dBA",
+          "symbol": "dBA",
+          "words": [
+            "dba",
+            "db(a)",
+            "dbspl",
+            "db spl"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "luminous-intensity",
+      "label": "Luminous Intensity",
+      "base": "candela",
+      "symbol": "cd",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "candela",
+          "label": "Candela",
+          "symbol": "cd",
+          "si_prefixes": true,
+          "symbols": [
+            "cd"
+          ],
+          "words": [
+            "candela",
+            "candelas"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "luminous-flux",
+      "label": "Luminous Flux",
+      "base": "lumen",
+      "symbol": "lm",
+      "display_exponents": [
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "lumen",
+          "label": "Lumens",
+          "symbol": "lm",
+          "words": [
+            "lm",
+            "lumen",
+            "lumens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "luminous-efficacy",
+      "label": "Luminous Efficacy",
+      "base": "lumen_per_watt",
+      "symbol": "lm/W",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "lumen_per_watt",
+          "label": "Lumens per Watt",
+          "symbol": "lm/W",
+          "words": [
+            "lm/w",
+            "lumens per watt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "radiant-intensity",
+      "label": "Radiant Intensity",
+      "base": "watt_per_steradian",
+      "symbol": "W/sr",
+      "display_exponents": [
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "watt_per_steradian",
+          "label": "Watts per Steradian",
+          "symbol": "W/sr",
+          "words": [
+            "w/sr"
+          ]
+        },
+        {
+          "key": "milliwatt_per_steradian",
+          "label": "Milliwatts per Steradian",
+          "symbol": "mW/sr",
+          "factor": "0.001",
+          "words": [
+            "mw/sr"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "color-temperature",
+      "label": "Color Temperature",
+      "base": "color_kelvin",
+      "symbol": "K",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "color_kelvin",
+          "label": "Kelvin",
+          "symbol": "K",
+          "words": [
+            "k",
+            "kelvin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "data-rate",
+      "label": "Data Rate",
+      "base": "bit_per_second",
+      "symbol": "bps",
+      "display_exponents": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "units": [
+        {
+          "key": "bit_per_second",
+          "label": "Bits per Second",
+          "symbol": "bps",
+          "si_prefixes": true,
+          "symbols": [
+            "bps",
+            "b/s"
+          ],
+          "words": [
+            "bit/s",
+            "bits/s",
+            "baud",
+            "bd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "slew-rate",
+      "label": "Slew Rate",
+      "base": "volt_per_microsecond",
+      "symbol": "V/µs",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "volt_per_microsecond",
+          "label": "Volts per Microsecond",
+          "symbol": "V/µs",
+          "words": [
+            "v/µs",
+            "v/us"
+          ]
+        },
+        {
+          "key": "kilovolt_per_microsecond",
+          "label": "Kilovolts per Microsecond",
+          "symbol": "kV/µs",
+          "factor": "1000",
+          "words": [
+            "kv/µs",
+            "kv/us"
+          ]
+        },
+        {
+          "key": "volt_per_second",
+          "label": "Volts per Second",
+          "symbol": "V/s",
+          "factor": "0.000001",
+          "words": [
+            "v/s"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acceleration",
+      "label": "Acceleration",
+      "base": "standard_gravity",
+      "symbol": "g",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "standard_gravity",
+          "label": "Standard Gravity",
+          "symbol": "g",
+          "words": [
+            "g",
+            "gn",
+            "gravity"
+          ]
+        },
+        {
+          "key": "metre_per_second_squared",
+          "label": "Metres per Second Squared",
+          "symbol": "m/s²",
+          "factor": "100000/980665",
+          "words": [
+            "m/s²",
+            "m/s2",
+            "m/s^2"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "angular-rate",
+      "label": "Angular Rate",
+      "base": "degree_per_second",
+      "symbol": "°/s",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "degree_per_second",
+          "label": "Degrees per Second",
+          "symbol": "°/s",
+          "words": [
+            "°/s",
+            "dps",
+            "deg/s",
+            "°/sec"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "magnetic-flux-density",
+      "label": "Magnetic Flux Density",
+      "base": "tesla",
+      "symbol": "T",
+      "display_exponents": [
+        -6,
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "tesla",
+          "label": "Tesla",
+          "symbol": "T",
+          "si_prefixes": true,
+          "symbols": [
+            "t"
+          ],
+          "words": [
+            "tesla"
+          ]
+        },
+        {
+          "key": "gauss",
+          "label": "Gauss",
+          "symbol": "G",
+          "factor": "0.0001",
+          "words": [
+            "gauss",
+            "gs"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "label": "Energy",
+      "base": "joule",
+      "symbol": "J",
+      "display_exponents": [
+        -6,
+        -3,
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "joule",
+          "label": "Joules",
+          "symbol": "J",
+          "si_prefixes": true,
+          "symbols": [
+            "j"
+          ],
+          "words": [
+            "joule",
+            "joules"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "melting-integral",
+      "label": "Melting Integral",
+      "base": "ampere_squared_second",
+      "symbol": "A²s",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "ampere_squared_second",
+          "label": "Ampere Squared Seconds",
+          "symbol": "A²s",
+          "words": [
+            "a²s",
+            "a2s",
+            "a^2s",
+            "a²sec"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "magnetomotive-force",
+      "label": "Magnetomotive Force",
+      "base": "ampere_turn",
+      "symbol": "AT",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "ampere_turn",
+          "label": "Ampere-Turns",
+          "symbol": "AT",
+          "words": [
+            "at",
+            "ampere-turns",
+            "ampere turns"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thermal-resistance",
+      "label": "Thermal Resistance",
+      "base": "kelvin_per_watt",
+      "symbol": "°C/W",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "kelvin_per_watt",
+          "label": "Degrees per Watt",
+          "symbol": "°C/W",
+          "words": [
+            "°c/w",
+            "c/w",
+            "k/w"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thermal-conductivity",
+      "label": "Thermal Conductivity",
+      "base": "watt_per_metre_kelvin",
+      "symbol": "W/m·K",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "watt_per_metre_kelvin",
+          "label": "Watts per Metre Kelvin",
+          "symbol": "W/m·K",
+          "words": [
+            "w/m·k",
+            "w/mk",
+            "w/m-k",
+            "w/m*k",
+            "w/m.k"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spring-rate",
+      "label": "Spring Rate",
+      "base": "newton_per_millimetre",
+      "symbol": "N/mm",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "newton_per_millimetre",
+          "label": "Newtons per Millimetre",
+          "symbol": "N/mm",
+          "words": [
+            "n/mm"
+          ]
+        },
+        {
+          "key": "newton_per_metre",
+          "label": "Newtons per Metre",
+          "symbol": "N/m",
+          "factor": "0.001",
+          "words": [
+            "n/m"
+          ]
+        },
+        {
+          "key": "pound_per_inch",
+          "label": "Pounds per Inch",
+          "symbol": "lb/in",
+          "factor": "0.175126835246476",
+          "words": [
+            "lb/in",
+            "lbs/in",
+            "lbf/in"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "density",
+      "label": "Density",
+      "base": "gram_per_cubic_centimetre",
+      "symbol": "g/cm³",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "gram_per_cubic_centimetre",
+          "label": "Grams per Cubic Centimetre",
+          "symbol": "g/cm³",
+          "words": [
+            "g/cm³",
+            "g/cm3",
+            "g/cc"
+          ]
+        },
+        {
+          "key": "kilogram_per_cubic_metre",
+          "label": "Kilograms per Cubic Metre",
+          "symbol": "kg/m³",
+          "factor": "0.001",
+          "words": [
+            "kg/m³",
+            "kg/m3"
+          ]
+        }
       ]
     }
   ]

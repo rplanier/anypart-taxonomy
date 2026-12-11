@@ -267,7 +267,22 @@
     { "input": "1 lb", "unit": "gram", "typ": "453.59237", "read_unit": "gram", "readback": "453.59237 g" },
     { "input": "1 ft", "unit": "metre", "typ": "0.3048", "read_unit": "metre", "readback": "304.8 mm" },
     { "input": "10 mil", "unit": "metre", "typ": "0.000254", "read_unit": "metre", "readback": "0.254 mm" },
-    { "input": "250um", "unit": "metre", "typ": "0.00025", "read_unit": "metre", "readback": "0.25 mm" }
+    { "input": "250um", "unit": "metre", "typ": "0.00025", "read_unit": "metre", "readback": "0.25 mm" },
+    { "input": "0.100\" (2.54mm)", "unit": "metre", "typ": "0.00254", "read_unit": "metre", "readback": "2.54 mm" },
+    { "input": "1.00mm (0.039\")", "unit": "metre", "typ": "0.001", "read_unit": "metre", "readback": "1 mm" },
+    { "input": "0.100\" (2.54mm)", "unit": "ohm", "error": "not_a_value" },
+    { "input": "10 oz-in", "unit": "newton_metre", "typ": "0.0706155181422604375", "read_unit": "newton_metre", "readback": "70.6155181422604375 mN·m" },
+    { "input": "0.5 N-m", "unit": "newton_metre", "typ": "0.5", "read_unit": "newton_metre", "readback": "500 mN·m" },
+    { "input": "2 kgf", "unit": "newton", "typ": "19.6133", "read_unit": "newton", "readback": "19.6133 N" },
+    { "input": "5N", "unit": "newton", "typ": "5", "read_unit": "newton", "readback": "5 N" },
+    { "input": "1.50lbf (6.67N)", "unit": "newton", "typ": "6.67233242289075", "read_unit": "newton", "readback": "6.67233242289075 N" },
+    { "input": "100 psi", "unit": "pascal", "typ": "689475.7293168361", "read_unit": "pascal", "readback": "689.4757293168361 kPa" },
+    { "input": "3000 RPM", "unit": "rpm", "typ": "3000", "read_unit": "rpm", "readback": "3,000 RPM" },
+    { "input": "45°", "unit": "degree", "typ": "45", "read_unit": "degree", "readback": "45 °" },
+    { "input": "60 CFM", "unit": "litre_per_minute", "typ": "1699.01079552", "read_unit": "litre_per_minute", "readback": "1,699.01079552 L/min" },
+    { "input": "12 VDC", "unit": "volt", "typ": "12", "read_unit": "volt", "readback": "12 V" },
+    { "input": "10pA", "typ": "0.00000000001", "read_unit": "ampere", "readback": "0.00000001 mA" },
+    { "input": "-40~85°C", "unit": "celsius", "min": "-40", "max": "85", "read_unit": "celsius", "readback": "-40–85 °C" }
   ],
   "format": [
     { "number": "4700", "unit": "ohm", "want": "4.7 kΩ" },
