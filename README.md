@@ -1,0 +1,29 @@
+# AnyPart Taxonomy
+
+Shared building blocks for describing parts: measures and units, makers, and part-number rules.
+AnyPart and its catalog both use this module, so a value, maker or part number reads the same
+everywhere.
+
+## Contents
+
+- `data/measures.json`: measures (Resistance, Length, Temperature…), their units, spellings and
+  conversions to each measure's base unit.
+- `data/makers.json`: makers with their other spellings, former names and divisions, and Wikidata
+  items. A company bought by another stays a maker of its own.
+- `value`: reads and writes values such as `4k7`, `100nF`, `-40 to 85°C` or `1/4W 5%` as exact
+  decimals in the base unit, and converts between units.
+- `maker`: finds the maker a name stands for, however it is spelled.
+- `partnumber`: normalizes part numbers and groups packaging variants.
+
+`value/testdata/cases.json` holds the reading cases. Any reader of these values, in any language,
+should pass them.
+
+## Development
+
+```
+make check
+```
+
+## License
+
+Apache License 2.0. See `LICENSE` and `NOTICE`.

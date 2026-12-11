@@ -1,0 +1,116 @@
+{
+  "prefix_symbols": [
+    { "text": "p", "exp": -12 },
+    { "text": "n", "exp": -9 },
+    { "text": "u", "exp": -6 },
+    { "text": "µ", "exp": -6 },
+    { "text": "m", "exp": -3, "exact_case": true },
+    { "text": "k", "exp": 3 },
+    { "text": "M", "exp": 6, "exact_case": true },
+    { "text": "g", "exp": 9 }
+  ],
+  "prefix_words": [
+    { "text": "pico", "exp": -12 },
+    { "text": "nano", "exp": -9 },
+    { "text": "micro", "exp": -6 },
+    { "text": "milli", "exp": -3 },
+    { "text": "kilo", "exp": 3 },
+    { "text": "meg", "exp": 6 },
+    { "text": "mega", "exp": 6 },
+    { "text": "giga", "exp": 9 }
+  ],
+  "display_prefixes": [
+    { "exp": -12, "symbol": "p" },
+    { "exp": -9, "symbol": "n" },
+    { "exp": -6, "symbol": "µ" },
+    { "exp": -3, "symbol": "m" },
+    { "exp": 0, "symbol": "" },
+    { "exp": 3, "symbol": "k" },
+    { "exp": 6, "symbol": "M" },
+    { "exp": 9, "symbol": "G" }
+  ],
+  "measures": [
+    {
+      "key": "resistance", "label": "Resistance", "base": "ohm", "symbol": "Ω", "display_exponents": [-3, 0, 3, 6, 9],
+      "units": [
+        {
+          "key": "ohm", "label": "Ohms", "symbol": "Ω", "si_prefixes": true,
+          "symbols": ["Ω"], "words": ["ohm", "ohms"],
+          "spellings": [
+            { "texts": ["r"], "factor": "1", "before_prefixes": true },
+            { "texts": ["kilohm", "kilohms"], "factor": "1000" },
+            { "texts": ["gigohm", "gigohms"], "factor": "1000000000" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capacitance", "label": "Capacitance", "base": "farad", "symbol": "F", "display_exponents": [-12, -9, -6, 0],
+      "units": [{ "key": "farad", "label": "Farads", "symbol": "F", "si_prefixes": true, "symbols": ["f"], "words": ["farad", "farads"] }]
+    },
+    {
+      "key": "inductance", "label": "Inductance", "base": "henry", "symbol": "H", "display_exponents": [-9, -6, -3, 0],
+      "units": [{ "key": "henry", "label": "Henries", "symbol": "H", "si_prefixes": true, "symbols": ["h"], "words": ["henry", "henries", "henrys"] }]
+    },
+    {
+      "key": "voltage", "label": "Voltage", "base": "volt", "symbol": "V", "display_exponents": [-3, 0, 3],
+      "units": [{ "key": "volt", "label": "Volts", "symbol": "V", "si_prefixes": true, "symbols": ["v"], "words": ["volt", "volts"] }]
+    },
+    {
+      "key": "current", "label": "Current", "base": "ampere", "symbol": "A", "display_exponents": [-3, 0, 3],
+      "units": [{ "key": "ampere", "label": "Amps", "symbol": "A", "si_prefixes": true, "symbols": ["a"], "words": ["amp", "amps", "ampere", "amperes"] }]
+    },
+    {
+      "key": "power", "label": "Power", "base": "watt", "symbol": "W", "display_exponents": [-3, 0, 3],
+      "units": [{ "key": "watt", "label": "Watts", "symbol": "W", "si_prefixes": true, "symbols": ["w"], "words": ["watt", "watts"] }]
+    },
+    {
+      "key": "frequency", "label": "Frequency", "base": "hertz", "symbol": "Hz", "display_exponents": [0, 3, 6, 9],
+      "units": [{ "key": "hertz", "label": "Hertz", "symbol": "Hz", "si_prefixes": true, "milli_reads_mega": true, "symbols": ["hz"], "words": ["hertz"] }]
+    },
+    {
+      "key": "length", "label": "Length", "base": "metre", "symbol": "m", "display_exponents": [-3, 0],
+      "units": [
+        { "key": "metre", "label": "Metres", "symbol": "m", "words": ["m", "metre", "metres", "meter", "meters"] },
+        { "key": "millimetre", "label": "Millimetres", "symbol": "mm", "factor": "0.001", "words": ["mm", "millimetre", "millimetres", "millimeter", "millimeters"] },
+        { "key": "centimetre", "label": "Centimetres", "symbol": "cm", "factor": "0.01", "words": ["cm", "centimetre", "centimetres", "centimeter", "centimeters"] },
+        { "key": "inch", "label": "Inches", "symbol": "in", "factor": "0.0254", "words": ["in", "inch", "inches", "\""] },
+        { "key": "micrometre", "label": "Micrometres", "symbol": "µm", "factor": "0.000001", "words": ["µm", "um", "micrometre", "micrometres", "micrometer", "micrometers", "micron", "microns"] },
+        { "key": "mil", "label": "Mils", "symbol": "mil", "factor": "0.0000254", "words": ["mil", "mils", "thou"] },
+        { "key": "foot", "label": "Feet", "symbol": "ft", "factor": "0.3048", "words": ["ft", "foot", "feet"] }
+      ]
+    },
+    {
+      "key": "charge", "label": "Charge", "base": "ampere_hour", "symbol": "Ah", "display_exponents": [-3, 0],
+      "units": [{ "key": "ampere_hour", "label": "Amp Hours", "symbol": "Ah", "si_prefixes": true, "symbols": ["ah"], "words": ["amphour", "amphours", "amperehour", "amperehours"] }]
+    },
+    {
+      "key": "percent", "label": "Percent", "base": "percent", "symbol": "%", "display_exponents": [0],
+      "units": [{ "key": "percent", "label": "Percent", "symbol": "%", "words": ["%", "percent"] }]
+    },
+    {
+      "key": "temperature", "label": "Temperature", "base": "celsius", "symbol": "°C", "display_exponents": [0],
+      "units": [
+        { "key": "celsius", "label": "Celsius", "symbol": "°C", "words": ["°c", "c", "celsius", "degc", "degreesc"] },
+        { "key": "fahrenheit", "label": "Fahrenheit", "symbol": "°F", "factor": "5/9", "offset": "-32", "words": ["°f", "f", "fahrenheit", "degf", "degreesf"] },
+        { "key": "kelvin", "label": "Kelvin", "symbol": "K", "offset": "-273.15", "words": ["k", "kelvin", "kelvins"] }
+      ]
+    },
+    {
+      "key": "temperature-difference", "label": "Temperature Difference", "base": "celsius_difference", "symbol": "°C", "display_exponents": [0],
+      "units": [
+        { "key": "celsius_difference", "label": "Celsius", "symbol": "°C", "words": ["°c", "c", "celsius", "degc", "degreesc"] },
+        { "key": "fahrenheit_difference", "label": "Fahrenheit", "symbol": "°F", "factor": "5/9", "words": ["°f", "f", "fahrenheit", "degf", "degreesf"] },
+        { "key": "kelvin_difference", "label": "Kelvin", "symbol": "K", "words": ["k", "kelvin", "kelvins"] }
+      ]
+    },
+    {
+      "key": "mass", "label": "Mass", "base": "gram", "symbol": "g", "display_exponents": [-6, -3, 0, 3],
+      "units": [
+        { "key": "gram", "label": "Grams", "symbol": "g", "si_prefixes": true, "symbols": ["g"], "words": ["gram", "grams", "gramme", "grammes"] },
+        { "key": "ounce", "label": "Ounces", "symbol": "oz", "factor": "28.349523125", "words": ["oz", "ounce", "ounces"] },
+        { "key": "pound", "label": "Pounds", "symbol": "lb", "factor": "453.59237", "words": ["lb", "lbs", "pound", "pounds"] }
+      ]
+    }
+  ]
+}

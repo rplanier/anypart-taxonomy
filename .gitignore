@@ -1,0 +1,36 @@
+*.md
+*.mdx
+!/README.md
+/docs/
+
+# Agent tooling
+/.claude/
+/.cursor/
+/.codex/
+/.gemini/
+/.aider*
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# Local configuration and secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# Build output
+/bin/
+/dist/
+
+# Test artifacts
+coverage.out
+*.test
+*.prof
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

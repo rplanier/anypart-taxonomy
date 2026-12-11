@@ -1,0 +1,11 @@
+{
+  "packaging": [
+    { "after": ["-", "/", "#"], "tokens": ["TR", "T&R", "TRPBF", "PBF", "REEL", "REEL7", "REEL13", "RL", "RL7"] },
+    { "after": [","], "tokens": ["115", "118", "135", "215", "235", "315", "335"] }
+  ],
+  "series_packaging": [
+    { "prefix": "CRCW", "codes": ["ED", "EE"] }
+  ],
+  "company_words": ["inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "llc", "gmbh", "ag", "plc", "bv", "sa", "srl"],
+  "maker_filler_words": ["usa", "america", "americas", "international", "intl", "group", "holdings", "semiconductor", "semiconductors", "electronics", "electronic", "technology", "technologies", "industry", "industries", "division", "components", "products", "the", "of", "and"]
+}
