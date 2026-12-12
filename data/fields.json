@@ -409,7 +409,7 @@
     ] },
     { "key": "mounting", "label": "Mounting", "type": "choice", "values": [
       { "key": "surface-mount", "label": "Surface Mount", "aliases": ["smd", "smt", "surface-mount"] },
-      { "key": "through-hole", "label": "Through Hole", "aliases": ["tht", "pth", "through-hole"] },
+      { "key": "through-hole", "label": "Through Hole", "aliases": ["tht", "pth", "through-hole", "插件", "弯插", "dip", "sip"] },
       { "key": "panel", "label": "Panel Mount", "aliases": ["panel", "panel-mount"] },
       { "key": "chassis", "label": "Chassis Mount", "aliases": ["chassis"] },
       { "key": "din-rail", "label": "DIN Rail", "aliases": ["din", "din rail mount"] },
