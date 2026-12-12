@@ -18,6 +18,12 @@ everywhere.
 - `category`: loads the categories and fields into typed values and checks them: every link names
   a known field, narrowed values exist, composed fields name fields the category has, units belong
   to a measure, keys are unique, and renamed categories point at a category that exists.
+- `numfield`: reads and shows what is typed into a number field: its unit, the unit a bare number
+  means there, counts written with a word (40P, Four channels), and the wording a value was written in.
+- `composed`: computes a composed field from a template naming other fields, such as
+  `{thread-size}×{length}`.
+- `fieldmap`: maps a seller's category and parameters onto categories, fields and values by a
+  table of rules.
 - `maker`: finds the maker a name stands for, however it is spelled.
 - `partnumber`: normalizes part numbers and groups packaging variants.
 
