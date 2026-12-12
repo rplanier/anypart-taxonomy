@@ -101,6 +101,10 @@
     {
       "exp": 9,
       "symbol": "G"
+    },
+    {
+      "exp": 12,
+      "symbol": "T"
     }
   ],
   "measures": [
@@ -1764,6 +1768,318 @@
           "words": [
             "kg/m³",
             "kg/m3"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "byte",
+      "label": "Data Size",
+      "base": "byte",
+      "symbol": "B",
+      "display_exponents": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "units": [
+        {
+          "key": "byte",
+          "label": "Bytes",
+          "symbol": "B",
+          "words": [
+            "b",
+            "byte",
+            "bytes"
+          ]
+        },
+        {
+          "key": "kilobyte",
+          "label": "Kilobytes",
+          "symbol": "KB",
+          "words": [
+            "kb",
+            "kbyte",
+            "kilobyte",
+            "kilobytes"
+          ],
+          "factor": "1000"
+        },
+        {
+          "key": "megabyte",
+          "label": "Megabytes",
+          "symbol": "MB",
+          "words": [
+            "mb",
+            "mbyte",
+            "megabyte",
+            "megabytes"
+          ],
+          "factor": "1000000"
+        },
+        {
+          "key": "gigabyte",
+          "label": "Gigabytes",
+          "symbol": "GB",
+          "words": [
+            "gb",
+            "gbyte",
+            "gigabyte",
+            "gigabytes"
+          ],
+          "factor": "1000000000"
+        },
+        {
+          "key": "terabyte",
+          "label": "Terabytes",
+          "symbol": "TB",
+          "words": [
+            "tb",
+            "tbyte",
+            "terabyte",
+            "terabytes"
+          ],
+          "factor": "1000000000000"
+        },
+        {
+          "key": "kibibyte",
+          "label": "Kibibytes",
+          "symbol": "KiB",
+          "words": [
+            "kib",
+            "kibibyte",
+            "kibibytes"
+          ],
+          "factor": "1024"
+        },
+        {
+          "key": "mebibyte",
+          "label": "Mebibytes",
+          "symbol": "MiB",
+          "words": [
+            "mib",
+            "mebibyte",
+            "mebibytes"
+          ],
+          "factor": "1048576"
+        },
+        {
+          "key": "gibibyte",
+          "label": "Gibibytes",
+          "symbol": "GiB",
+          "words": [
+            "gib",
+            "gibibyte",
+            "gibibytes"
+          ],
+          "factor": "1073741824"
+        },
+        {
+          "key": "bit",
+          "label": "Bits",
+          "symbol": "bit",
+          "words": [
+            "bit",
+            "bits"
+          ],
+          "factor": "1/8"
+        },
+        {
+          "key": "kilobit",
+          "label": "Kilobits",
+          "symbol": "Kbit",
+          "words": [
+            "kbit",
+            "kbits",
+            "kilobit",
+            "kilobits"
+          ],
+          "factor": "125"
+        },
+        {
+          "key": "megabit",
+          "label": "Megabits",
+          "symbol": "Mbit",
+          "words": [
+            "mbit",
+            "mbits",
+            "megabit",
+            "megabits"
+          ],
+          "factor": "125000"
+        },
+        {
+          "key": "gigabit",
+          "label": "Gigabits",
+          "symbol": "Gbit",
+          "words": [
+            "gbit",
+            "gbits",
+            "gigabit",
+            "gigabits"
+          ],
+          "factor": "125000000"
+        }
+      ]
+    },
+    {
+      "key": "volt-ampere",
+      "label": "Apparent Power",
+      "base": "volt_ampere",
+      "symbol": "VA",
+      "display_exponents": [
+        0,
+        3
+      ],
+      "units": [
+        {
+          "key": "volt_ampere",
+          "label": "Volt-Amperes",
+          "symbol": "VA",
+          "words": [
+            "va",
+            "volt-ampere",
+            "volt-amperes",
+            "voltampere",
+            "voltamperes"
+          ]
+        },
+        {
+          "key": "kilovolt_ampere",
+          "label": "Kilovolt-Amperes",
+          "symbol": "kVA",
+          "words": [
+            "kva",
+            "kilovolt-ampere",
+            "kilovolt-amperes"
+          ],
+          "factor": "1000"
+        }
+      ]
+    },
+    {
+      "key": "volt-second",
+      "label": "Volt-Time Product",
+      "base": "volt_second",
+      "symbol": "V·s",
+      "display_exponents": [
+        -6,
+        -3,
+        0
+      ],
+      "units": [
+        {
+          "key": "volt_second",
+          "label": "Volt-Seconds",
+          "symbol": "V·s",
+          "words": [
+            "volt-second",
+            "volt-seconds"
+          ],
+          "si_prefixes": true,
+          "symbols": [
+            "v·s",
+            "v-s",
+            "v*s",
+            "vs"
+          ]
+        },
+        {
+          "key": "volt_millisecond",
+          "label": "Volt-Milliseconds",
+          "symbol": "V·ms",
+          "words": [
+            "v·ms",
+            "v-ms",
+            "v*ms",
+            "vms"
+          ],
+          "factor": "0.001"
+        },
+        {
+          "key": "volt_microsecond",
+          "label": "Volt-Microseconds",
+          "symbol": "V·µs",
+          "words": [
+            "v·µs",
+            "v-µs",
+            "v*µs",
+            "vµs",
+            "v·us",
+            "v-us",
+            "v*us",
+            "vus"
+          ],
+          "factor": "0.000001"
+        }
+      ]
+    },
+    {
+      "key": "rpm-per-volt",
+      "label": "Motor Constant",
+      "base": "rpm_per_volt",
+      "symbol": "KV",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "rpm_per_volt",
+          "label": "RPM per Volt",
+          "symbol": "KV",
+          "words": [
+            "kv",
+            "rpm/v",
+            "rpm/volt",
+            "rpmpervolt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ppm-per-kelvin",
+      "label": "Temperature Coefficient",
+      "base": "ppm_per_kelvin",
+      "symbol": "ppm/°C",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "ppm_per_kelvin",
+          "label": "ppm per Degree",
+          "symbol": "ppm/°C",
+          "words": [
+            "ppm/°c",
+            "ppm/k",
+            "ppm/c",
+            "ppm/°k",
+            "ppm/kelvin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "per-metre",
+      "label": "Per Length",
+      "base": "per_metre",
+      "symbol": "/m",
+      "display_exponents": [
+        0
+      ],
+      "units": [
+        {
+          "key": "per_metre",
+          "label": "Per Metre",
+          "symbol": "/m",
+          "words": [
+            "/m",
+            "leds/m",
+            "permetre",
+            "permeter",
+            "ledspermetre"
           ]
         }
       ]
