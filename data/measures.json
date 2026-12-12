@@ -542,7 +542,9 @@
           "symbol": "%",
           "words": [
             "%",
-            "percent"
+            "percent",
+            "%rh",
+            "% rh"
           ]
         },
         {

@@ -99,6 +99,9 @@ func readCount(text string, f value.NumberFormat) (value.Reading, bool) {
 // gaugeText is a gauge as typed: an optional #, a number or an aught size, an optional AWG.
 var gaugeText = regexp.MustCompile(`(?i)^\s*#?\s*(?:(0{2,4})|(\d+)\s*/\s*0|(\d+))\s*(?:awg)?\s*$`)
 
+// gaugeRange is two gauges, as in 22-28 AWG or 1/0-14 AWG.
+var gaugeRange = regexp.MustCompile(`(?i)^\s*(#?\s*(?:0{1,4}|\d+\s*/\s*0|\d+))\s*(?:awg)?\s*(?:-|~|to)\s*(#?\s*(?:0{1,4}|\d+\s*/\s*0|\d+))\s*(?:awg)?\s*$`)
+
 // MarkedGauge reports whether text is a wire gauge that says so: 22 AWG, #22 or an aught size, as
 // against a bare number that could be anything.
 func MarkedGauge(text string) bool {
@@ -112,6 +115,17 @@ func MarkedGauge(text string) bool {
 // readGauge reads a wire gauge: 22 is 22, and the aught sizes, 1/0 to 4/0 or 0 to 0000, run on
 // below it as 0 to -3 so that a thicker wire is a smaller number.
 func readGauge(text string) (value.Reading, bool) {
+	if m := gaugeRange.FindStringSubmatch(text); m != nil {
+		a, okA := readGauge(m[1])
+		b, okB := readGauge(m[2])
+		if okA && okB {
+			lo, hi := a.Typ, b.Typ
+			if lo.Cmp(*hi) > 0 {
+				lo, hi = hi, lo
+			}
+			return value.Reading{Unit: value.Plain, Min: lo, Max: hi}, true
+		}
+	}
 	m := gaugeText.FindStringSubmatch(text)
 	if m == nil {
 		return value.Reading{}, false

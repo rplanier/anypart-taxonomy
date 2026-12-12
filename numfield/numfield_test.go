@@ -166,6 +166,17 @@ func TestReadTakesWireGaugeNotation(t *testing.T) {
 			}
 		})
 	}
+	for _, tt := range []struct{ text, min, max string }{
+		{"22-28 AWG", "22", "28"},
+		{"28-22 AWG", "22", "28"},
+		{"1/0-14 AWG", "0", "14"},
+		{"20 ~ 24", "20", "24"},
+	} {
+		r, err := numfield.Read(tt.text, value.US, numfield.Rule{Gauge: true})
+		if err != nil || r.Min == nil || r.Max == nil || r.Min.String() != tt.min || r.Max.String() != tt.max {
+			t.Errorf("Read(%q) = %+v, %v; want %s to %s", tt.text, r, err, tt.min, tt.max)
+		}
+	}
 	if _, err := numfield.Read("5/0", value.US, numfield.Rule{Gauge: true}); err == nil {
 		t.Error("Read(5/0) = nil error, want an aught size beyond 4/0 refused")
 	}

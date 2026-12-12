@@ -282,6 +282,8 @@ func NumberText(raw string) string {
 	t := atCondition.ReplaceAllString(raw, "")
 	t = parenthesized.ReplaceAllString(t, "")
 	t, _, _ = strings.Cut(t, ", ")
+	t = trailingTolerance.ReplaceAllString(t, "$1")
+	t = trailingNote.ReplaceAllString(t, "")
 	t = strings.TrimSpace(t)
 	// "100/130V" is two values sharing a unit, not a fraction; fractions in part values are
 	// inch and watt fractions, over a power of two (1/4W, 3/16").
@@ -293,7 +295,11 @@ func NumberText(raw string) string {
 
 var (
 	atCondition = regexp.MustCompile(`\s*@.*$`)
-	slashPair   = regexp.MustCompile(`^([0-9.]+)/([0-9.]+)(\s*[^0-9./\s].*)?$`)
+	// trailingTolerance is a ± after the value, as in -38dB ±1dB; the value stays.
+	trailingTolerance = regexp.MustCompile(`(\S)\s+±\s*[0-9.].*$`)
+	// trailingNote is a word after the value saying what kind it is: 0.157" Dia, 4.9GHz Center.
+	trailingNote = regexp.MustCompile(`(?i)\s+(?:dia|diameter|center|centre|typ|typical|nom|nominal)\.?$`)
+	slashPair    = regexp.MustCompile(`^([0-9.]+)/([0-9.]+)(\s*[^0-9./\s].*)?$`)
 )
 
 func powerOfTwo(s string) bool {

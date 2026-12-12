@@ -24,6 +24,11 @@ func TestNumberTextDropsConditionsNotesAndOtherForms(t *testing.T) {
 		{"3/16\"", "3/16\""},
 		{"8.0W @ 300mm", "8.0W"},
 		{"100mA@5V", "100mA"},
+		{"-37dB ±1dB @ 94dB SPL", "-37dB"},
+		{"-38db ±1dB", "-38db"},
+		{"±5% RH", "±5% RH"},
+		{"0.157\" Dia (4.00mm)", "0.157\""},
+		{"4.9GHz Center", "4.9GHz"},
 	}
 	for _, c := range cases {
 		if got := fieldmap.NumberText(c.in); got != c.want {
