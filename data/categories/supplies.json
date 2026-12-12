@@ -225,7 +225,21 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "clear",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange",
+              "brown",
+              "pink",
+              "beige"
+            ]
           },
           {
             "field": "thickness",
@@ -464,7 +478,20 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "clear",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange",
+              "brown",
+              "purple"
+            ]
           }
         ]
       },

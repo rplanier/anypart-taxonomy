@@ -659,7 +659,14 @@
             "field": "converter-topology",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "buck",
+              "boost",
+              "buck-boost",
+              "isolated",
+              "inverting"
+            ]
           },
           {
             "field": "input-voltage",

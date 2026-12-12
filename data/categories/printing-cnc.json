@@ -35,7 +35,15 @@
             "level": "identifying",
             "role": "details",
             "filterable": true,
-            "default": "brass"
+            "default": "brass",
+            "values": [
+              "brass",
+              "hardened-steel",
+              "stainless-a2",
+              "copper",
+              "carbide",
+              "ruby"
+            ]
           },
           {
             "field": "filament-diameter",
@@ -49,7 +57,12 @@
             "role": "none",
             "filterable": true,
             "label": "Thread",
-            "default": "m6"
+            "default": "m6",
+            "values": [
+              "m6",
+              "m5",
+              "m8"
+            ]
           }
         ]
       },
@@ -91,7 +104,15 @@
             "field": "material",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "brass",
+              "copper",
+              "aluminum",
+              "stainless-a2",
+              "titanium",
+              "silicone"
+            ]
           },
           {
             "field": "max-temperature",
@@ -382,13 +403,25 @@
             "field": "wireless",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "wifi",
+              "bluetooth",
+              "wifi-ble"
+            ]
           },
           {
             "field": "display-tech",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "tft",
+              "graphic-lcd",
+              "character-lcd",
+              "oled",
+              "e-paper"
+            ]
           }
         ],
         "words": [
@@ -428,7 +461,13 @@
             "field": "sensor-output",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "npn",
+              "pnp",
+              "digital",
+              "open-drain"
+            ]
           },
           {
             "field": "sensing-distance",
@@ -482,7 +521,25 @@
             "field": "color",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "red",
+              "orange",
+              "yellow",
+              "green",
+              "blue",
+              "purple",
+              "pink",
+              "brown",
+              "beige",
+              "clear",
+              "natural",
+              "silver",
+              "gold"
+            ]
           },
           {
             "field": "filament-diameter",

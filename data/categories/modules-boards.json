@@ -383,7 +383,14 @@
             "level": "descriptive",
             "role": "none",
             "filterable": true,
-            "label": "Connector System"
+            "label": "Connector System",
+            "values": [
+              "qwiic",
+              "grove",
+              "feather",
+              "raspberry-pi",
+              "m5stack"
+            ]
           },
           {
             "field": "headers-soldered",
@@ -475,7 +482,12 @@
             "level": "descriptive",
             "role": "details",
             "filterable": true,
-            "label": "Fits"
+            "label": "Fits",
+            "values": [
+              "raspberry-pi",
+              "esp32-devkit",
+              "arduino-uno"
+            ]
           },
           {
             "field": "megapixels",
@@ -611,7 +623,13 @@
             "field": "interface",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "uart",
+              "i2c",
+              "spi",
+              "usb"
+            ]
           },
           {
             "field": "chip",
@@ -762,7 +780,14 @@
             "field": "interface",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "digital",
+              "analog",
+              "i2c",
+              "spi",
+              "uart"
+            ]
           },
           {
             "field": "logic-voltage",
@@ -1227,7 +1252,15 @@
             "field": "interface",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "swd",
+              "jtag",
+              "uart",
+              "spi",
+              "i2c",
+              "usb"
+            ]
           }
         ]
       },

@@ -2234,7 +2234,15 @@
                 "field": "color",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "red",
+                  "black",
+                  "blue",
+                  "green",
+                  "yellow",
+                  "white"
+                ]
               },
               {
                 "field": "current-rating",
@@ -2277,7 +2285,15 @@
                 "field": "color",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "red",
+                  "black",
+                  "blue",
+                  "green",
+                  "yellow",
+                  "white"
+                ]
               },
               {
                 "field": "mounting",
@@ -2328,7 +2344,23 @@
                 "field": "package",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "dip-8",
+                  "dip-14",
+                  "dip-16",
+                  "dip-18",
+                  "dip-20",
+                  "dip-24",
+                  "dip-28",
+                  "dip-28-wide",
+                  "dip-40",
+                  "sip-8",
+                  "plcc-20",
+                  "plcc-28",
+                  "plcc-32",
+                  "plcc-44"
+                ]
               },
               {
                 "field": "socket-type",
@@ -2515,7 +2547,19 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
-                "defines_variant": true
+                "defines_variant": true,
+                "values": [
+                  "red",
+                  "orange",
+                  "yellow",
+                  "green",
+                  "blue",
+                  "purple",
+                  "white",
+                  "black",
+                  "grey",
+                  "brown"
+                ]
               },
               {
                 "field": "conductor-material",
@@ -3580,7 +3624,20 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "red",
+                  "orange",
+                  "yellow",
+                  "green",
+                  "blue",
+                  "purple",
+                  "white",
+                  "black",
+                  "grey",
+                  "brown",
+                  "clear"
+                ]
               },
               {
                 "field": "recovered-diameter",
@@ -3645,7 +3702,20 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "red",
+                  "orange",
+                  "yellow",
+                  "green",
+                  "blue",
+                  "purple",
+                  "white",
+                  "black",
+                  "grey",
+                  "brown",
+                  "clear"
+                ]
               },
               {
                 "field": "recovered-diameter",
@@ -3708,7 +3778,15 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow"
+                ]
               },
               {
                 "field": "width",
@@ -3763,7 +3841,15 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow"
+                ]
               },
               {
                 "field": "material",
@@ -3810,7 +3896,14 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "red",
+                  "blue",
+                  "grey"
+                ]
               },
               {
                 "field": "material",
@@ -3996,7 +4089,12 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "grey",
+                  "white",
+                  "black"
+                ]
               },
               {
                 "field": "width",
@@ -4041,7 +4139,18 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "grey",
+                  "clear",
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow",
+                  "orange"
+                ]
               },
               {
                 "field": "material",

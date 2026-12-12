@@ -116,20 +116,45 @@
             "field": "material",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "aluminum",
+              "zinc-alloy",
+              "steel",
+              "stainless-a2",
+              "nylon"
+            ]
           },
           {
             "field": "thread-size",
             "level": "descriptive",
             "role": "none",
             "filterable": true,
-            "label": "Bolt Size"
+            "label": "Bolt Size",
+            "values": [
+              "m3",
+              "m4",
+              "m5",
+              "m6",
+              "m8",
+              "8-32",
+              "10-24",
+              "10-32",
+              "1/4-20",
+              "5/16-18"
+            ]
           },
           {
             "field": "finish",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "anodized",
+              "black-anodized",
+              "plain",
+              "zinc"
+            ]
           }
         ]
       },
@@ -173,13 +198,31 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "grey",
+              "white",
+              "clear",
+              "blue",
+              "red",
+              "orange",
+              "yellow"
+            ]
           },
           {
             "field": "material",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "abs",
+              "pvc",
+              "nylon",
+              "polypropylene",
+              "aluminum",
+              "rubber"
+            ]
           }
         ],
         "words": [
@@ -233,13 +276,42 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
-            "default": "project-box"
+            "default": "project-box",
+            "values": [
+              "project-box",
+              "junction-box",
+              "din-rail",
+              "instrument",
+              "extruded",
+              "handheld",
+              "rack"
+            ]
           },
           {
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "abs",
+              "polycarbonate",
+              "aluminum",
+              "steel",
+              "pvc",
+              "wood",
+              "fiberglass",
+              "polyethylene",
+              "stainless-a2",
+              "zinc-alloy",
+              "acrylic",
+              "polystyrene",
+              "pbt",
+              "phenolic",
+              "nylon",
+              "polyester",
+              "polypropylene",
+              "polyurethane"
+            ]
           },
           {
             "field": "ingress-protection",
@@ -251,7 +323,21 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "grey",
+              "white",
+              "clear",
+              "blue",
+              "red",
+              "beige",
+              "green",
+              "infrared",
+              "silver",
+              "pink",
+              "natural"
+            ]
           }
         ]
       },
@@ -271,13 +357,34 @@
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "abs",
+              "polycarbonate",
+              "aluminum",
+              "steel",
+              "pvc",
+              "wood",
+              "acrylic",
+              "silicone"
+            ]
           },
           {
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "grey",
+              "white",
+              "clear",
+              "blue",
+              "red",
+              "green",
+              "orange",
+              "purple"
+            ]
           },
           {
             "field": "length",
@@ -327,13 +434,39 @@
             "field": "material",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "abs",
+              "polycarbonate",
+              "aluminum",
+              "steel",
+              "pvc",
+              "wood",
+              "fiberglass",
+              "stainless-a2",
+              "zinc-alloy",
+              "pbt",
+              "phenolic",
+              "nylon",
+              "polystyrene",
+              "glass"
+            ]
           },
           {
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "grey",
+              "white",
+              "clear",
+              "blue",
+              "red",
+              "infrared",
+              "natural"
+            ]
           }
         ],
         "words": [

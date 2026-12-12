@@ -182,7 +182,13 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "label": "Bit Drive"
+                "label": "Bit Drive",
+                "values": [
+                  "1-4-hex",
+                  "4mm",
+                  "3mm",
+                  "6mm"
+                ]
               },
               {
                 "field": "shaft-length",
@@ -231,7 +237,47 @@
                 "field": "tip-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hex-0.7",
+                  "hex-0.9",
+                  "hex-1.3",
+                  "hex-1.5",
+                  "hex-2",
+                  "hex-2.5",
+                  "hex-3",
+                  "hex-4",
+                  "hex-5",
+                  "hex-6",
+                  "hex-8",
+                  "hex-10",
+                  "hex-0.05in",
+                  "hex-1-16in",
+                  "hex-5-64in",
+                  "hex-3-32in",
+                  "hex-7-64in",
+                  "hex-1-8in",
+                  "hex-9-64in",
+                  "hex-5-32in",
+                  "hex-3-16in",
+                  "hex-1-4in",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8",
+                  "t9",
+                  "t10",
+                  "t15",
+                  "t20",
+                  "t25",
+                  "t27",
+                  "t30",
+                  "t40",
+                  "t45",
+                  "t50"
+                ]
               },
               {
                 "field": "hex-key-type",
@@ -287,7 +333,13 @@
                 "field": "socket-drive",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "1-4in",
+                  "3-8in",
+                  "1-2in",
+                  "3-4in"
+                ]
               },
               {
                 "field": "points",
@@ -457,7 +509,17 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "titanium",
+                  "ceramic",
+                  "carbon-fiber",
+                  "brass",
+                  "nylon",
+                  "pom"
+                ]
               },
               {
                 "field": "length",
@@ -744,7 +806,13 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hss",
+                  "cobalt",
+                  "carbide",
+                  "steel"
+                ]
               },
               {
                 "field": "thread-direction",
@@ -844,7 +912,23 @@
                 "field": "power-tool-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "drill",
+                  "impact-driver",
+                  "rotary-tool",
+                  "glue-gun",
+                  "jigsaw",
+                  "circular-saw",
+                  "sander",
+                  "angle-grinder",
+                  "drill-press",
+                  "router",
+                  "multi-tool",
+                  "3d-printer",
+                  "cnc",
+                  "laser-cutter"
+                ]
               },
               {
                 "field": "battery-platform",
@@ -915,7 +999,14 @@
                 "field": "material",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hss",
+                  "cobalt",
+                  "carbide",
+                  "diamond",
+                  "steel"
+                ]
               },
               {
                 "field": "shank",
@@ -991,7 +1082,14 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hss",
+                  "cobalt",
+                  "carbide",
+                  "diamond",
+                  "steel"
+                ]
               },
               {
                 "field": "flute-length",
@@ -1078,7 +1176,14 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hss",
+                  "cobalt",
+                  "carbide",
+                  "diamond",
+                  "steel"
+                ]
               },
               {
                 "field": "tpi",
@@ -1741,7 +1846,12 @@
                 "field": "interface",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "usb",
+                  "ethernet",
+                  "rs-232"
+                ]
               },
               {
                 "field": "maker",
@@ -1795,7 +1905,12 @@
                 "field": "interface",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "usb",
+                  "ethernet",
+                  "rs-232"
+                ]
               },
               {
                 "field": "maker",
@@ -1985,7 +2100,14 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "aluminum",
+                  "carbon-fiber",
+                  "abs"
+                ]
               }
             ]
           },
@@ -2033,7 +2155,10 @@
                 "field": "interface",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "usb"
+                ]
               }
             ]
           }
@@ -2070,7 +2195,15 @@
             "field": "material",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "nbr",
+              "rubber",
+              "polycarbonate",
+              "cotton",
+              "polyester",
+              "silicone"
+            ]
           },
           {
             "field": "resistance",

@@ -47,7 +47,18 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "clear",
+              "black",
+              "white",
+              "grey",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange"
+            ]
           },
           {
             "field": "width",
@@ -121,7 +132,30 @@
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "aluminum",
+              "steel",
+              "stainless-a2",
+              "brass",
+              "copper",
+              "bronze",
+              "titanium",
+              "acrylic",
+              "polycarbonate",
+              "abs",
+              "pom",
+              "nylon",
+              "ptfe",
+              "pvc",
+              "uhmw",
+              "carbon-fiber",
+              "fiberglass",
+              "wood",
+              "peek",
+              "polyethylene",
+              "polypropylene"
+            ]
           },
           {
             "field": "grade",
@@ -181,7 +215,27 @@
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "aluminum",
+              "steel",
+              "stainless-a2",
+              "brass",
+              "copper",
+              "bronze",
+              "titanium",
+              "acrylic",
+              "polycarbonate",
+              "abs",
+              "pom",
+              "nylon",
+              "ptfe",
+              "pvc",
+              "uhmw",
+              "carbon-fiber",
+              "fiberglass",
+              "wood"
+            ]
           },
           {
             "field": "grade",
@@ -327,7 +381,19 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "clear",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange",
+              "pink"
+            ]
           },
           {
             "field": "width",
@@ -438,7 +504,18 @@
             "field": "color",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "clear",
+              "black",
+              "white",
+              "grey",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange"
+            ]
           }
         ],
         "words": [
@@ -487,7 +564,15 @@
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "polyester",
+              "wool",
+              "nylon",
+              "cotton",
+              "polypropylene",
+              "felt"
+            ]
           },
           {
             "field": "thickness",
@@ -505,7 +590,18 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "clear",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange"
+            ]
           },
           {
             "field": "length",
@@ -576,7 +672,14 @@
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "clear",
+              "black",
+              "white",
+              "blue",
+              "red"
+            ]
           },
           {
             "field": "max-pressure",
@@ -640,7 +743,17 @@
             "level": "identifying",
             "role": "details",
             "filterable": true,
-            "default": "nbr"
+            "default": "nbr",
+            "values": [
+              "nbr",
+              "fkm",
+              "silicone",
+              "epdm",
+              "neoprene",
+              "polyurethane",
+              "ptfe",
+              "rubber"
+            ]
           },
           {
             "field": "as568-size",
@@ -696,13 +809,34 @@
             "field": "material",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "nylon",
+              "polyester",
+              "polypropylene",
+              "cotton",
+              "uhmw",
+              "aramid",
+              "stainless-a2",
+              "steel"
+            ]
           },
           {
             "field": "color",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "black",
+              "white",
+              "grey",
+              "clear",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "orange"
+            ]
           },
           {
             "field": "tensile-force",

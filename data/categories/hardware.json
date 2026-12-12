@@ -30,7 +30,23 @@
             "filterable": true,
             "default_when": {
               "finish:black-oxide": "alloy-steel-12.9"
-            }
+            },
+            "values": [
+              "alloy-steel-12.9",
+              "stainless-a2",
+              "stainless-a4",
+              "steel",
+              "brass",
+              "nylon",
+              "titanium",
+              "alloy-steel-10.9",
+              "steel-8.8",
+              "aluminum",
+              "silicon-bronze",
+              "zinc-alloy",
+              "spring-steel",
+              "copper"
+            ]
           },
           {
             "field": "finish",
@@ -39,7 +55,18 @@
             "filterable": true,
             "defines_variant": true,
             "default": "plain",
-            "default_rule": "when_normally_uncoated"
+            "default_rule": "when_normally_uncoated",
+            "values": [
+              "plain",
+              "black-oxide",
+              "zinc",
+              "black-zinc",
+              "yellow-zinc",
+              "nickel",
+              "galvanized",
+              "coated",
+              "chrome"
+            ]
           }
         ],
         "children": [
@@ -82,7 +109,27 @@
                 "field": "head",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "socket",
+                  "button",
+                  "flanged-button",
+                  "flat",
+                  "low",
+                  "pan",
+                  "hex",
+                  "flange-hex",
+                  "round",
+                  "truss",
+                  "oval",
+                  "cheese",
+                  "fillister",
+                  "binding",
+                  "carriage",
+                  "thumb",
+                  "wing",
+                  "hex-washer"
+                ]
               },
               {
                 "field": "drive",
@@ -104,7 +151,25 @@
                   "head:carriage": "none",
                   "head:wing": "none",
                   "head:hex-washer": "external-hex"
-                }
+                },
+                "values": [
+                  "hex",
+                  "torx",
+                  "phillips",
+                  "pozidriv",
+                  "square",
+                  "slotted",
+                  "combination",
+                  "torx-plus",
+                  "jis-cross",
+                  "external-hex",
+                  "none",
+                  "pin-torx",
+                  "pin-hex",
+                  "tri-wing",
+                  "spanner",
+                  "one-way"
+                ]
               },
               {
                 "field": "material",
@@ -180,7 +245,13 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
-                "default": "hex"
+                "default": "hex",
+                "values": [
+                  "hex",
+                  "torx",
+                  "slotted",
+                  "pin-hex"
+                ]
               },
               {
                 "field": "material",
@@ -239,7 +310,11 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
-                "default": "hex"
+                "default": "hex",
+                "values": [
+                  "hex",
+                  "torx"
+                ]
               },
               {
                 "field": "material",
@@ -346,7 +421,20 @@
                 "field": "thread-size",
                 "level": "identifying",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "m4",
+                  "m5",
+                  "m6",
+                  "m8",
+                  "m10",
+                  "m12",
+                  "8-32",
+                  "10-24",
+                  "1/4-20",
+                  "5/16-18",
+                  "3/8-16"
+                ]
               },
               {
                 "field": "length",
@@ -419,7 +507,33 @@
                 "level": "required",
                 "role": "none",
                 "filterable": true,
-                "label": "Size"
+                "label": "Size",
+                "values": [
+                  "2",
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7",
+                  "8",
+                  "9",
+                  "10",
+                  "12",
+                  "14",
+                  "st2.2",
+                  "st2.9",
+                  "st3.5",
+                  "st3.9",
+                  "st4.2",
+                  "st4.8",
+                  "st5.5",
+                  "st6.3",
+                  "pt-m2",
+                  "pt-m2.5",
+                  "pt-m3",
+                  "pt-m4",
+                  "pt-m5"
+                ]
               },
               {
                 "field": "length",
@@ -439,7 +553,14 @@
                 "field": "head",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "pan",
+                  "flat",
+                  "truss",
+                  "modified-truss",
+                  "hex-washer"
+                ]
               },
               {
                 "field": "drive",
@@ -449,7 +570,17 @@
                 "default": "phillips",
                 "default_when": {
                   "head:hex-washer": "external-hex"
-                }
+                },
+                "values": [
+                  "phillips",
+                  "pozidriv",
+                  "torx",
+                  "square",
+                  "external-hex",
+                  "slotted",
+                  "combination",
+                  "hex"
+                ]
               },
               {
                 "field": "material",
@@ -505,7 +636,26 @@
                 "level": "required",
                 "role": "none",
                 "filterable": true,
-                "label": "Gauge"
+                "label": "Gauge",
+                "values": [
+                  "2",
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7",
+                  "8",
+                  "9",
+                  "10",
+                  "12",
+                  "14",
+                  "3.0mm",
+                  "3.5mm",
+                  "4.0mm",
+                  "4.5mm",
+                  "5.0mm",
+                  "6.0mm"
+                ]
               },
               {
                 "field": "length",
@@ -518,7 +668,18 @@
                 "field": "head",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "flat",
+                  "pan",
+                  "round",
+                  "oval",
+                  "truss",
+                  "bugle",
+                  "trim",
+                  "modified-truss",
+                  "hex"
+                ]
               },
               {
                 "field": "drive",
@@ -528,7 +689,15 @@
                 "default": "phillips",
                 "default_when": {
                   "head:hex": "external-hex"
-                }
+                },
+                "values": [
+                  "phillips",
+                  "pozidriv",
+                  "torx",
+                  "square",
+                  "slotted",
+                  "external-hex"
+                ]
               },
               {
                 "field": "material",
@@ -704,7 +873,19 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "defines_variant": true
+                "defines_variant": true,
+                "values": [
+                  "plain",
+                  "black-oxide",
+                  "zinc",
+                  "black-zinc",
+                  "nickel",
+                  "yellow-zinc",
+                  "galvanized",
+                  "coated",
+                  "chrome",
+                  "gold"
+                ]
               },
               {
                 "field": "outside-diameter",
@@ -784,7 +965,13 @@
                 "default_when": {
                   "insert-type:heat-set": "brass",
                   "insert-type:helical": "stainless-a2"
-                }
+                },
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "aluminum"
+                ]
               },
               {
                 "field": "finish",
@@ -845,7 +1032,23 @@
                 "field": "material",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "copper",
+                  "ceramic",
+                  "pom",
+                  "pvc",
+                  "rubber",
+                  "neoprene",
+                  "phenolic",
+                  "peek",
+                  "polystyrene"
+                ]
               },
               {
                 "field": "finish",
@@ -904,7 +1107,18 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "pom",
+                  "pvc",
+                  "rubber",
+                  "peek"
+                ]
               },
               {
                 "field": "panel-hole",
@@ -986,7 +1200,18 @@
                 "field": "material",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "copper",
+                  "pom",
+                  "polypropylene",
+                  "polyethylene"
+                ]
               },
               {
                 "field": "grip-range",
@@ -1099,7 +1324,11 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
-                "default": "spring-steel"
+                "default": "spring-steel",
+                "values": [
+                  "stainless-a2",
+                  "spring-steel"
+                ]
               },
               {
                 "field": "finish",
@@ -1155,13 +1384,32 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
-                "label": "Screw Size"
+                "label": "Screw Size",
+                "values": [
+                  "4",
+                  "6",
+                  "8",
+                  "10",
+                  "12",
+                  "14",
+                  "3.0mm",
+                  "3.5mm",
+                  "4.0mm",
+                  "4.5mm",
+                  "5.0mm",
+                  "6.0mm"
+                ]
               },
               {
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "steel",
+                  "nylon",
+                  "zinc-alloy"
+                ]
               },
               {
                 "field": "finish",
@@ -1231,7 +1479,21 @@
             "field": "material",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "steel",
+              "stainless-a2",
+              "brass",
+              "aluminum",
+              "zinc-alloy",
+              "nylon",
+              "abs",
+              "rubber",
+              "silicone",
+              "polyurethane",
+              "pom",
+              "wood"
+            ]
           }
         ],
         "children": [
@@ -1276,7 +1538,18 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "zinc-alloy",
+                  "abs",
+                  "polypropylene",
+                  "fiberglass"
+                ]
               },
               {
                 "field": "opening-angle",
@@ -1288,7 +1561,17 @@
                 "field": "finish",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "plain",
+                  "zinc",
+                  "nickel",
+                  "chrome",
+                  "black-oxide",
+                  "anodized",
+                  "black-anodized",
+                  "painted"
+                ]
               },
               {
                 "field": "thread-size",
@@ -1336,7 +1619,18 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "zinc-alloy",
+                  "abs",
+                  "polycarbonate",
+                  "polypropylene"
+                ]
               },
               {
                 "field": "panel-hole",
@@ -1383,13 +1677,46 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "label": "Thread"
+                "label": "Thread",
+                "values": [
+                  "m4",
+                  "m5",
+                  "m6",
+                  "8-32",
+                  "10-24",
+                  "10-32",
+                  "1/2-13",
+                  "1/4-20",
+                  "1/4-28",
+                  "3/8-16",
+                  "3/8-24",
+                  "5/16-18",
+                  "5/8-11",
+                  "6-32",
+                  "m10",
+                  "m8"
+                ]
               },
               {
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "zinc-alloy",
+                  "abs",
+                  "polycarbonate",
+                  "pom",
+                  "pvc",
+                  "polypropylene",
+                  "phenolic",
+                  "polystyrene"
+                ]
               },
               {
                 "field": "height",
@@ -1432,7 +1759,12 @@
                 "field": "shaft-style",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "d",
+                  "knurled",
+                  "round"
+                ]
               },
               {
                 "field": "knob-mounting",
@@ -1444,7 +1776,19 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "grey",
+                  "silver",
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow",
+                  "orange",
+                  "clear"
+                ]
               },
               {
                 "field": "knob-grip",
@@ -1456,7 +1800,23 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "abs",
+                  "pom",
+                  "rubber",
+                  "polyester",
+                  "polypropylene",
+                  "wood",
+                  "phenolic",
+                  "polystyrene",
+                  "tpe"
+                ]
               },
               {
                 "field": "height",
@@ -1517,13 +1877,37 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "nylon",
+                  "zinc-alloy",
+                  "abs",
+                  "pvc",
+                  "rubber",
+                  "silicone",
+                  "epdm",
+                  "neoprene",
+                  "polyurethane",
+                  "polypropylene",
+                  "polyethylene",
+                  "polyolefin",
+                  "tpe",
+                  "sbr"
+                ]
               },
               {
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "clear",
+                  "black",
+                  "white",
+                  "grey"
+                ]
               },
               {
                 "field": "shore-a",
@@ -1591,7 +1975,15 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "zinc-alloy"
+                ]
               },
               {
                 "field": "thickness",
@@ -1649,13 +2041,28 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "nylon",
+                  "aluminum",
+                  "zinc-alloy",
+                  "copper",
+                  "pvc"
+                ]
               },
               {
                 "field": "finish",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "plain",
+                  "zinc",
+                  "galvanized",
+                  "nickel"
+                ]
               }
             ],
             "words": [
@@ -1701,13 +2108,34 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "abs",
+                  "polycarbonate",
+                  "pvc",
+                  "rubber",
+                  "silicone",
+                  "epdm",
+                  "polypropylene",
+                  "polyethylene",
+                  "polystyrene",
+                  "tpe"
+                ]
               },
               {
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "grey"
+                ]
               },
               {
                 "field": "outside-diameter",
@@ -1742,7 +2170,13 @@
                 "field": "material",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "nylon",
+                  "spring-steel"
+                ]
               },
               {
                 "field": "width",
@@ -1790,7 +2224,18 @@
                 "field": "color",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "black",
+                  "white",
+                  "grey",
+                  "clear",
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow",
+                  "orange"
+                ]
               },
               {
                 "field": "length",

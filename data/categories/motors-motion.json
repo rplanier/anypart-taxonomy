@@ -82,7 +82,12 @@
                 "field": "shaft-style",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "d",
+                  "round",
+                  "knurled"
+                ]
               },
               {
                 "field": "shaft-length",
@@ -122,7 +127,13 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
-                "label": "Connector"
+                "label": "Connector",
+                "values": [
+                  "jst-ph",
+                  "jst-xh",
+                  "dupont",
+                  "molex-kk"
+                ]
               },
               {
                 "field": "type-number",
@@ -228,7 +239,13 @@
                 "field": "shaft-style",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "d",
+                  "round",
+                  "knurled",
+                  "keyed"
+                ]
               },
               {
                 "field": "shaft-length",
@@ -240,7 +257,12 @@
                 "field": "feedback",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "incremental-encoder",
+                  "absolute-encoder",
+                  "magnetic-encoder"
+                ]
               }
             ]
           },
@@ -318,13 +340,24 @@
                 "field": "feedback",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "incremental-encoder",
+                  "magnetic-encoder",
+                  "hall-sensor"
+                ]
               },
               {
                 "field": "shaft-style",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "d",
+                  "round",
+                  "knurled",
+                  "keyed"
+                ]
               },
               {
                 "field": "shaft-length",
@@ -417,7 +450,12 @@
                 "field": "feedback",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "hall-sensor",
+                  "magnetic-encoder",
+                  "incremental-encoder"
+                ]
               },
               {
                 "field": "voltage-rating",
@@ -476,7 +514,14 @@
                 "field": "termination",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "wire-leads",
+                  "connector",
+                  "spring-contact",
+                  "solder-pad",
+                  "pc-pin"
+                ]
               }
             ],
             "words": [
@@ -582,7 +627,16 @@
                 "field": "solenoid-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "push-pull",
+                  "push",
+                  "pull",
+                  "latching",
+                  "lock",
+                  "valve",
+                  "rotary"
+                ]
               },
               {
                 "field": "stroke",
@@ -677,7 +731,13 @@
                 "field": "feedback",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "potentiometer",
+                  "hall-sensor",
+                  "incremental-encoder",
+                  "absolute-encoder"
+                ]
               },
               {
                 "field": "static-force",
@@ -755,7 +815,17 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
-                "label": "Wetted Material"
+                "label": "Wetted Material",
+                "values": [
+                  "silicone",
+                  "nbr",
+                  "epdm",
+                  "fkm",
+                  "ptfe",
+                  "stainless-a2",
+                  "brass",
+                  "polypropylene"
+                ]
               },
               {
                 "field": "type-number",
@@ -785,7 +855,27 @@
             "field": "material",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "values": [
+              "steel",
+              "stainless-a2",
+              "stainless-440c",
+              "chrome-steel",
+              "hardened-steel",
+              "spring-steel",
+              "aluminum",
+              "brass",
+              "bronze",
+              "pom",
+              "nylon",
+              "ptfe",
+              "rubber",
+              "polyurethane",
+              "ceramic",
+              "carbon-fiber",
+              "fiberglass",
+              "aramid"
+            ]
           }
         ],
         "children": [
@@ -853,7 +943,18 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "default": "chrome-steel"
+                "default": "chrome-steel",
+                "values": [
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "chrome-steel",
+                  "stainless-440c",
+                  "bronze",
+                  "ceramic",
+                  "pom",
+                  "ptfe"
+                ]
               },
               {
                 "field": "bore",
@@ -924,7 +1025,15 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "nylon",
+                  "chrome-steel",
+                  "stainless-440c",
+                  "bronze",
+                  "pom",
+                  "ptfe"
+                ]
               },
               {
                 "field": "outside-diameter",
@@ -998,7 +1107,12 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "aluminum"
+                ]
               }
             ]
           },
@@ -1044,7 +1158,14 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "bronze",
+                  "pom"
+                ]
               },
               {
                 "field": "thread-direction",
@@ -1148,7 +1269,15 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "aluminum",
+                  "hardened-steel",
+                  "carbon-fiber"
+                ]
               },
               {
                 "field": "shaft-tolerance",
@@ -1160,7 +1289,13 @@
                 "field": "finish",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "plain",
+                  "chrome",
+                  "black-oxide",
+                  "nickel"
+                ]
               }
             ]
           },
@@ -1201,7 +1336,13 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "aluminum"
+                ]
               },
               {
                 "field": "bore",
@@ -1278,7 +1419,11 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
-                "default": "rubber"
+                "default": "rubber",
+                "values": [
+                  "rubber",
+                  "polyurethane"
+                ]
               }
             ]
           },
@@ -1332,7 +1477,13 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
-                "default": "aluminum"
+                "default": "aluminum",
+                "values": [
+                  "steel",
+                  "nylon",
+                  "aluminum",
+                  "pom"
+                ]
               }
             ]
           },
@@ -1378,7 +1529,15 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "pom"
+                ]
               },
               {
                 "field": "pressure-angle",
@@ -1437,7 +1596,15 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "brass",
+                  "nylon",
+                  "aluminum",
+                  "pom"
+                ]
               }
             ],
             "words": [
@@ -1482,7 +1649,15 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "default": "spring-steel"
+                "default": "spring-steel",
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "spring-steel",
+                  "bronze",
+                  "beryllium-copper",
+                  "phosphor-bronze"
+                ]
               },
               {
                 "field": "wire-diameter",
@@ -1547,7 +1722,15 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "default": "spring-steel"
+                "default": "spring-steel",
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "spring-steel",
+                  "bronze",
+                  "beryllium-copper",
+                  "phosphor-bronze"
+                ]
               },
               {
                 "field": "wire-diameter",
@@ -1625,7 +1808,15 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
-                "default": "spring-steel"
+                "default": "spring-steel",
+                "values": [
+                  "stainless-a2",
+                  "steel",
+                  "spring-steel",
+                  "bronze",
+                  "beryllium-copper",
+                  "phosphor-bronze"
+                ]
               },
               {
                 "field": "wire-diameter",
@@ -1707,7 +1898,14 @@
                 "field": "material",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "values": [
+                  "steel",
+                  "nylon",
+                  "pom",
+                  "rubber",
+                  "polyurethane"
+                ]
               },
               {
                 "field": "force",
