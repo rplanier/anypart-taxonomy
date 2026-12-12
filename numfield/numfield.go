@@ -210,6 +210,25 @@ func Show(written *string, r value.Reading, f value.NumberFormat, rule Rule) str
 	return r.Format(f)
 }
 
+// Written is text as it is kept: a number typed alone gets the unit it was read in, so it keeps
+// its meaning if the field changes, and shows as it did: the field's default unit after it, or
+// else the number as Show gives it (4k7 is 4.7 kΩ).
+// Text with a unit, plain numbers, gauges and text that does not read are kept as they are.
+func Written(text string, f value.NumberFormat, rule Rule) string {
+	text = strings.TrimSpace(text)
+	if rule.Unit == value.Plain || rule.Gauge || !Bare(text, f) {
+		return text
+	}
+	if symbol, ok := symbolOf(rule); ok && symbol != "" && !rule.Symmetric {
+		return text + " " + symbol
+	}
+	r, err := Read(text, f, rule)
+	if err != nil {
+		return text
+	}
+	return r.Format(f)
+}
+
 // IsGaugeKey reports whether the taxonomy field with key holds wire gauges.
 func IsGaugeKey(key string) bool { return key == "wire-gauge" || key == "wire-range" }
 

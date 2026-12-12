@@ -100,6 +100,44 @@ func TestShowKeepsTheWordingAValueWasWrittenIn(t *testing.T) {
 	}
 }
 
+func TestWrittenGivesABareNumberItsUnit(t *testing.T) {
+	tests := []struct {
+		name, text string
+		rule       numfield.Rule
+		want       string
+	}{
+		{"the default unit", "0.4", numfield.Rule{Unit: value.Metre, DefaultUnit: "millimetre"}, "0.4 mm"},
+		{"the power of ten the field sets", "12", numfield.Rule{Unit: value.Metre, EntryExponent: exp(-3)}, "12 mm"},
+		{"the base unit", "10", numfield.Rule{Unit: value.Ohm}, "10 Ω"},
+		{"a tolerance", "1", numfield.Rule{Unit: value.Percent, Symmetric: true}, "±1%"},
+		{"a unit already typed", "3/4in", numfield.Rule{Unit: value.Metre, DefaultUnit: "millimetre"}, "3/4in"},
+		{"a prefix already typed", "4k7", numfield.Rule{Unit: value.Ohm}, "4.7 kΩ"},
+		{"text that does not read", "about 5", numfield.Rule{Unit: value.Volt}, "about 5"},
+		{"a plain number", "12", numfield.Rule{}, "12"},
+		{"a gauge", "22", numfield.Rule{Gauge: true}, "22"},
+		{"spaces trimmed", " 5 ", numfield.Rule{Unit: value.Volt}, "5 V"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got := numfield.Written(tt.text, value.US, tt.rule)
+			if got != tt.want {
+				t.Errorf("Written(%q) = %q, want %q", tt.text, got, tt.want)
+			}
+			before, err := numfield.Read(tt.text, value.US, tt.rule)
+			if err != nil {
+				return
+			}
+			after, err := numfield.Read(got, value.US, tt.rule)
+			if err != nil || after.Format(value.US) != before.Format(value.US) {
+				t.Errorf("Read(%q) = %v, %v; want %s as before", got, after.Format(value.US), err, before.Format(value.US))
+			}
+			if now, was := numfield.Show(new(got), after, value.US, tt.rule), numfield.Show(new(tt.text), before, value.US, tt.rule); now != was {
+				t.Errorf("Show(%q) = %q, want %q as before", got, now, was)
+			}
+		})
+	}
+}
+
 func TestExtractReadsTheNumberALabelStartsWith(t *testing.T) {
 	tests := []struct {
 		label    string
