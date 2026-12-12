@@ -505,6 +505,29 @@
       ]
     },
     {
+      "key": "electric-charge",
+      "label": "Electric Charge",
+      "base": "coulomb",
+      "symbol": "C",
+      "display_exponents": [
+        -12,
+        -9,
+        -6
+      ],
+      "units": [
+        {
+          "key": "coulomb",
+          "label": "Coulombs",
+          "symbol": "C",
+          "si_prefixes": true,
+          "words": [
+            "coulomb",
+            "coulombs"
+          ]
+        }
+      ]
+    },
+    {
       "key": "percent",
       "label": "Percent",
       "base": "percent",
@@ -1495,6 +1518,24 @@
           "factor": "0.000001",
           "words": [
             "v/s"
+          ]
+        },
+        {
+          "key": "volt_per_millisecond",
+          "label": "Volts per Millisecond",
+          "symbol": "V/ms",
+          "factor": "0.001",
+          "words": [
+            "v/ms"
+          ]
+        },
+        {
+          "key": "volt_per_nanosecond",
+          "label": "Volts per Nanosecond",
+          "symbol": "V/ns",
+          "factor": "1000",
+          "words": [
+            "v/ns"
           ]
         }
       ]
