@@ -131,7 +131,7 @@
       },
       {
         "key": "printer-heaters-thermistors",
-        "name": "Heaters",
+        "name": "Printer Heaters",
         "icon": "heater",
         "title_text": "Printer Heater",
         "words": [
@@ -197,7 +197,7 @@
       },
       {
         "key": "printer-thermistors",
-        "name": "Thermistors",
+        "name": "Printer Thermistors",
         "icon": "heater",
         "title_text": "Thermistor",
         "words": [
