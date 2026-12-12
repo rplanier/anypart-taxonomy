@@ -138,10 +138,9 @@
           "heater cartridge",
           "heater cartridges",
           "cartridge heater",
-          "printer thermistor",
-          "hotend thermistor",
           "heated bed",
-          "heatbed"
+          "heatbed",
+          "hotend heater"
         ],
         "fields": [
           {
@@ -201,6 +200,8 @@
         "icon": "heater",
         "title_text": "Thermistor",
         "words": [
+          "printer thermistor",
+          "hotend thermistor",
           "100k thermistor",
           "3950 thermistor",
           "nozzle thermistor",
