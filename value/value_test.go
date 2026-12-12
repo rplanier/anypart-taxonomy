@@ -13,6 +13,11 @@ import (
 )
 
 type cases struct {
+	Tidy []struct {
+		Input  string     `json:"input"`
+		Unit   value.Unit `json:"unit"`
+		Output string     `json:"output"`
+	} `json:"tidy"`
 	Parse []struct {
 		Input        string             `json:"input"`
 		Unit         value.Unit         `json:"unit"`
@@ -52,7 +57,7 @@ func loadCases(t *testing.T) cases {
 	if err := json.Unmarshal(raw, &c); err != nil {
 		t.Fatal(err)
 	}
-	if len(c.Parse) == 0 || len(c.Format) == 0 || len(c.Quantity) == 0 {
+	if len(c.Parse) == 0 || len(c.Format) == 0 || len(c.Quantity) == 0 || len(c.Tidy) == 0 {
 		t.Fatal("cases.json has an empty section")
 	}
 	return c

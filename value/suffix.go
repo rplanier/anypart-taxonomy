@@ -15,6 +15,11 @@ type suffix struct {
 	// °F; it is nil for the rest.
 	conv *conversion
 	unit Unit
+	// key is the unit written, prefix the power of ten its prefix adds, and unitText the unit's
+	// own spelling without the prefix; Tidy rewrites a value from them.
+	key      string
+	prefix   int
+	unitText string
 }
 
 type prefixWord struct {
@@ -24,6 +29,7 @@ type prefixWord struct {
 }
 
 type unitWord struct {
+	key       string
 	text      string
 	unit      Unit
 	exp       int
@@ -48,14 +54,14 @@ func (b *suffixBuilder) add(u unitSpec, base Unit, c *conversion) error {
 			return fmt.Errorf("a unit with an offset takes no prefixes")
 		}
 		for _, w := range u.Symbols {
-			b.siSymbols = append(b.siSymbols, unitWord{w, base, exp, mult, u.MilliReadsMega})
+			b.siSymbols = append(b.siSymbols, unitWord{u.Key, w, base, exp, mult, u.MilliReadsMega})
 		}
 		for _, w := range u.Words {
-			b.siWords = append(b.siWords, unitWord{w, base, exp, mult, u.MilliReadsMega})
+			b.siWords = append(b.siWords, unitWord{u.Key, w, base, exp, mult, u.MilliReadsMega})
 		}
 	} else {
 		for _, w := range append(append([]string{}, u.Symbols...), u.Words...) {
-			b.plain = append(b.plain, newSuffix(w, false, exp, mult, c, scaled, base))
+			b.plain = append(b.plain, newSuffix(w, false, exp, mult, c, scaled, base).of(u.Key, 0, w))
 		}
 	}
 	for _, sp := range u.Spellings {
@@ -69,6 +75,9 @@ func (b *suffixBuilder) add(u unitSpec, base Unit, c *conversion) error {
 		}
 		for _, w := range sp.Texts {
 			s := newSuffix(w, false, exp+e, mult*m, nil, true, base)
+			if m == 1 {
+				s = s.of(u.Key, e, w)
+			}
 			if sp.BeforePrefixes {
 				b.before = append(b.before, s)
 			} else {
@@ -87,6 +96,11 @@ func newSuffix(text string, exact bool, exp int, mult int64, c *conversion, scal
 	return s
 }
 
+func (s suffix) of(key string, prefix int, unitText string) suffix {
+	s.key, s.prefix, s.unitText = key, prefix, unitText
+	return s
+}
+
 func (b *suffixBuilder) build() []suffix {
 	var out, late []suffix
 	isPrefix := map[string]bool{}
@@ -95,7 +109,7 @@ func (b *suffixBuilder) build() []suffix {
 	}
 	all := append(append([]unitWord{}, b.siSymbols...), b.siWords...)
 	for _, u := range all {
-		s := newSuffix(u.text, false, u.exp, u.mult, nil, true, u.unit)
+		s := newSuffix(u.text, false, u.exp, u.mult, nil, true, u.unit).of(u.key, 0, u.text)
 		if isPrefix[s.lower] {
 			late = append(late, s)
 			continue
@@ -108,16 +122,16 @@ func (b *suffixBuilder) build() []suffix {
 		for _, u := range all {
 			if p.Text == "m" && u.milliMega {
 				// mhz in any case is MHz: no one stocks millihertz parts.
-				out = append(out, newSuffix(p.Text+u.text, false, u.exp+6, u.mult, nil, true, u.unit))
+				out = append(out, newSuffix(p.Text+u.text, false, u.exp+6, u.mult, nil, true, u.unit).of(u.key, 6, u.text))
 				continue
 			}
-			out = append(out, newSuffix(p.Text+u.text, p.Exact, u.exp+p.Exp, u.mult, nil, true, u.unit))
+			out = append(out, newSuffix(p.Text+u.text, p.Exact, u.exp+p.Exp, u.mult, nil, true, u.unit).of(u.key, p.Exp, u.text))
 		}
 	}
 	for _, p := range b.prefixWords {
 		out = append(out, newSuffix(p.Text, false, p.Exp, 1, nil, true, Plain))
 		for _, u := range b.siWords {
-			out = append(out, newSuffix(p.Text+u.text, false, u.exp+p.Exp, u.mult, nil, true, u.unit))
+			out = append(out, newSuffix(p.Text+u.text, false, u.exp+p.Exp, u.mult, nil, true, u.unit).of(u.key, p.Exp, u.text))
 		}
 	}
 	out = append(out, b.fixed...)

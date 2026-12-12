@@ -124,6 +124,7 @@ type unitTable struct {
 	displayPrefixes  map[int]string
 	displayUnits     map[Unit]string
 	suffixes         []suffix
+	tidy             map[string]tidyUnit
 }
 
 var table = mustLoad()
@@ -148,7 +149,7 @@ func load(raw []byte) (unitTable, error) {
 	t := unitTable{
 		units: []Unit{Plain}, measureOf: map[Unit]Measure{}, rank: map[Unit]int{}, conversions: map[string]*conversion{},
 		baseOf: map[string]Unit{}, displayExponents: map[Unit][]int{Plain: {0}}, displayPrefixes: map[int]string{},
-		displayUnits: map[Unit]string{},
+		displayUnits: map[Unit]string{}, tidy: map[string]tidyUnit{},
 	}
 	for _, p := range f.DisplayPrefixes {
 		t.displayPrefixes[p.Exp] = p.Symbol
@@ -172,6 +173,7 @@ func load(raw []byte) (unitTable, error) {
 			}
 			t.conversions[u.Key], t.baseOf[u.Key] = c, m.Base
 			ms.Units = append(ms.Units, UnitInfo{Key: u.Key, Label: u.Label, Symbol: u.Symbol})
+			t.tidy[u.Key] = newTidyUnit(u)
 			if err := b.add(u, m.Base, c); err != nil {
 				return unitTable{}, fmt.Errorf("unit %q: %w", u.Key, err)
 			}

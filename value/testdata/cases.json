@@ -381,5 +381,27 @@
     { "input": "250 pcs", "error": "not_a_quantity" },
     { "input": "1e3", "error": "not_a_quantity" },
     { "input": "none 5", "error": "not_a_quantity" }
+  ],
+  "tidy": [
+    { "input": "50V", "unit": "volt", "output": "50 V" },
+    { "input": "10 kOhms", "unit": "ohm", "output": "10 kΩ" },
+    { "input": "300mA", "unit": "ampere", "output": "300 mA" },
+    { "input": "0.1uF", "unit": "farad", "output": "0.1 µF" },
+    { "input": "0.1µF", "unit": "farad", "output": "0.1 µF" },
+    { "input": "1/4W", "unit": "watt", "output": "1/4 W" },
+    { "input": "±10%", "unit": "percent", "output": "±10%" },
+    { "input": "250VAC", "unit": "volt", "output": "250 VAC" },
+    { "input": "3/4\"", "unit": "metre", "output": "3/4\"" },
+    { "input": "12mm", "unit": "metre", "output": "12 mm" },
+    { "input": "3470K", "unit": "celsius_difference", "output": "3470 K" },
+    { "input": "125°C", "unit": "celsius", "output": "125 °C" },
+    { "input": "100 V", "unit": "volt", "output": "100 V" },
+    { "input": "4.7 kilohms", "unit": "ohm", "output": "4.7 kΩ" },
+    { "input": "10R", "unit": "ohm", "output": "10 Ω" },
+    { "input": "4k7", "unit": "ohm", "output": "4k7" },
+    { "input": "-55°C ~ 125°C", "unit": "celsius", "output": "-55°C ~ 125°C" },
+    { "input": "1000 Hrs @ 105°C", "unit": "second", "output": "1000 Hrs @ 105°C" },
+    { "input": "3S", "unit": "", "output": "3S" },
+    { "input": "2.2MHz", "unit": "hertz", "output": "2.2 MHz" }
   ]
 }
