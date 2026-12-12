@@ -522,6 +522,12 @@
                   "solder-pad",
                   "pc-pin"
                 ]
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [

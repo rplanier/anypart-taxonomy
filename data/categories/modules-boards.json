@@ -1152,6 +1152,12 @@
             "level": "descriptive",
             "role": "none",
             "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
           }
         ]
       },

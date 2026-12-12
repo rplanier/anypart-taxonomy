@@ -138,6 +138,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -884,6 +890,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -949,6 +961,12 @@
               },
               {
                 "field": "tolerance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -1406,6 +1424,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -1465,6 +1489,12 @@
               },
               {
                 "field": "lines",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -1613,6 +1643,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -1673,6 +1709,12 @@
               },
               {
                 "field": "thread-size",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -2244,6 +2286,18 @@
                 "role": "none",
                 "filterable": true,
                 "default": "fundamental"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "crystal-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -2318,6 +2372,12 @@
                 "role": "none",
                 "filterable": true,
                 "label": "Resonant Impedance"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -2638,6 +2698,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "leakage-current",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -2686,6 +2752,12 @@
               },
               {
                 "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "leakage-current",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -3254,6 +3326,18 @@
               },
               {
                 "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "input-capacitance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "gate-charge",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -8590,6 +8674,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -8703,6 +8793,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -8779,6 +8875,12 @@
                 "field": "supply-voltage",
                 "level": "identifying",
                 "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
                 "filterable": true
               }
             ],
@@ -8868,6 +8970,12 @@
               },
               {
                 "field": "orientation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -9086,6 +9194,12 @@
               },
               {
                 "field": "forward-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -10139,6 +10253,12 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
                   }
                 ],
                 "words": [
@@ -10245,6 +10365,12 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
                   }
                 ]
               },
@@ -10321,6 +10447,12 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
                   }
                 ],
                 "words": [
@@ -10372,6 +10504,12 @@
                   },
                   {
                     "field": "response-time",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
@@ -10464,6 +10602,12 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
                   }
                 ],
                 "words": [
@@ -10518,6 +10662,12 @@
                   },
                   {
                     "field": "orientation",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
@@ -10577,6 +10727,12 @@
                   },
                   {
                     "field": "forward-current",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
@@ -11080,6 +11236,12 @@
                   },
                   {
                     "field": "type-number",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "operating-temperature",
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true
@@ -12079,6 +12241,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -12470,6 +12638,18 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "coil-resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -12559,6 +12739,18 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "coil-resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -12626,6 +12818,18 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "coil-resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -12688,6 +12892,12 @@
               },
               {
                 "field": "operate-time",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "coil-resistance",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -12973,6 +13183,30 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "rated-life",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -13066,6 +13300,12 @@
               },
               {
                 "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -13164,6 +13404,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -13247,6 +13493,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -13314,6 +13566,12 @@
                 "role": "none",
                 "filterable": true,
                 "label": "DC Voltage Rating"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -13373,6 +13631,24 @@
               },
               {
                 "field": "washable",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -13469,6 +13745,12 @@
                 "role": "none",
                 "filterable": true,
                 "label": "DC Voltage Rating"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -13555,6 +13837,18 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -13638,6 +13932,12 @@
               },
               {
                 "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -13830,6 +14130,24 @@
                 "role": "none",
                 "filterable": true,
                 "label": "Cap Color"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ],
             "words": [
@@ -14034,6 +14352,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -14156,6 +14480,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -14223,6 +14553,12 @@
               },
               {
                 "field": "supply-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -14310,6 +14646,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -14352,6 +14694,12 @@
               },
               {
                 "field": "fuse-speed",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -14433,6 +14781,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -14481,6 +14835,12 @@
               },
               {
                 "field": "package",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -14723,6 +15083,18 @@
                 "role": "none",
                 "filterable": true,
                 "default": "zener"
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "leakage-current",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -14803,6 +15175,12 @@
               },
               {
                 "field": "clamping-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -15113,6 +15491,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -15182,6 +15566,12 @@
               },
               {
                 "field": "insertion-loss",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -15294,6 +15684,12 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
+              },
+              {
+                "field": "operating-temperature",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
               }
             ]
           },
@@ -15379,6 +15775,12 @@
               },
               {
                 "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
