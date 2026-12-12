@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "position": 2,
+  "category": {
+    "key": "b",
+    "name": "B",
+    "icon": "part",
+    "children": [
+      {
+        "key": "thing",
+        "name": "Thing",
+        "icon": "part"
+      }
+    ]
+  }
+}

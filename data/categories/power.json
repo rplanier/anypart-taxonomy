@@ -1,0 +1,988 @@
+{
+  "version": 10,
+  "position": 3,
+  "category": {
+    "key": "power",
+    "name": "Power",
+    "icon": "power",
+    "children": [
+      {
+        "key": "batteries",
+        "name": "Batteries",
+        "icon": "battery",
+        "title_text": "Battery",
+        "words": [
+          "battery",
+          "batteries",
+          "cell"
+        ],
+        "fields": [
+          {
+            "field": "battery-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Size"
+          },
+          {
+            "field": "chemistry",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "capacity",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "battery-top",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "protected",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "battery-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "current-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Max Discharge Current"
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "lipo-packs",
+        "name": "LiPo Cells & Battery Packs",
+        "icon": "battery",
+        "title_text": "LiPo Battery",
+        "words": [
+          "lipo",
+          "lipo battery",
+          "lipo pack",
+          "battery pack",
+          "pouch cell"
+        ],
+        "fields": [
+          {
+            "field": "capacity",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "chemistry",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "lipo",
+            "values": [
+              "lipo",
+              "li-ion",
+              "lifepo4",
+              "nimh"
+            ]
+          },
+          {
+            "field": "cell-config",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "cells",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "c-rating",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "connector-family",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Connector",
+            "values": [
+              "xt30",
+              "xt60",
+              "xt90",
+              "deans",
+              "ec3",
+              "ec5",
+              "jst-rcy",
+              "jst-ph",
+              "molex-picoblade",
+              "tamiya"
+            ]
+          },
+          {
+            "field": "pouch-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "battery-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Cell Size"
+          },
+          {
+            "field": "protected",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "battery-holders",
+        "name": "Battery Holders & Snaps",
+        "icon": "battery",
+        "title_text": "Battery Holder",
+        "words": [
+          "battery holder",
+          "battery holders",
+          "battery snap",
+          "battery box",
+          "battery clip",
+          "coin cell holder"
+        ],
+        "fields": [
+          {
+            "field": "holder-cells",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "battery-holder-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "holder"
+          },
+          {
+            "field": "mounting",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "built-in-switch",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "with-cover",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "battery-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Battery"
+          },
+          {
+            "field": "cells",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "battery-chargers",
+        "name": "Battery Chargers",
+        "icon": "charger",
+        "title_text": "Battery Charger",
+        "words": [
+          "charger",
+          "battery charger",
+          "chargers",
+          "charger board",
+          "charging module"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "charger-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "chemistry",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "li-ion",
+              "lipo",
+              "lifepo4",
+              "nimh",
+              "lead-acid"
+            ]
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Charge Current"
+          },
+          {
+            "field": "charger-input",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "cell-config",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "bays",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "cells",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "battery-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Fits"
+          }
+        ]
+      },
+      {
+        "key": "bms-boards",
+        "name": "Battery Protection & BMS Boards",
+        "icon": "charger",
+        "title_text": "BMS Board",
+        "fields": [
+          {
+            "field": "cell-config",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "cells",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "chemistry",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "li-ion",
+              "lipo",
+              "lifepo4",
+              "nimh",
+              "lead-acid"
+            ]
+          },
+          {
+            "field": "current-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "balancing",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "chip",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "bms",
+          "bms board",
+          "battery protection board",
+          "protection board",
+          "balance board"
+        ]
+      },
+      {
+        "key": "power-supplies",
+        "name": "AC-DC Power Supplies",
+        "icon": "power-supply",
+        "title_text": "Power Supply",
+        "words": [
+          "power supply",
+          "power supplies",
+          "psu",
+          "smps",
+          "switching power supply",
+          "enclosed power supply"
+        ],
+        "fields": [
+          {
+            "field": "output-voltage",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "power-supply-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "enclosed",
+              "open-frame",
+              "atx",
+              "linear"
+            ]
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outputs",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "din-rail-power-supplies",
+        "name": "DIN Rail Power Supplies",
+        "icon": "power-supply",
+        "title_text": "DIN Rail Power Supply",
+        "fields": [
+          {
+            "field": "output-voltage",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "input-kind",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outputs",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "din rail power supply",
+          "din rail psu"
+        ]
+      },
+      {
+        "key": "wall-adapters",
+        "name": "Wall Adapters",
+        "icon": "power-supply",
+        "title_text": "Wall Adapter",
+        "fields": [
+          {
+            "field": "output-voltage",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "power-supply-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "wall-adapter",
+              "usb",
+              "laptop",
+              "desktop"
+            ]
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "barrel-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Plug"
+          },
+          {
+            "field": "barrel-polarity",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "plug-region",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "ac-dc",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Output"
+          },
+          {
+            "field": "outside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "wall adapter",
+          "adapter",
+          "power adapter",
+          "wall wart",
+          "usb charger",
+          "laptop charger"
+        ]
+      },
+      {
+        "key": "led-power-supplies",
+        "name": "LED Power Supplies",
+        "icon": "power-supply",
+        "title_text": "LED Driver",
+        "fields": [
+          {
+            "field": "output-voltage",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "output-current",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "regulation-mode",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "dimming",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "ingress-protection",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "led power supply",
+          "led driver module",
+          "constant current led driver"
+        ]
+      },
+      {
+        "key": "dc-dc-converters",
+        "name": "DC-DC Converter Modules",
+        "icon": "power-supply",
+        "title_text": "DC-DC Converter",
+        "words": [
+          "dc-dc",
+          "dc dc",
+          "dc-dc converter",
+          "isolated dc-dc"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "converter-topology",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "isolation-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outputs",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "package",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "buck-boost-boards",
+        "name": "Buck & Boost Boards",
+        "icon": "power-supply",
+        "title_text": "Converter Board",
+        "fields": [
+          {
+            "field": "chip",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "converter-topology",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "buck",
+              "boost",
+              "buck-boost",
+              "inverting",
+              "cc-cv"
+            ]
+          },
+          {
+            "field": "input-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "display",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "buck converter",
+          "boost converter",
+          "step down module",
+          "step up module",
+          "buck board",
+          "boost board",
+          "buck module",
+          "boost module",
+          "buck-boost module"
+        ]
+      },
+      {
+        "key": "poe-injectors",
+        "name": "PoE Injectors & Splitters",
+        "icon": "power-supply",
+        "title_text": "PoE Injector",
+        "fields": [
+          {
+            "field": "poe-standard",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "poe-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "output-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "power-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Power per Port"
+          },
+          {
+            "field": "ethernet-speed",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-current",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "ports",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "poe injector",
+          "poe splitter",
+          "poe adapter"
+        ]
+      },
+      {
+        "key": "power-cords",
+        "name": "Power Cords",
+        "icon": "plug",
+        "when_taken": "lent_out",
+        "title_text": "Power Cord",
+        "words": [
+          "power cord",
+          "power cords",
+          "mains lead",
+          "car adapter",
+          "plug adapter"
+        ],
+        "fields": [
+          {
+            "field": "cable-ends",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "cord-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "wire-gauge",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "current-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "conductors",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "barrel-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "connector-family",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "second-end",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "solar-panels",
+        "name": "Solar Panels",
+        "icon": "solar",
+        "title_text": "Solar Panel",
+        "words": [
+          "solar panel",
+          "solar panels",
+          "solar cell",
+          "pv panel"
+        ],
+        "fields": [
+          {
+            "field": "power-rating",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Power"
+          },
+          {
+            "field": "output-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "outline",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "solar-cell-type",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "output-current",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Current at Max Power"
+          },
+          {
+            "field": "open-circuit-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "short-circuit-current",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

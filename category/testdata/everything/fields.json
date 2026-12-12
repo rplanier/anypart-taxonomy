@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "fields": [
+    {
+      "key": "resistance",
+      "label": "Resistance",
+      "type": "number",
+      "unit": "ohm"
+    },
+    {
+      "key": "resistance",
+      "label": "Resistance",
+      "type": "number",
+      "unit": "ohm"
+    },
+    {
+      "key": "color",
+      "label": "Color",
+      "type": "choice",
+      "values": [
+        {
+          "key": "red",
+          "label": "Red"
+        },
+        {
+          "key": "blue",
+          "label": "Blue"
+        }
+      ]
+    },
+    {
+      "key": "pack",
+      "label": "Pack",
+      "type": "composed",
+      "template": "{cells}S"
+    }
+  ]
+}

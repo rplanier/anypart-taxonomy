@@ -1,0 +1,617 @@
+{
+  "version": 4,
+  "position": 4,
+  "category": {
+    "key": "fans-thermal",
+    "name": "Fans & Thermal",
+    "icon": "fan",
+    "children": [
+      {
+        "key": "fans-blowers",
+        "name": "Fans & Blowers",
+        "icon": "fan",
+        "title_text": "Fan",
+        "words": [
+          "fan",
+          "fans",
+          "blower",
+          "blowers",
+          "cooling fan",
+          "dc fan"
+        ],
+        "fields": [
+          {
+            "field": "fan-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "fan-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "axial"
+          },
+          {
+            "field": "supply-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "fan-connector",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "fan-bearing",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "airflow",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "static-pressure",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "rpm",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "noise",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Power"
+          },
+          {
+            "field": "ac-dc",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "ingress-protection",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "frame-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "fan-guards-filters",
+        "name": "Fan Guards & Filters",
+        "icon": "fan",
+        "title_text": "Fan Guard",
+        "words": [
+          "fan guard",
+          "fan guards",
+          "fan grill",
+          "fan filter",
+          "finger guard"
+        ],
+        "fields": [
+          {
+            "field": "fits-fan-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Fits"
+          },
+          {
+            "field": "fan-accessory-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "guard"
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "steel",
+              "nylon",
+              "aluminum",
+              "abs"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "heatsinks",
+        "name": "Heatsinks",
+        "icon": "heatsink",
+        "title_text": "Heatsink",
+        "words": [
+          "heatsink",
+          "heatsinks",
+          "heat sink",
+          "heat sinks"
+        ],
+        "fields": [
+          {
+            "field": "heatsink-fits",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "heatsink-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "dimensions",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "heatsink-mounting",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "thermal-resistance",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "default": "aluminum",
+            "values": [
+              "aluminum",
+              "copper"
+            ]
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "heat-pipes",
+        "name": "Heat Pipes",
+        "icon": "heatsink",
+        "title_text": "Heat Pipe",
+        "fields": [
+          {
+            "field": "diameter",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "heat-pipe-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "heat-pipe"
+          },
+          {
+            "field": "length",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "cooling-power",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "wick-type",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "default": "copper",
+            "values": [
+              "aluminum",
+              "copper"
+            ]
+          }
+        ],
+        "words": [
+          "heat pipe",
+          "heat pipes",
+          "vapor chamber"
+        ]
+      },
+      {
+        "key": "thermal-interface",
+        "name": "Thermal Pads",
+        "icon": "thermal",
+        "title_text": "Thermal Pad",
+        "words": [
+          "thermal pad",
+          "thermal pads",
+          "thermal tape",
+          "thermal interface",
+          "gap pad"
+        ],
+        "fields": [
+          {
+            "field": "thickness",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "thermal-interface-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "pad",
+              "tape",
+              "phase-change",
+              "graphite",
+              "gap-filler",
+              "insulator"
+            ]
+          },
+          {
+            "field": "thermal-conductivity",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "outline",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-sides",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "thermal-paste",
+        "name": "Thermal Paste & Adhesives",
+        "icon": "thermal",
+        "title_text": "Thermal Paste",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "thermal-interface-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "paste",
+              "putty",
+              "adhesive",
+              "potting"
+            ]
+          },
+          {
+            "field": "thermal-conductivity",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "thermal paste",
+          "thermal compound",
+          "thermal grease",
+          "thermal adhesive",
+          "thermal putty"
+        ]
+      },
+      {
+        "key": "peltier-modules",
+        "name": "Peltier Modules",
+        "icon": "thermal",
+        "title_text": "Peltier Module",
+        "words": [
+          "peltier",
+          "peltier module",
+          "tec",
+          "thermoelectric",
+          "thermoelectric cooler"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "peltier-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "tec"
+          },
+          {
+            "field": "outline",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "current-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Max Current"
+          },
+          {
+            "field": "cooling-power",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Qmax"
+          },
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Max Voltage"
+          },
+          {
+            "field": "delta-t-max",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "stages",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "heaters",
+        "name": "Heaters",
+        "icon": "heater",
+        "title_text": "Heater",
+        "words": [
+          "heater",
+          "heaters",
+          "heating element",
+          "heater pad"
+        ],
+        "fields": [
+          {
+            "field": "power-rating",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Power"
+          },
+          {
+            "field": "heater-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "max-temperature",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-sides",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "liquid-cooling",
+        "name": "Liquid Cooling",
+        "icon": "thermal",
+        "title_text": "Water Block",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "liquid-cooling-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "water-block"
+          },
+          {
+            "field": "fitting-thread",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Ports"
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "flow-rate",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "cooling-power",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "fits-fan-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Radiator Fan Size"
+          }
+        ],
+        "words": [
+          "water block",
+          "liquid cooling",
+          "water cooling",
+          "radiator",
+          "coolant pump"
+        ]
+      }
+    ]
+  }
+}

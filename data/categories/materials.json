@@ -1,0 +1,724 @@
+{
+  "version": 5,
+  "position": 9,
+  "renamed": {
+    "fabric-hook-loop": "felt-fabric"
+  },
+  "category": {
+    "key": "materials",
+    "name": "Materials",
+    "icon": "materials",
+    "skip_sources": [
+      "digikey",
+      "mouser"
+    ],
+    "children": [
+      {
+        "key": "sheet-plate",
+        "name": "Sheet & Plate",
+        "icon": "sheet",
+        "title_text": "Sheet",
+        "words": [
+          "sheet",
+          "sheets",
+          "plate",
+          "plates"
+        ],
+        "fields": [
+          {
+            "field": "thickness",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "sheet-material",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "sheet-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "grade",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Alloy or Grade"
+          }
+        ]
+      },
+      {
+        "key": "rod-bar",
+        "name": "Rod & Bar",
+        "icon": "rod",
+        "title_text": "Rod",
+        "words": [
+          "bar",
+          "bars",
+          "bar stock",
+          "round bar",
+          "flat bar",
+          "square bar",
+          "dowel",
+          "dowels"
+        ],
+        "fields": [
+          {
+            "field": "stock-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "stock-shape",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "round"
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "grade",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Alloy or Grade"
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "tube-pipe",
+        "name": "Tube & Pipe",
+        "icon": "tube",
+        "title_text": "Tube",
+        "words": [
+          "tube",
+          "tubes",
+          "pipe",
+          "pipes",
+          "carbon tube",
+          "square tube"
+        ],
+        "fields": [
+          {
+            "field": "tube-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "outside-diameter",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "wall-thickness",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "tube-shape",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "round"
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "grade",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Alloy or Grade"
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "magnets",
+        "name": "Magnets",
+        "icon": "magnet",
+        "title_text": "Magnet",
+        "words": [
+          "magnet",
+          "magnets",
+          "neodymium",
+          "neodymium magnet",
+          "rare earth magnet"
+        ],
+        "fields": [
+          {
+            "field": "magnet-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "magnet-shape",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "disc"
+          },
+          {
+            "field": "magnet-grade",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "magnetization",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "default": "axial"
+          },
+          {
+            "field": "magnet-coating",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "default": "nickel"
+          },
+          {
+            "field": "pull-force",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "foam",
+        "name": "Foam",
+        "icon": "foam",
+        "title_text": "Foam",
+        "words": [
+          "foam",
+          "foam sheet",
+          "foam sheets"
+        ],
+        "fields": [
+          {
+            "field": "thickness",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "foam-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-backed",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "sheet-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "stock-form",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "firmness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "rubber",
+        "name": "Rubber",
+        "icon": "sheet",
+        "title_text": "Rubber Sheet",
+        "fields": [
+          {
+            "field": "thickness",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "rubber",
+              "nbr",
+              "epdm",
+              "neoprene",
+              "silicone",
+              "fkm",
+              "sbr",
+              "butyl",
+              "polyurethane",
+              "fluorosilicone",
+              "cork"
+            ]
+          },
+          {
+            "field": "shore-a",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-backed",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "sheet-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "stock-form",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "rubber",
+          "rubber sheet",
+          "silicone sheet",
+          "neoprene sheet"
+        ]
+      },
+      {
+        "key": "felt-fabric",
+        "name": "Felt & Fabric",
+        "icon": "fabric",
+        "title_text": "Fabric",
+        "stock_unit": "length",
+        "words": [
+          "fabric",
+          "webbing",
+          "strap",
+          "straps",
+          "felt",
+          "felt pad"
+        ],
+        "fields": [
+          {
+            "field": "width",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "fabric-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "webbing",
+              "elastic",
+              "fabric",
+              "felt",
+              "mesh",
+              "buckle"
+            ]
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-backed",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "stock-form",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "values": [
+              "sheet",
+              "roll",
+              "strip"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "tubing-fittings",
+        "name": "Tubing & Fittings",
+        "icon": "tubing",
+        "title_text": "Tubing",
+        "stock_unit": "length",
+        "words": [
+          "tubing",
+          "hose",
+          "hoses",
+          "push fitting",
+          "push fittings",
+          "pneumatic fitting",
+          "hose barb"
+        ],
+        "fields": [
+          {
+            "field": "tubing-size",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outside-diameter",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "tubing-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "fitting-thread",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "max-pressure",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "o-rings-seals",
+        "name": "O-Rings & Seals",
+        "icon": "o-ring",
+        "title_text": "O-Ring",
+        "words": [
+          "o-ring",
+          "o-rings",
+          "oring",
+          "orings",
+          "o ring",
+          "o rings",
+          "seal",
+          "seals",
+          "gasket",
+          "gaskets"
+        ],
+        "fields": [
+          {
+            "field": "o-ring-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "cross-section",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "seal-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "o-ring"
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "default": "nbr"
+          },
+          {
+            "field": "as568-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "shore-a",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "outside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "rope-cord",
+        "name": "Rope, Cord & Wire Rope",
+        "icon": "rope",
+        "title_text": "Rope",
+        "stock_unit": "length",
+        "words": [
+          "rope",
+          "ropes",
+          "cord",
+          "cords",
+          "paracord",
+          "wire rope",
+          "string",
+          "twine"
+        ],
+        "fields": [
+          {
+            "field": "diameter",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "rope-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "rope"
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "tensile-force",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Breaking Strength"
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "version": 6,
+  "position": 10,
+  "category": {
+    "key": "supplies",
+    "name": "Supplies",
+    "icon": "supplies",
+    "skip_sources": [
+      "digikey",
+      "mouser"
+    ],
+    "children": [
+      {
+        "key": "solder",
+        "name": "Solder",
+        "icon": "solder",
+        "title_text": "Solder",
+        "stock_unit": "weight",
+        "words": [
+          "solder",
+          "solder wire",
+          "solder bar"
+        ],
+        "fields": [
+          {
+            "field": "solder-alloy",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "solder-form",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "wire",
+            "values": [
+              "wire",
+              "bar",
+              "preform"
+            ]
+          },
+          {
+            "field": "solder-diameter",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "flux-type",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "solder-paste",
+        "name": "Solder Paste",
+        "icon": "solder",
+        "title_text": "Solder Paste",
+        "fields": [
+          {
+            "field": "solder-alloy",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "paste-type",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "flux-type",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "solder paste",
+          "paste solder"
+        ]
+      },
+      {
+        "key": "flux",
+        "name": "Flux",
+        "icon": "flux",
+        "title_text": "Flux",
+        "words": [
+          "flux",
+          "flux pen",
+          "flux paste",
+          "tacky flux",
+          "soldering flux"
+        ],
+        "fields": [
+          {
+            "field": "flux-type",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "flux-form",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "solder-wick",
+        "name": "Solder Wick",
+        "icon": "solder",
+        "title_text": "Solder Wick",
+        "words": [
+          "solder wick",
+          "desoldering braid",
+          "desoldering wick",
+          "wick",
+          "braid"
+        ],
+        "fields": [
+          {
+            "field": "width",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "flux-type",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "no-clean",
+              "rosin",
+              "solid"
+            ]
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "adhesives",
+        "name": "Adhesives",
+        "icon": "adhesive",
+        "title_text": "Adhesive",
+        "words": [
+          "glue",
+          "glues",
+          "adhesive",
+          "adhesives",
+          "threadlocker",
+          "loctite",
+          "epoxy",
+          "super glue",
+          "hot glue"
+        ],
+        "fields": [
+          {
+            "field": "grade",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Stick Diameter"
+          },
+          {
+            "field": "working-time",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "tapes",
+        "name": "Tapes",
+        "icon": "tape",
+        "title_text": "Tape",
+        "words": [
+          "tape",
+          "tapes"
+        ],
+        "fields": [
+          {
+            "field": "width",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "tape-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "tape-adhesive",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Backing"
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "lubricants",
+        "name": "Lubricants",
+        "icon": "lubricant",
+        "title_text": "Lubricant",
+        "words": [
+          "lubricant",
+          "lubricants",
+          "grease",
+          "oil",
+          "lube"
+        ],
+        "fields": [
+          {
+            "field": "grade",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "lubricant-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "abrasives",
+        "name": "Abrasives",
+        "icon": "abrasive",
+        "title_text": "Sandpaper",
+        "words": [
+          "sandpaper",
+          "abrasive",
+          "abrasives",
+          "sanding",
+          "sanding disc",
+          "sanding discs",
+          "grit"
+        ],
+        "fields": [
+          {
+            "field": "grit",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "abrasive-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "sheet"
+          },
+          {
+            "field": "abrasive-material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "sheet-size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "cleaning",
+        "name": "Cleaning",
+        "icon": "cleaning",
+        "title_text": "Cleaner",
+        "words": [
+          "cleaner",
+          "cleaners",
+          "cleaning",
+          "swabs",
+          "wipes",
+          "alcohol"
+        ],
+        "fields": [
+          {
+            "field": "purity",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "cleaning-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "esd-safe",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "coatings-chemicals",
+        "name": "Coatings & Chemicals",
+        "icon": "chemical",
+        "title_text": "Chemical",
+        "words": [
+          "conformal coating",
+          "etchant",
+          "chemical",
+          "chemicals",
+          "coating",
+          "paint",
+          "paints"
+        ],
+        "fields": [
+          {
+            "field": "grade",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "chemical-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "coating-chemistry",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "labels-markers",
+        "name": "Labels & Markers",
+        "icon": "label",
+        "title_text": "Label",
+        "words": [
+          "label",
+          "labels",
+          "label tape",
+          "marker",
+          "markers"
+        ],
+        "fields": [
+          {
+            "field": "outline-size",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "label-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "for-use-with",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Printer"
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "bags-packaging",
+        "name": "Bags & Packaging",
+        "icon": "bag",
+        "title_text": "Bag",
+        "words": [
+          "bag",
+          "bags",
+          "zip bag",
+          "zip bags",
+          "anti-static bag",
+          "esd bag",
+          "desiccant",
+          "silica gel"
+        ],
+        "fields": [
+          {
+            "field": "outline-size",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "identifying",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "bag-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "zip"
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

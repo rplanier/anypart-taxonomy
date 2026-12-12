@@ -1,0 +1,1827 @@
+{
+  "version": 11,
+  "position": 6,
+  "renamed": {
+    "brackets-din-rail": "brackets"
+  },
+  "category": {
+    "key": "hardware",
+    "name": "Hardware",
+    "icon": "hardware",
+    "skip_sources": [
+      "digikey",
+      "mouser"
+    ],
+    "children": [
+      {
+        "key": "fasteners",
+        "name": "Fasteners",
+        "icon": "fasteners",
+        "when_taken": "used_up",
+        "words": [
+          "fastener",
+          "fasteners"
+        ],
+        "fields": [
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "default_when": {
+              "finish:black-oxide": "alloy-steel-12.9"
+            }
+          },
+          {
+            "field": "finish",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "defines_variant": true,
+            "default": "plain",
+            "default_rule": "when_normally_uncoated"
+          }
+        ],
+        "children": [
+          {
+            "key": "machine-screws-bolts",
+            "name": "Machine Screws & Bolts",
+            "icon": "screw",
+            "title_text": "Machine Screw",
+            "badge_field": "thread-size",
+            "words": [
+              "screw",
+              "screws",
+              "bolt",
+              "bolts",
+              "machine screw",
+              "machine screws",
+              "cap screw"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "head",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "hex",
+                "default_when": {
+                  "head:pan": "phillips",
+                  "head:round": "phillips",
+                  "head:truss": "phillips",
+                  "head:hex": "external-hex",
+                  "head:flange-hex": "external-hex",
+                  "head:thumb": "none",
+                  "head:oval": "phillips",
+                  "head:cheese": "slotted",
+                  "head:fillister": "slotted",
+                  "head:binding": "slotted",
+                  "head:carriage": "none",
+                  "head:wing": "none",
+                  "head:hex-washer": "external-hex"
+                }
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "threading",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "right-hand"
+              }
+            ]
+          },
+          {
+            "key": "set-screws",
+            "name": "Set Screws",
+            "icon": "screw",
+            "title_text": "Set Screw",
+            "badge_field": "thread-size",
+            "words": [
+              "set screw",
+              "set screws",
+              "grub screw",
+              "grub screws",
+              "set",
+              "grub",
+              "sss"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "set-screw-point",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "cup"
+              },
+              {
+                "field": "drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "hex"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "shoulder-screws",
+            "name": "Shoulder Screws",
+            "icon": "screw",
+            "title_text": "Shoulder Screw",
+            "words": [
+              "shoulder screw",
+              "shoulder screws",
+              "shoulder bolt",
+              "shoulder bolts",
+              "shss"
+            ],
+            "fields": [
+              {
+                "field": "shoulder-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "shoulder-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shoulder-length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "thread-size",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "hex"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "threaded-rod",
+            "name": "Threaded Rod & Studs",
+            "icon": "threaded-rod",
+            "title_text": "Threaded Rod",
+            "badge_field": "thread-size",
+            "words": [
+              "threaded rod",
+              "threaded rods",
+              "all thread",
+              "allthread",
+              "stud",
+              "studs",
+              "studding",
+              "threaded bar"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "rod-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "rod"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "right-hand"
+              }
+            ]
+          },
+          {
+            "key": "eye-bolts-hooks",
+            "name": "Eye Bolts, U-Bolts & Hooks",
+            "icon": "hook",
+            "title_text": "Eye Bolt",
+            "badge_field": "thread-size",
+            "words": [
+              "eye bolt",
+              "eye bolts",
+              "eyebolt",
+              "u-bolt",
+              "u-bolts",
+              "u bolt",
+              "hook",
+              "hooks"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Shank Length"
+              },
+              {
+                "field": "eye-bolt-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Eye Size"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "working-load-limit",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "self-tapping-screws",
+            "name": "Self-Tapping Screws",
+            "icon": "screw",
+            "title_text": "Self-Tapping Screw",
+            "badge_field": "screw-gauge",
+            "words": [
+              "self tapping screw",
+              "self-tapping screw",
+              "self tapping screws",
+              "self-tapping screws",
+              "self tapping",
+              "self-tapping",
+              "sheet metal screw",
+              "sheet metal screws",
+              "tapping screw",
+              "tek screw",
+              "lath screw"
+            ],
+            "fields": [
+              {
+                "field": "gauge-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "screw-gauge",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Size"
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "self-tapping-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "sheet-metal"
+              },
+              {
+                "field": "head",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "phillips",
+                "default_when": {
+                  "head:hex-washer": "external-hex"
+                }
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "screw-point",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default_when": {
+                  "self-tapping-type:self-drilling": "drill"
+                }
+              }
+            ]
+          },
+          {
+            "key": "wood-screws",
+            "name": "Wood Screws",
+            "icon": "screw",
+            "title_text": "Wood Screw",
+            "badge_field": "screw-gauge",
+            "words": [
+              "wood screw",
+              "wood screws",
+              "lag",
+              "lag screw",
+              "lag screws",
+              "lag bolt",
+              "drywall screw",
+              "drywall screws",
+              "deck screw",
+              "deck screws",
+              "drywall"
+            ],
+            "fields": [
+              {
+                "field": "gauge-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "screw-gauge",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Gauge"
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "head",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "phillips",
+                "default_when": {
+                  "head:hex": "external-hex"
+                }
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "threading",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "t-slot-fasteners",
+            "name": "T-Slot & Extrusion Fasteners",
+            "icon": "nut",
+            "title_text": "T-Nut",
+            "badge_field": "thread-size",
+            "words": [
+              "t-nut",
+              "t-nuts",
+              "tnut",
+              "tnuts",
+              "t-slot nut",
+              "t-slot nuts",
+              "hammer nut",
+              "roll-in nut",
+              "drop-in nut"
+            ],
+            "fields": [
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "t-nut-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "drop-in"
+              },
+              {
+                "field": "extrusion-profile",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Fits"
+              },
+              {
+                "field": "slot-size",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "nuts",
+            "name": "Nuts",
+            "icon": "nut",
+            "title_text": "Nut",
+            "badge_field": "thread-size",
+            "words": [
+              "nut",
+              "nuts",
+              "nyloc",
+              "lock nut"
+            ],
+            "fields": [
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "nut-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "hex"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Width Across Flats"
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Height"
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "washers",
+            "name": "Washers",
+            "icon": "washer",
+            "title_text": "Washer",
+            "badge_field": "thread-size",
+            "words": [
+              "washer",
+              "washers"
+            ],
+            "fields": [
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Screw Size"
+              },
+              {
+                "field": "washer-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "flat"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "threaded-inserts",
+            "name": "Threaded Inserts",
+            "icon": "insert",
+            "title_text": "Threaded Insert",
+            "badge_field": "thread-size",
+            "words": [
+              "insert",
+              "inserts",
+              "threaded insert",
+              "threaded inserts",
+              "heat set insert",
+              "heat-set insert",
+              "rivet nut",
+              "rivnut",
+              "helicoil"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "insert-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "heat-set"
+              },
+              {
+                "field": "outside-diameter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default_when": {
+                  "insert-type:heat-set": "brass",
+                  "insert-type:helical": "stainless-a2"
+                }
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "standoffs-spacers",
+            "name": "Standoffs & Spacers",
+            "icon": "standoff",
+            "title_text": "Standoff",
+            "badge_field": "thread-size",
+            "words": [
+              "standoff",
+              "standoffs",
+              "spacer",
+              "spacers",
+              "pcb standoff",
+              "pcb standoffs"
+            ],
+            "fields": [
+              {
+                "field": "fastener-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "standoff-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "standoff-shape",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "hex"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Body Size"
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "pcb-supports",
+            "name": "PCB Supports & Card Guides",
+            "icon": "standoff",
+            "title_text": "PCB Support",
+            "fields": [
+              {
+                "field": "length",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "defines_variant": true,
+                "label": "Board Spacing"
+              },
+              {
+                "field": "board-hold",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "chassis-mount",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "board-hole",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "panel-hole",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Chassis Hole"
+              },
+              {
+                "field": "board-thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "panel-thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "pcb support",
+              "snap-in standoff",
+              "card guide",
+              "pcb spacer clip"
+            ]
+          },
+          {
+            "key": "rivets",
+            "name": "Rivets",
+            "icon": "rivet",
+            "title_text": "Rivet",
+            "words": [
+              "rivet",
+              "rivets"
+            ],
+            "fields": [
+              {
+                "field": "diameter-length",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "rivet-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "blind"
+              },
+              {
+                "field": "rivet-head",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "dome"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "grip-range",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "panel-hole",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Hole Size"
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "pins",
+            "name": "Pins",
+            "icon": "pin",
+            "title_text": "Pin",
+            "words": [
+              "dowel pin",
+              "dowel pins",
+              "roll pin",
+              "roll pins",
+              "cotter pin",
+              "cotter pins",
+              "split pin",
+              "clevis pin",
+              "spring pin"
+            ],
+            "fields": [
+              {
+                "field": "diameter-length",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "pin-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "retaining-rings",
+            "name": "Retaining Rings & Clips",
+            "icon": "retaining-ring",
+            "title_text": "Retaining Ring",
+            "words": [
+              "retaining ring",
+              "retaining rings",
+              "circlip",
+              "circlips",
+              "e-clip",
+              "e-clips",
+              "snap ring",
+              "snap rings"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Shaft or Bore Size"
+              },
+              {
+                "field": "retaining-ring-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "spring-steel"
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wall-anchors",
+            "name": "Wall Anchors",
+            "icon": "anchor",
+            "title_text": "Wall Anchor",
+            "words": [
+              "wall anchor",
+              "wall anchors",
+              "anchor",
+              "anchors",
+              "wall plug",
+              "wall plugs",
+              "drywall anchor",
+              "toggle bolt"
+            ],
+            "fields": [
+              {
+                "field": "diameter-length",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Hole Size"
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "anchor-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "screw-gauge",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Screw Size"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "nails-brads",
+            "name": "Nails & Brads",
+            "icon": "nail",
+            "title_text": "Nail",
+            "words": [
+              "nail",
+              "nails",
+              "brad",
+              "brads",
+              "staple",
+              "staples",
+              "pin nails"
+            ],
+            "fields": [
+              {
+                "field": "length",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "nail-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "common"
+              },
+              {
+                "field": "nail-size",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fittings",
+        "name": "Fittings",
+        "icon": "fittings",
+        "fields": [
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "children": [
+          {
+            "key": "hinges",
+            "name": "Hinges",
+            "icon": "hinge",
+            "title_text": "Hinge",
+            "words": [
+              "hinge",
+              "hinges"
+            ],
+            "fields": [
+              {
+                "field": "outline-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Open Width"
+              },
+              {
+                "field": "height",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Length"
+              },
+              {
+                "field": "hinge-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "butt"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "opening-angle",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Screw Size"
+              }
+            ]
+          },
+          {
+            "key": "latches-locks",
+            "name": "Latches & Locks",
+            "icon": "latch",
+            "title_text": "Latch",
+            "words": [
+              "latches",
+              "catch",
+              "catches",
+              "draw latch",
+              "toggle latch",
+              "magnetic catch",
+              "cam lock"
+            ],
+            "fields": [
+              {
+                "field": "size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "latch-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "keyed",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "panel-hole",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Panel Cutout"
+              },
+              {
+                "field": "panel-thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "handles",
+            "name": "Handles",
+            "icon": "handle",
+            "title_text": "Handle",
+            "words": [
+              "handle",
+              "handles",
+              "drawer pull",
+              "drawer pulls"
+            ],
+            "fields": [
+              {
+                "field": "hole-spacing",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "handle-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "pull"
+              },
+              {
+                "field": "thread-size",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Thread"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Projection"
+              }
+            ]
+          },
+          {
+            "key": "knobs",
+            "name": "Knobs",
+            "icon": "knob",
+            "title_text": "Knob",
+            "words": [
+              "knob",
+              "knobs"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "knob-style",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "shaft-diameter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shaft-style",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "knob-mounting",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "knob-grip",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "feet-bumpers",
+            "name": "Feet & Bumpers",
+            "icon": "foot",
+            "title_text": "Foot",
+            "words": [
+              "foot",
+              "feet",
+              "bumper",
+              "bumpers",
+              "rubber feet",
+              "rubber foot",
+              "bumpon",
+              "bump on"
+            ],
+            "fields": [
+              {
+                "field": "diameter-height",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "foot-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "adhesive-bumper"
+              },
+              {
+                "field": "bumper-shape",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shore-a",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "thread-size",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Stud Thread"
+              }
+            ]
+          },
+          {
+            "key": "brackets",
+            "name": "Brackets",
+            "icon": "bracket",
+            "title_text": "Bracket",
+            "words": [
+              "bracket",
+              "brackets",
+              "angle bracket",
+              "l bracket",
+              "corner brace",
+              "mending plate"
+            ],
+            "fields": [
+              {
+                "field": "outline-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "bracket-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "angle",
+                  "corner-brace",
+                  "flat",
+                  "t-plate",
+                  "shelf",
+                  "z",
+                  "hook"
+                ]
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "din-rail",
+            "name": "DIN Rail",
+            "icon": "bracket",
+            "title_text": "DIN Rail",
+            "fields": [
+              {
+                "field": "outline-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Depth"
+              },
+              {
+                "field": "din-rail-profile",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "top-hat"
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "slotted",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "din rail",
+              "din rail clip",
+              "din clip"
+            ]
+          },
+          {
+            "key": "hole-plugs",
+            "name": "Hole Plugs",
+            "icon": "hole-plug",
+            "title_text": "Hole Plug",
+            "words": [
+              "hole plug",
+              "hole plugs",
+              "blanking plug",
+              "blanking plugs",
+              "end cap plug"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Hole Size"
+              },
+              {
+                "field": "plug-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "hole-plug"
+              },
+              {
+                "field": "panel-thickness",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Flange Diameter"
+              }
+            ]
+          },
+          {
+            "key": "hose-clamps",
+            "name": "Hose Clamps",
+            "icon": "retaining-ring",
+            "title_text": "Hose Clamp",
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Clamp Range"
+              },
+              {
+                "field": "hose-clamp-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "worm"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Band Width"
+              }
+            ],
+            "words": [
+              "hose clamp",
+              "hose clamps",
+              "worm clamp",
+              "pipe clamp",
+              "spring clamp"
+            ]
+          },
+          {
+            "key": "hook-loop",
+            "name": "Hook-and-Loop & Reclosable Fasteners",
+            "icon": "fabric",
+            "title_text": "Hook-and-Loop",
+            "stock_unit": "length",
+            "fields": [
+              {
+                "field": "width",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "hook-loop-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "pair"
+              },
+              {
+                "field": "adhesive-backed",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Dot Diameter"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "hook and loop",
+              "hook-and-loop",
+              "velcro",
+              "dual lock",
+              "reclosable fastener"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1359 @@
+{
+  "version": 8,
+  "position": 1,
+  "category": {
+    "key": "modules-boards",
+    "name": "Modules & Boards",
+    "icon": "modules",
+    "when_taken": "both_check_out_first",
+    "children": [
+      {
+        "key": "development-boards",
+        "name": "Development Boards",
+        "icon": "board",
+        "title_text": "Dev Board",
+        "words": [
+          "dev board",
+          "development board",
+          "dev boards",
+          "development boards",
+          "devkit",
+          "arduino",
+          "esp32 board",
+          "pico board",
+          "microcontroller board",
+          "xiao",
+          "seeed xiao",
+          "feather",
+          "qt py",
+          "itsybitsy",
+          "trinket",
+          "thing plus",
+          "wemos",
+          "d1 mini",
+          "nodemcu",
+          "devkitc",
+          "seeeduino",
+          "m5stack",
+          "lilygo",
+          "ttgo",
+          "heltec",
+          "blue pill",
+          "black pill",
+          "pro micro",
+          "pro mini",
+          "teensy",
+          "esp32 devkit",
+          "wemos d1 mini"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "chip",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "wireless",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "connector-family",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "USB",
+            "values": [
+              "usb-c",
+              "usb-micro-b",
+              "usb-mini-b",
+              "usb-a",
+              "usb-b"
+            ]
+          },
+          {
+            "field": "fits-platform",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Form Factor"
+          },
+          {
+            "field": "core",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "flash-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Flash"
+          },
+          {
+            "field": "ram-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "RAM"
+          },
+          {
+            "field": "logic-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "frequency",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Clock"
+          },
+          {
+            "field": "io-count",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "GPIO"
+          },
+          {
+            "field": "headers-soldered",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "battery-charging",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "board-type",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "evaluation-boards",
+        "name": "Evaluation Boards",
+        "icon": "board",
+        "title_text": "Evaluation Board",
+        "words": [
+          "evaluation board",
+          "evaluation boards",
+          "eval board",
+          "eval boards",
+          "evb",
+          "evaluation kit",
+          "eval kit"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "chip",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "single-board-computers",
+        "name": "Single-Board Computers",
+        "icon": "board",
+        "title_text": "Single-Board Computer",
+        "words": [
+          "single board computer",
+          "single-board computer",
+          "sbc",
+          "raspberry pi",
+          "orange pi",
+          "rock pi",
+          "banana pi",
+          "beaglebone",
+          "jetson",
+          "odroid",
+          "compute module"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "ram-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "chip",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "SoC"
+          },
+          {
+            "field": "wireless",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "storage-capacity",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Onboard Storage"
+          },
+          {
+            "field": "core",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "shields-hats",
+        "name": "Shields, HATs & Expansion Boards",
+        "icon": "board",
+        "title_text": "Expansion Board",
+        "words": [
+          "shield",
+          "shields",
+          "hat",
+          "hats",
+          "expansion board",
+          "featherwing"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "expansion-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "fits-platform",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "board-function",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "chip",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "breakout-boards",
+        "name": "Breakout & Adapter Boards",
+        "icon": "breadboard",
+        "title_text": "Breakout Board",
+        "fields": [
+          {
+            "field": "package",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Accepts"
+          },
+          {
+            "field": "adapter-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "positions",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "pitch",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "breakout board",
+          "adapter board",
+          "sop to dip adapter",
+          "breakout"
+        ]
+      },
+      {
+        "key": "sensor-modules",
+        "name": "Sensor Modules",
+        "icon": "sensor",
+        "title_text": "Sensor Module",
+        "words": [
+          "sensor module",
+          "sensor board",
+          "sensor breakout",
+          "ultrasonic module",
+          "pir module",
+          "gas sensor module",
+          "temperature module",
+          "humidity module",
+          "imu module",
+          "grove sensor"
+        ],
+        "fields": [
+          {
+            "field": "chip",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Sensor"
+          },
+          {
+            "field": "measures",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "logic-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "fits-platform",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Connector System"
+          },
+          {
+            "field": "headers-soldered",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "laser-modules",
+        "name": "Laser Modules",
+        "icon": "laser",
+        "title_text": "Laser Module",
+        "words": [
+          "laser dot module",
+          "laser line module",
+          "laser cross module",
+          "laser diode module",
+          "red dot laser"
+        ],
+        "fields": [
+          {
+            "field": "wavelength",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "output-power",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "camera-modules",
+        "name": "Camera Modules",
+        "icon": "camera",
+        "title_text": "Camera Module",
+        "words": [
+          "camera",
+          "camera module",
+          "camera modules",
+          "cam"
+        ],
+        "fields": [
+          {
+            "field": "chip",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Sensor"
+          },
+          {
+            "field": "interface",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "dvp",
+              "mipi-csi",
+              "usb",
+              "spi",
+              "uart"
+            ]
+          },
+          {
+            "field": "camera-lens",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "fits-platform",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Fits"
+          },
+          {
+            "field": "megapixels",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "lens-mount",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "wireless-modules",
+        "name": "Wireless Modules",
+        "icon": "wireless",
+        "title_text": "Wireless Module",
+        "words": [
+          "wireless module",
+          "radio module",
+          "rf module",
+          "wifi module",
+          "bluetooth module",
+          "lora module",
+          "wroom",
+          "wrover",
+          "esp module",
+          "esp32 module",
+          "esp8266 module",
+          "nrf module",
+          "radio board"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "wireless",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "rf-band",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "antenna-option",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "chip",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "flash-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Flash"
+          },
+          {
+            "field": "rf-output-power",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "rx-sensitivity",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "gnss-modules",
+        "name": "GNSS Modules",
+        "icon": "wireless",
+        "title_text": "GPS Module",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "gnss-constellations",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "antenna-option",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "chip",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "rx-sensitivity",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "gps module",
+          "gnss module",
+          "gps receiver"
+        ]
+      },
+      {
+        "key": "display-modules",
+        "name": "Display Modules",
+        "icon": "display",
+        "title_text": "Display Module",
+        "words": [
+          "display",
+          "display module",
+          "displays",
+          "screen",
+          "lcd",
+          "oled",
+          "oled module",
+          "lcd module",
+          "tft display",
+          "tft module",
+          "e-paper",
+          "e-ink",
+          "epaper"
+        ],
+        "fields": [
+          {
+            "field": "display-resolution",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "display-tech",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "display-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "controller",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "display-color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "touchscreen",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "backlight",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "operating-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "columns",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "rows",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "input-modules",
+        "name": "Input Modules",
+        "icon": "sensor",
+        "title_text": "Input Module",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "input-module-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "logic-voltage",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "keys",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "keypad module",
+          "joystick module",
+          "rotary encoder module",
+          "button module",
+          "membrane keypad",
+          "keypad"
+        ]
+      },
+      {
+        "key": "led-strips",
+        "name": "LED Strips, Rings & Matrices",
+        "icon": "led-strip",
+        "title_text": "LED Strip",
+        "stock_unit": "length",
+        "badge_field": "color",
+        "words": [
+          "led strip",
+          "led strips",
+          "neopixel",
+          "led tape",
+          "led ring",
+          "led matrix"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "LED"
+          },
+          {
+            "field": "led-strip-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "strip"
+          },
+          {
+            "field": "led-density",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "led-count",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Voltage"
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "values": [
+              "red",
+              "green",
+              "blue",
+              "white",
+              "warm-white",
+              "rgb"
+            ]
+          },
+          {
+            "field": "ingress-protection",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "color-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "motor-driver-modules",
+        "name": "Motor Driver Modules",
+        "icon": "motor-driver",
+        "title_text": "Motor Driver Module",
+        "words": [
+          "motor driver module",
+          "motor driver board",
+          "stepper driver",
+          "stepstick",
+          "h-bridge module",
+          "h-bridge board",
+          "stepper driver board"
+        ],
+        "fields": [
+          {
+            "field": "chip",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "motor-driver-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "output-current",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Current"
+          },
+          {
+            "field": "load-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Motor Voltage"
+          },
+          {
+            "field": "driver-form",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "channels",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Motors"
+          },
+          {
+            "field": "microstepping",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "logic-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "relay-modules",
+        "name": "Relay Modules",
+        "icon": "relay",
+        "title_text": "Relay Module",
+        "words": [
+          "relay module",
+          "relay modules",
+          "relay board"
+        ],
+        "fields": [
+          {
+            "field": "channels",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "coil-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "current-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Contact Rating"
+          },
+          {
+            "field": "trigger-level",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "isolated",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "ac-voltage-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Contact Voltage"
+          },
+          {
+            "field": "logic-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "audio-modules",
+        "name": "Audio Modules",
+        "icon": "speaker",
+        "title_text": "Audio Module",
+        "words": [
+          "audio module",
+          "amplifier board",
+          "amp board",
+          "mp3 module",
+          "amplifier module",
+          "dfplayer"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "audio-module-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "output-power",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "channels",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "amplifier-class",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "impedance",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Load Impedance"
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "interface-modules",
+        "name": "Interface Modules",
+        "icon": "usb",
+        "title_text": "Interface Module",
+        "words": [
+          "interface module",
+          "usb serial adapter",
+          "ftdi",
+          "level shifter board",
+          "rs485 module",
+          "can module",
+          "usb ttl adapter",
+          "level shifter module",
+          "logic level converter"
+        ],
+        "fields": [
+          {
+            "field": "chip",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "interface-function",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "logic-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "connector-family",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Connector",
+            "values": [
+              "usb-c",
+              "usb-micro-b",
+              "usb-mini-b",
+              "usb-a",
+              "de-9",
+              "rj45"
+            ]
+          },
+          {
+            "field": "isolated",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "channels",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "panel-meters",
+        "name": "Panel Meters",
+        "icon": "gauge",
+        "title_text": "Panel Meter",
+        "words": [
+          "panel meter",
+          "panel meters",
+          "voltmeter",
+          "ammeter",
+          "volt meter"
+        ],
+        "fields": [
+          {
+            "field": "meter-range",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "meter-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "display-digits",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "meter-wiring",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Display Color",
+            "values": [
+              "red",
+              "green",
+              "blue",
+              "yellow",
+              "white"
+            ]
+          },
+          {
+            "field": "supply-voltage",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "programmers-debuggers",
+        "name": "Programmers & Debuggers",
+        "icon": "programmer",
+        "title_text": "Programmer",
+        "words": [
+          "programmer",
+          "programmers",
+          "debugger",
+          "debuggers",
+          "st-link",
+          "usbasp",
+          "j-link"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "programmer-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "programmer-target",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "interface",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "prototyping-boards",
+        "name": "Prototyping Boards",
+        "icon": "breadboard",
+        "title_text": "Prototyping Board",
+        "words": [
+          "perfboard",
+          "stripboard",
+          "protoboard",
+          "prototype board",
+          "proto board"
+        ],
+        "fields": [
+          {
+            "field": "outline",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "proto-board-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "perfboard",
+              "stripboard",
+              "proto-pcb",
+              "copper-clad"
+            ]
+          },
+          {
+            "field": "pitch",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "board-sides",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "plated-holes",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "breadboards",
+        "name": "Breadboards",
+        "icon": "breadboard",
+        "title_text": "Breadboard",
+        "fields": [
+          {
+            "field": "tie-points",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "breadboard-part",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "board"
+          }
+        ],
+        "words": [
+          "breadboard",
+          "breadboards",
+          "solderless breadboard"
+        ]
+      },
+      {
+        "key": "memory-cards",
+        "name": "Memory Cards",
+        "icon": "memory-card",
+        "title_text": "Memory Card",
+        "words": [
+          "memory card",
+          "memory cards",
+          "sd card",
+          "microsd",
+          "micro sd"
+        ],
+        "fields": [
+          {
+            "field": "storage-capacity",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "card-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "microsd"
+          },
+          {
+            "field": "card-speed",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

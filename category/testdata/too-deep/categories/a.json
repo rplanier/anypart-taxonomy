@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "position": 1,
+  "category": {
+    "key": "a",
+    "name": "A",
+    "icon": "part",
+    "children": [
+      {
+        "key": "b",
+        "name": "B",
+        "icon": "part",
+        "children": [
+          {
+            "key": "c",
+            "name": "C",
+            "icon": "part",
+            "children": [
+              {
+                "key": "d",
+                "name": "D",
+                "icon": "part",
+                "children": [
+                  {
+                    "key": "e",
+                    "name": "E",
+                    "icon": "part"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

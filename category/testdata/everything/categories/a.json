@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "position": 1,
+  "renamed": {
+    "x": "nowhere"
+  },
+  "category": {
+    "key": "a",
+    "name": "A",
+    "icon": "part",
+    "fields": [
+      {
+        "field": "ghost",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true
+      },
+      {
+        "field": "color",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true,
+        "values": [
+          "green"
+        ]
+      }
+    ],
+    "children": [
+      {
+        "key": "thing",
+        "name": "Thing",
+        "icon": "part",
+        "fields": [
+          {
+            "field": "pack",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

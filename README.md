@@ -10,8 +10,14 @@ everywhere.
   conversions to each measure's base unit.
 - `data/makers.json`: makers with their other spellings, former names and divisions, and Wikidata
   items. A company bought by another stays a maker of its own.
+- `data/categories`: AnyPart's starter category tree, one file per top-level category, and
+  `data/fields.json`, the fields the categories link: their types, units and choice values. A
+  category lists the fields its parts carry and how each is used; its children inherit them.
 - `value`: reads and writes values such as `4k7`, `100nF`, `-40 to 85°C` or `1/4W 5%` as exact
   decimals in the base unit, and converts between units.
+- `category`: loads the categories and fields into typed values and checks them: every link names
+  a known field, narrowed values exist, composed fields name fields the category has, units belong
+  to a measure, keys are unique, and renamed categories point at a category that exists.
 - `maker`: finds the maker a name stands for, however it is spelled.
 - `partnumber`: normalizes part numbers and groups packaging variants.
 

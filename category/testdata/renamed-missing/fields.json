@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "fields": [
+    {
+      "key": "resistance",
+      "label": "Resistance",
+      "type": "number",
+      "unit": "ohm"
+    }
+  ]
+}

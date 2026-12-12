@@ -1,0 +1,1731 @@
+{
+  "version": 4,
+  "position": 5,
+  "category": {
+    "key": "motors-motion",
+    "name": "Motors & Motion",
+    "icon": "motor",
+    "children": [
+      {
+        "key": "motors-actuators",
+        "name": "Motors & Actuators",
+        "icon": "motor",
+        "fields": [
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Voltage"
+          }
+        ],
+        "children": [
+          {
+            "key": "stepper-motors",
+            "name": "Stepper Motors",
+            "icon": "stepper",
+            "title_text": "Stepper Motor",
+            "words": [
+              "stepper",
+              "steppers",
+              "stepper motor",
+              "stepper motors"
+            ],
+            "fields": [
+              {
+                "field": "nema-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Body Length"
+              },
+              {
+                "field": "torque",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Holding Torque"
+              },
+              {
+                "field": "current-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Rated Current"
+              },
+              {
+                "field": "step-angle",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "stepper-winding",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true,
+                "default": "bipolar"
+              },
+              {
+                "field": "shaft-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shaft-style",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shaft-length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Voltage"
+              },
+              {
+                "field": "dc-resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Coil Resistance"
+              },
+              {
+                "field": "gear-ratio",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "stepper-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "hybrid"
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Connector"
+              },
+              {
+                "field": "type-number",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Model"
+              }
+            ]
+          },
+          {
+            "key": "dc-motors",
+            "name": "DC Motors",
+            "icon": "motor",
+            "title_text": "DC Motor",
+            "words": [
+              "dc motor",
+              "dc motors",
+              "motor",
+              "motors",
+              "brushed motor",
+              "coreless motor"
+            ],
+            "fields": [
+              {
+                "field": "motor-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "dc-motor-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "brushed",
+                "values": [
+                  "brushed",
+                  "coreless"
+                ]
+              },
+              {
+                "field": "voltage-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "rpm",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "No-Load Speed"
+              },
+              {
+                "field": "shaft-diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "torque",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Torque"
+              },
+              {
+                "field": "peak-torque",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Stall Torque"
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Current"
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Body Diameter"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Body Length"
+              },
+              {
+                "field": "shaft-style",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shaft-length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "feedback",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "gear-motors",
+            "name": "Gear Motors",
+            "icon": "motor",
+            "title_text": "Gear Motor",
+            "fields": [
+              {
+                "field": "motor-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "rpm",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Output Speed"
+              },
+              {
+                "field": "gear-ratio",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shaft-diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "torque",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Torque"
+              },
+              {
+                "field": "peak-torque",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Stall Torque"
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Current"
+              },
+              {
+                "field": "gear-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Gearbox",
+                "values": [
+                  "spur",
+                  "planetary",
+                  "worm"
+                ]
+              },
+              {
+                "field": "feedback",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shaft-style",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shaft-length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "gear motor",
+              "gearmotor",
+              "geared motor",
+              "tt motor"
+            ]
+          },
+          {
+            "key": "brushless-motors",
+            "name": "Brushless Motors",
+            "icon": "motor",
+            "title_text": "Brushless Motor",
+            "words": [
+              "brushless",
+              "brushless motor",
+              "brushless motors",
+              "bldc",
+              "bldc motor",
+              "outrunner"
+            ],
+            "fields": [
+              {
+                "field": "stator-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "motor-kv",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "cell-config",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Rated Cells"
+              },
+              {
+                "field": "cells",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Cells"
+              },
+              {
+                "field": "shaft-diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bldc-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "outrunner"
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Current"
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Power"
+              },
+              {
+                "field": "weight",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "feedback",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "vibration-motors",
+            "name": "Vibration Motors",
+            "icon": "motor",
+            "title_text": "Vibration Motor",
+            "fields": [
+              {
+                "field": "motor-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "vibration-type",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "erm"
+              },
+              {
+                "field": "voltage-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Current"
+              },
+              {
+                "field": "rpm",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Speed"
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "termination",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "vibration motor",
+              "vibration motors",
+              "coin vibration motor",
+              "haptic motor"
+            ]
+          },
+          {
+            "key": "servos",
+            "name": "Servos",
+            "icon": "servo",
+            "title_text": "Servo",
+            "words": [
+              "servo",
+              "servos",
+              "servo motor",
+              "micro servo",
+              "rc servo"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "servo-size",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "torque",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Stall Torque"
+              },
+              {
+                "field": "servo-rotation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "180"
+              },
+              {
+                "field": "servo-gears",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "servo-speed",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "servo-signal",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "analog"
+              },
+              {
+                "field": "weight",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "solenoids-actuators",
+            "name": "Solenoids",
+            "icon": "solenoid",
+            "title_text": "Solenoid",
+            "words": [
+              "solenoid",
+              "solenoids",
+              "solenoid valve",
+              "solenoid lock",
+              "push-pull solenoid"
+            ],
+            "fields": [
+              {
+                "field": "voltage-rating",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "solenoid-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "stroke",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "force",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "duty-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "dc-resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Coil Resistance"
+              },
+              {
+                "field": "plunger-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "linear-actuators",
+            "name": "Linear Actuators",
+            "icon": "solenoid",
+            "title_text": "Linear Actuator",
+            "fields": [
+              {
+                "field": "stroke",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "actuator-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "linear-actuator"
+              },
+              {
+                "field": "voltage-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "force",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Dynamic Load"
+              },
+              {
+                "field": "linear-speed",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "drive-motor",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "actuator-drive",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "feedback",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "static-force",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Static Load"
+              },
+              {
+                "field": "duty-cycle",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "positioning-accuracy",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "linear actuator",
+              "linear actuators",
+              "actuator",
+              "electric actuator"
+            ]
+          },
+          {
+            "key": "pumps",
+            "name": "Pumps",
+            "icon": "motor",
+            "title_text": "Pump",
+            "fields": [
+              {
+                "field": "voltage-rating",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "pump-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "flow-rate",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "inside-diameter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Tube Size"
+              },
+              {
+                "field": "max-pressure",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Rated Current"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Wetted Material"
+              },
+              {
+                "field": "type-number",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Model"
+              }
+            ],
+            "words": [
+              "pump",
+              "pumps",
+              "water pump",
+              "air pump",
+              "peristaltic pump",
+              "diaphragm pump"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "motion-hardware",
+        "name": "Motion Hardware",
+        "icon": "bearing",
+        "fields": [
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "children": [
+          {
+            "key": "bearings",
+            "name": "Bearings",
+            "icon": "bearing",
+            "title_text": "Bearing",
+            "words": [
+              "bearing",
+              "bearings",
+              "ball bearing",
+              "ball bearings",
+              "skate bearing"
+            ],
+            "fields": [
+              {
+                "field": "bearing-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "bearing-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "ball",
+                "default_when": {
+                  "bearing-size:mf105": "flanged",
+                  "bearing-size:f695": "flanged",
+                  "bearing-size:f624": "flanged",
+                  "bearing-size:mf74": "flanged",
+                  "bearing-size:f688": "flanged",
+                  "bearing-size:mf128": "flanged",
+                  "bearing-size:mf115": "flanged",
+                  "bearing-size:mf85": "flanged",
+                  "bearing-size:f608": "flanged",
+                  "bearing-size:mf63": "flanged",
+                  "bearing-size:f623": "flanged",
+                  "bearing-size:f625": "flanged",
+                  "bearing-size:51104": "thrust",
+                  "bearing-size:51100": "thrust",
+                  "bearing-size:f8-16m": "thrust",
+                  "bearing-size:51102": "thrust",
+                  "bearing-size:51101": "thrust",
+                  "bearing-size:hk0810": "needle",
+                  "bearing-size:hk1010": "needle",
+                  "bearing-size:kp08": "pillow-block",
+                  "bearing-size:kp000": "pillow-block",
+                  "bearing-size:ucp204": "pillow-block",
+                  "bearing-size:kfl08": "flange-unit",
+                  "bearing-size:kfl000": "flange-unit",
+                  "bearing-size:ucfl204": "flange-unit"
+                }
+              },
+              {
+                "field": "bearing-seal",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "chrome-steel"
+              },
+              {
+                "field": "bore",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "linear-bearings",
+            "name": "Linear Bearings & Bushings",
+            "icon": "bearing",
+            "title_text": "Linear Bearing",
+            "words": [
+              "linear bearing",
+              "linear bearings",
+              "lm8uu",
+              "bushing",
+              "bushings",
+              "linear bushing"
+            ],
+            "fields": [
+              {
+                "field": "linear-bearing-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "linear-bearing-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "ball",
+                "default_when": {
+                  "linear-bearing-size:lmk8uu": "flanged",
+                  "linear-bearing-size:lmf8uu": "flanged",
+                  "linear-bearing-size:lmh8uu": "flanged",
+                  "linear-bearing-size:lmk10uu": "flanged",
+                  "linear-bearing-size:lmk12uu": "flanged",
+                  "linear-bearing-size:sc8uu": "block",
+                  "linear-bearing-size:sc10uu": "block",
+                  "linear-bearing-size:sc12uu": "block",
+                  "linear-bearing-size:scs8uu": "block",
+                  "linear-bearing-size:sc16uu": "block"
+                }
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "linear-rails",
+            "name": "Linear Rails & Guides",
+            "icon": "rail",
+            "title_text": "Linear Rail",
+            "words": [
+              "linear rail",
+              "linear rails",
+              "linear guide",
+              "linear guides",
+              "mgn",
+              "rail",
+              "carriage block",
+              "shaft support"
+            ],
+            "fields": [
+              {
+                "field": "rail-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "rail-part",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "rail-carriage",
+                "default_when": {
+                  "rail-size:sk8": "shaft-support",
+                  "rail-size:sk10": "shaft-support",
+                  "rail-size:sk12": "shaft-support",
+                  "rail-size:shf8": "shaft-support",
+                  "rail-size:shf10": "shaft-support"
+                }
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "carriage-style",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "rail-preload",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "lead-screws",
+            "name": "Lead Screws & Nuts",
+            "icon": "lead-screw",
+            "title_text": "Lead Screw",
+            "words": [
+              "lead screw",
+              "lead screws",
+              "leadscrew",
+              "trapezoidal",
+              "acme screw",
+              "lead screw nut"
+            ],
+            "fields": [
+              {
+                "field": "lead-screw-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "lead-screw-part",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "screw",
+                "values": [
+                  "screw",
+                  "nut",
+                  "anti-backlash-nut"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "right-hand"
+              }
+            ]
+          },
+          {
+            "key": "ball-screws",
+            "name": "Ball Screws",
+            "icon": "lead-screw",
+            "title_text": "Ball Screw",
+            "fields": [
+              {
+                "field": "lead-screw-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "lead-screw-part",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "ball-screw",
+                  "ball-nut"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "ball-screw-grade",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "c7"
+              },
+              {
+                "field": "machined-ends",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "right-hand"
+              }
+            ],
+            "words": [
+              "ball screw",
+              "ballscrew",
+              "ball nut"
+            ]
+          },
+          {
+            "key": "shafts-rods",
+            "name": "Shafts & Rods",
+            "icon": "shaft",
+            "title_text": "Shaft",
+            "words": [
+              "shaft",
+              "shafts",
+              "linear rod",
+              "smooth rod",
+              "linear shaft",
+              "rod",
+              "rods"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "shaft-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "smooth"
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shaft-tolerance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "finish",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "couplers-collars",
+            "name": "Couplers & Shaft Collars",
+            "icon": "coupler",
+            "title_text": "Coupler",
+            "words": [
+              "coupler",
+              "couplers",
+              "coupling",
+              "shaft coupler",
+              "shaft collar",
+              "collar",
+              "collars"
+            ],
+            "fields": [
+              {
+                "field": "coupler-bores",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "coupler-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "coupler-fastening",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "bore-2",
+                "level": "identifying",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "belts",
+            "name": "Belts",
+            "icon": "belt",
+            "title_text": "Belt",
+            "stock_unit": "length",
+            "words": [
+              "belt",
+              "belts",
+              "timing belt",
+              "timing belts"
+            ],
+            "fields": [
+              {
+                "field": "belt-profile",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "belt-loop",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "open"
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "belt-reinforcement",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "rubber"
+              }
+            ]
+          },
+          {
+            "key": "pulleys-idlers",
+            "name": "Pulleys & Idlers",
+            "icon": "pulley",
+            "title_text": "Pulley",
+            "words": [
+              "pulley",
+              "pulleys",
+              "idler",
+              "idlers",
+              "timing pulley"
+            ],
+            "fields": [
+              {
+                "field": "belt-profile",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "pulley-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "pulley"
+              },
+              {
+                "field": "teeth",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Belt Width"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "aluminum"
+              }
+            ]
+          },
+          {
+            "key": "gears",
+            "name": "Gears",
+            "icon": "gear",
+            "title_text": "Gear",
+            "words": [
+              "gear",
+              "gears",
+              "gear rack",
+              "worm gear",
+              "spur gear"
+            ],
+            "fields": [
+              {
+                "field": "gear-module",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "gear-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "spur"
+              },
+              {
+                "field": "teeth",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "pressure-angle",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Face Width"
+              }
+            ]
+          },
+          {
+            "key": "chains-sprockets",
+            "name": "Chains & Sprockets",
+            "icon": "gear",
+            "title_text": "Sprocket",
+            "fields": [
+              {
+                "field": "chain-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "chain-part",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "sprocket"
+              },
+              {
+                "field": "teeth",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Chain Length"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "roller chain",
+              "sprocket",
+              "sprockets"
+            ]
+          },
+          {
+            "key": "springs",
+            "name": "Compression Springs",
+            "icon": "spring",
+            "title_text": "Compression Spring",
+            "words": [
+              "spring",
+              "springs",
+              "compression spring",
+              "compression springs",
+              "gas spring",
+              "constant force spring"
+            ],
+            "fields": [
+              {
+                "field": "spring-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "spring-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "compression",
+                "values": [
+                  "compression",
+                  "tapered"
+                ]
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "spring-steel"
+              },
+              {
+                "field": "wire-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Free Length"
+              },
+              {
+                "field": "spring-rate",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "force",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Load"
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "spring-ends",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "extension-springs",
+            "name": "Extension Springs",
+            "icon": "spring",
+            "title_text": "Extension Spring",
+            "fields": [
+              {
+                "field": "spring-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "spring-steel"
+              },
+              {
+                "field": "wire-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "required",
+                "role": "none",
+                "filterable": true,
+                "label": "Free Length"
+              },
+              {
+                "field": "spring-rate",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "force",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Load"
+              }
+            ],
+            "words": [
+              "extension spring",
+              "extension springs",
+              "tension spring"
+            ]
+          },
+          {
+            "key": "torsion-springs",
+            "name": "Torsion Springs",
+            "icon": "spring",
+            "title_text": "Torsion Spring",
+            "fields": [
+              {
+                "field": "coil-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "leg-angle",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Wind Direction"
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Leg Length"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "default": "spring-steel"
+              },
+              {
+                "field": "wire-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "required",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "deflection-angle",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Mandrel Diameter"
+              },
+              {
+                "field": "coils",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "torsion spring",
+              "torsion springs"
+            ]
+          },
+          {
+            "key": "wheels-casters",
+            "name": "Wheels & Casters",
+            "icon": "wheel",
+            "title_text": "Wheel",
+            "words": [
+              "wheel",
+              "wheels",
+              "caster",
+              "casters",
+              "castor",
+              "castors"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "wheel-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Tread Width"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "force",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Load Capacity"
+              },
+              {
+                "field": "caster-mount",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

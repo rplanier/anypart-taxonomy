@@ -1,0 +1,631 @@
+{
+  "version": 4,
+  "position": 8,
+  "category": {
+    "key": "printing-cnc",
+    "name": "3D Printing & CNC",
+    "icon": "printer",
+    "children": [
+      {
+        "key": "nozzles",
+        "name": "Nozzles",
+        "icon": "nozzle",
+        "title_text": "Nozzle",
+        "words": [
+          "nozzle",
+          "nozzles",
+          "printer nozzle",
+          "hotend nozzle"
+        ],
+        "fields": [
+          {
+            "field": "nozzle-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "hotend-system",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "default": "brass"
+          },
+          {
+            "field": "filament-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thread-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Thread",
+            "default": "m6"
+          }
+        ]
+      },
+      {
+        "key": "hotend-parts",
+        "name": "Hotends & Hotend Parts",
+        "icon": "hotend",
+        "title_text": "Hotend",
+        "words": [
+          "hotend",
+          "hotends",
+          "hot end",
+          "heat break",
+          "heater block",
+          "silicone sock",
+          "throat"
+        ],
+        "fields": [
+          {
+            "field": "hotend-system",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "hotend-part",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "hotend"
+          },
+          {
+            "field": "filament-diameter",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "max-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Heater Voltage"
+          }
+        ]
+      },
+      {
+        "key": "printer-heaters-thermistors",
+        "name": "Heaters",
+        "icon": "heater",
+        "title_text": "Printer Heater",
+        "words": [
+          "heater cartridge",
+          "heater cartridges",
+          "cartridge heater",
+          "printer thermistor",
+          "hotend thermistor",
+          "heated bed",
+          "heatbed"
+        ],
+        "fields": [
+          {
+            "field": "power-rating",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "printer-heater-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "cartridge",
+              "ceramic",
+              "heated-bed"
+            ]
+          },
+          {
+            "field": "voltage-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Cartridge Diameter"
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Cartridge Length"
+          },
+          {
+            "field": "max-temperature",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "lead-length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "printer-thermistors",
+        "name": "Thermistors",
+        "icon": "heater",
+        "title_text": "Thermistor",
+        "words": [
+          "100k thermistor",
+          "3950 thermistor",
+          "nozzle thermistor",
+          "bed thermistor",
+          "hotend ntc"
+        ],
+        "fields": [
+          {
+            "field": "resistance",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "b-value",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "type-number",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "build-surfaces",
+        "name": "Build Surfaces",
+        "icon": "build-plate",
+        "title_text": "Build Plate",
+        "words": [
+          "build plate",
+          "build plates",
+          "build surface",
+          "print bed",
+          "bed sheet",
+          "pei sheet",
+          "flex plate"
+        ],
+        "fields": [
+          {
+            "field": "sheet-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Plate Size"
+          },
+          {
+            "field": "build-surface-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "surface-texture",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "thickness",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "adhesive-backed",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "extruder-parts",
+        "name": "Extruder Parts",
+        "icon": "extruder",
+        "title_text": "Extruder Part",
+        "words": [
+          "extruder",
+          "extruders",
+          "extruder part",
+          "extruder parts",
+          "drive gear",
+          "ptfe tube",
+          "bowden tube",
+          "bowden"
+        ],
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "extruder-part",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "extruder-style",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "filament-diameter",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "gear-ratio",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "bore",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "inside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "outside-diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "printer-boards",
+        "name": "Control Boards & Displays",
+        "icon": "printer",
+        "title_text": "Control Board",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "chip",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "MCU"
+          },
+          {
+            "field": "stepper-drivers",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "input-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "maker",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "wireless",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "display-tech",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "printer mainboard",
+          "printer board",
+          "control board",
+          "klipper board",
+          "printer display"
+        ]
+      },
+      {
+        "key": "endstops-probes",
+        "name": "Endstops & Bed Probes",
+        "icon": "printer",
+        "title_text": "Bed Probe",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          },
+          {
+            "field": "probe-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "supply-voltage",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "sensor-output",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "sensing-distance",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "maker",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "bltouch",
+          "crtouch",
+          "bed probe",
+          "optical endstop",
+          "endstop board"
+        ]
+      },
+      {
+        "key": "filament-resin",
+        "name": "Filament & Resin",
+        "icon": "filament",
+        "title_text": "Filament",
+        "stock_unit": "weight",
+        "badge_field": "color",
+        "words": [
+          "filament",
+          "filaments",
+          "resin",
+          "spool"
+        ],
+        "fields": [
+          {
+            "field": "filament-material",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "filament-form",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "filament"
+          },
+          {
+            "field": "color",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "filament-diameter",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "weight",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Net Weight"
+          },
+          {
+            "field": "maker",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "spindles-collets",
+        "name": "Spindles & Collets",
+        "icon": "spindle",
+        "title_text": "Collet",
+        "words": [
+          "collet",
+          "collets",
+          "spindle",
+          "spindles",
+          "er11",
+          "er collet"
+        ],
+        "fields": [
+          {
+            "field": "collet-system",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "spindle-part",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "collet"
+          },
+          {
+            "field": "bore",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "label": "Clamping Size"
+          },
+          {
+            "field": "power-rating",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "spindle-cooling",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "rpm",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Max Speed"
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Body Diameter"
+          }
+        ]
+      },
+      {
+        "key": "laser-parts",
+        "name": "Laser Parts",
+        "icon": "laser",
+        "title_text": "Laser Part",
+        "words": [
+          "laser",
+          "laser module",
+          "laser modules",
+          "laser lens"
+        ],
+        "fields": [
+          {
+            "field": "power-rating",
+            "level": "descriptive",
+            "role": "key",
+            "filterable": true,
+            "label": "Optical Power"
+          },
+          {
+            "field": "laser-part",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "module"
+          },
+          {
+            "field": "wavelength",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "diameter",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "label": "Lens Diameter"
+          },
+          {
+            "field": "focal-length",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "voltage-rating",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

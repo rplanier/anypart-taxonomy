@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "position": 1,
+  "renamed": {
+    "old-thing": "thing"
+  },
+  "category": {
+    "key": "parts",
+    "name": "Parts",
+    "icon": "part",
+    "fields": [
+      {
+        "field": "cells",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true
+      },
+      {
+        "field": "color",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true,
+        "values": [
+          "red"
+        ]
+      }
+    ],
+    "children": [
+      {
+        "key": "group",
+        "name": "Group",
+        "icon": "part",
+        "children": [
+          {
+            "key": "thing",
+            "name": "Thing",
+            "icon": "part",
+            "fields": [
+              {
+                "field": "pack",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "resistance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

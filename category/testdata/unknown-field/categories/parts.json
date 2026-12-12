@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "position": 1,
+  "category": {
+    "key": "parts",
+    "name": "Parts",
+    "icon": "part",
+    "children": [
+      {
+        "key": "thing",
+        "name": "Thing",
+        "icon": "part",
+        "fields": [
+          {
+            "field": "resistance",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "ghost",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

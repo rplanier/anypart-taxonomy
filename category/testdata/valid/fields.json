@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "fields": [
+    {
+      "key": "resistance",
+      "label": "Resistance",
+      "type": "number",
+      "unit": "ohm"
+    },
+    {
+      "key": "color",
+      "label": "Color",
+      "type": "choice",
+      "values": [
+        {
+          "key": "red",
+          "label": "Red"
+        },
+        {
+          "key": "blue",
+          "label": "Blue"
+        }
+      ]
+    },
+    {
+      "key": "cells",
+      "label": "Cells",
+      "type": "number"
+    },
+    {
+      "key": "pack",
+      "label": "Pack",
+      "type": "composed",
+      "template": "{cells}S"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "number",
+      "unit": "metre",
+      "default_unit": "millimetre"
+    }
+  ]
+}

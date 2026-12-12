@@ -1,0 +1,2099 @@
+{
+  "version": 6,
+  "position": 11,
+  "category": {
+    "key": "tools",
+    "name": "Tools",
+    "icon": "tools",
+    "skip_sources": [
+      "digikey",
+      "mouser"
+    ],
+    "when_taken": "lent_out",
+    "tracking_mode": "individual",
+    "fields": [
+      {
+        "field": "type-number",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true,
+        "label": "Model"
+      }
+    ],
+    "children": [
+      {
+        "key": "hand-tools",
+        "name": "Hand Tools",
+        "icon": "hand-tools",
+        "tracking_mode": "individual",
+        "children": [
+          {
+            "key": "pliers-cutters",
+            "name": "Pliers",
+            "icon": "pliers",
+            "title_text": "Pliers",
+            "tracking_mode": "individual",
+            "words": [
+              "pliers",
+              "needle nose pliers",
+              "locking pliers",
+              "circlip pliers"
+            ],
+            "fields": [
+              {
+                "field": "plier-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "needle-nose",
+                  "flat-nose",
+                  "round-nose",
+                  "bent-nose",
+                  "slip-joint",
+                  "locking",
+                  "tongue-groove",
+                  "linemans",
+                  "circlip",
+                  "set"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "jaw-surface",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "tool-tip-shape",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wire-cutters",
+            "name": "Wire Cutters",
+            "icon": "pliers",
+            "title_text": "Cutters",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "plier-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "flush-cutters",
+                  "diagonal-cutters",
+                  "end-cutters",
+                  "oblique-cutters",
+                  "cable-cutters",
+                  "tin-snips"
+                ]
+              },
+              {
+                "field": "cut-edge",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "cutting-capacity",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "tool-tip-shape",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Head Shape"
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "cutters",
+              "flush cutters",
+              "side cutters",
+              "snips",
+              "nippers",
+              "wire cutters",
+              "cable cutters",
+              "tin snips"
+            ]
+          },
+          {
+            "key": "screwdrivers-bits",
+            "name": "Screwdrivers & Bits",
+            "icon": "screwdriver",
+            "title_text": "Screwdriver",
+            "tracking_mode": "individual",
+            "words": [
+              "screwdriver",
+              "screwdrivers",
+              "screwdriver bit",
+              "screwdriver bits",
+              "driver bit",
+              "driver bits",
+              "nut driver"
+            ],
+            "fields": [
+              {
+                "field": "tip-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "screwdriver-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "screwdriver"
+              },
+              {
+                "field": "shank",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Bit Drive"
+              },
+              {
+                "field": "shaft-length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Blade Length"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "hex-torx-keys",
+            "name": "Hex & Torx Keys",
+            "icon": "hex-key",
+            "title_text": "Hex Key",
+            "tracking_mode": "individual",
+            "words": [
+              "hex key",
+              "hex keys",
+              "allen key",
+              "allen keys",
+              "allen wrench",
+              "torx key",
+              "torx keys"
+            ],
+            "fields": [
+              {
+                "field": "tip-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "hex-key-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "l-key"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wrenches-sockets",
+            "name": "Wrenches & Sockets",
+            "icon": "wrench",
+            "title_text": "Wrench",
+            "tracking_mode": "individual",
+            "words": [
+              "wrench",
+              "wrenches",
+              "spanner",
+              "spanners",
+              "socket wrench",
+              "socket set",
+              "ratchet"
+            ],
+            "fields": [
+              {
+                "field": "wrench-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "wrench-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "combination"
+              },
+              {
+                "field": "socket-drive",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "points",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "torque",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Torque Setting"
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "crimpers-strippers",
+            "name": "Crimpers",
+            "icon": "crimper",
+            "title_text": "Crimper",
+            "tracking_mode": "individual",
+            "words": [
+              "crimper",
+              "crimpers",
+              "crimping tool",
+              "crimp tool",
+              "crimp die"
+            ],
+            "fields": [
+              {
+                "field": "crimps",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "crimper-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "crimper",
+                "values": [
+                  "crimper",
+                  "die",
+                  "multi",
+                  "applicator",
+                  "press"
+                ]
+              },
+              {
+                "field": "wire-range",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "ratcheting",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "tool-power",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "manual"
+              }
+            ]
+          },
+          {
+            "key": "wire-strippers",
+            "name": "Wire Strippers",
+            "icon": "crimper",
+            "title_text": "Wire Stripper",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "wire-range",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "crimper-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "stripper",
+                  "automatic-stripper",
+                  "thermal-stripper"
+                ]
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Cable Diameter"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "wire stripper",
+              "wire strippers",
+              "stripper",
+              "strippers",
+              "automatic wire stripper"
+            ]
+          },
+          {
+            "key": "tweezers",
+            "name": "Tweezers",
+            "icon": "tweezers",
+            "title_text": "Tweezers",
+            "tracking_mode": "individual",
+            "words": [
+              "tweezers",
+              "tweezer"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Pattern"
+              },
+              {
+                "field": "tweezer-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "tweezer-tip",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "tip-fineness",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "picks-spudgers",
+            "name": "Picks, Probes & Spudgers",
+            "icon": "tweezers",
+            "title_text": "Pick",
+            "tracking_mode": "individual",
+            "words": [
+              "pick",
+              "picks",
+              "spudger",
+              "spudgers",
+              "dental pick"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "pick-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "tool-tip-shape",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "files-deburring",
+            "name": "Files & Deburring",
+            "icon": "file",
+            "title_text": "File",
+            "tracking_mode": "individual",
+            "words": [
+              "file",
+              "files",
+              "needle file",
+              "needle files",
+              "deburring tool",
+              "deburrer"
+            ],
+            "fields": [
+              {
+                "field": "file-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "file-cut",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "knives-saws",
+            "name": "Knives, Saws & Blades",
+            "icon": "knife",
+            "title_text": "Knife",
+            "tracking_mode": "individual",
+            "words": [
+              "knife",
+              "knives",
+              "saw",
+              "saws",
+              "blade",
+              "blades",
+              "scissors",
+              "hobby knife",
+              "utility knife"
+            ],
+            "fields": [
+              {
+                "field": "cutting-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Blade Length"
+              },
+              {
+                "field": "tpi",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "clamps-vises",
+            "name": "Clamps & Vises",
+            "icon": "clamp",
+            "title_text": "Clamp",
+            "tracking_mode": "individual",
+            "words": [
+              "clamp",
+              "clamps",
+              "vise",
+              "vises",
+              "vice",
+              "vices"
+            ],
+            "fields": [
+              {
+                "field": "clamp-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Jaw Opening"
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Jaw Width"
+              }
+            ]
+          },
+          {
+            "key": "hammers-punches",
+            "name": "Hammers & Punches",
+            "icon": "file",
+            "title_text": "Hammer",
+            "tracking_mode": "individual",
+            "words": [
+              "hammer",
+              "hammers",
+              "mallet",
+              "punch",
+              "punches",
+              "center punch"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "hammer-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "weight",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Tip Diameter"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Head Material"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "taps-dies",
+            "name": "Taps & Dies",
+            "icon": "tap",
+            "title_text": "Tap",
+            "badge_field": "thread-size",
+            "words": [
+              "tap",
+              "taps",
+              "die",
+              "dies",
+              "tap and die",
+              "thread tap",
+              "tap wrench"
+            ],
+            "fields": [
+              {
+                "field": "thread-size",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "tap-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "tap"
+              },
+              {
+                "field": "tap-style",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "thread-direction",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "right-hand"
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "insertion-tools",
+            "name": "Insertion & Extraction Tools",
+            "icon": "tweezers",
+            "title_text": "Extraction Tool",
+            "tracking_mode": "individual",
+            "words": [
+              "ic extractor",
+              "pin extractor",
+              "extraction tool",
+              "insertion tool",
+              "pin removal tool"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "insertion-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "power-tools-group",
+        "name": "Power Tools",
+        "icon": "drill",
+        "tracking_mode": "individual",
+        "children": [
+          {
+            "key": "power-tools",
+            "name": "Power Tools",
+            "icon": "drill",
+            "title_text": "Power Tool",
+            "tracking_mode": "individual",
+            "words": [
+              "power tool",
+              "power tools",
+              "drill",
+              "drills",
+              "rotary tool",
+              "dremel",
+              "glue gun",
+              "impact driver"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "power-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "battery-platform",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "maker",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "rpm",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "No-Load Speed"
+              }
+            ]
+          },
+          {
+            "key": "bits-blades",
+            "name": "Drill Bits",
+            "icon": "drill-bit",
+            "title_text": "Drill Bit",
+            "words": [
+              "drill bit",
+              "drill bits",
+              "bit",
+              "bits",
+              "step drill",
+              "hole saw",
+              "countersink"
+            ],
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "bit-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "twist-drill",
+                  "pcb-drill",
+                  "step-drill",
+                  "forstner",
+                  "spade",
+                  "hole-saw",
+                  "countersink",
+                  "brad-point",
+                  "masonry"
+                ]
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shank",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "flute-length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "tip-angle",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Point Angle"
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "end-mills",
+            "name": "End Mills & Router Bits",
+            "icon": "drill-bit",
+            "title_text": "End Mill",
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "bit-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "end-mill",
+                  "ball-end-mill",
+                  "v-bit",
+                  "router-bit",
+                  "burr"
+                ]
+              },
+              {
+                "field": "flutes",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shank",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "flute-length",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "tip-radius",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Corner Radius"
+              },
+              {
+                "field": "tip-angle",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "V Angle"
+              },
+              {
+                "field": "pieces",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "end mill",
+              "end mills",
+              "router bit",
+              "router bits",
+              "v-bit",
+              "burr",
+              "engraving bit"
+            ]
+          },
+          {
+            "key": "saw-blades",
+            "name": "Saw Blades & Discs",
+            "icon": "drill-bit",
+            "title_text": "Saw Blade",
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "bit-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "saw-blade",
+                  "cut-off-wheel",
+                  "jigsaw-blade",
+                  "hacksaw-blade",
+                  "sanding-drum"
+                ]
+              },
+              {
+                "field": "teeth",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bore",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Arbor"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "tpi",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Kerf"
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "saw blade",
+              "saw blades",
+              "cutting disc",
+              "cut-off wheel",
+              "jigsaw blade",
+              "hacksaw blade"
+            ]
+          },
+          {
+            "key": "heat-guns",
+            "name": "Heat Guns",
+            "icon": "drill",
+            "title_text": "Heat Gun",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "power-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "heat-gun",
+                "values": [
+                  "heat-gun",
+                  "torch"
+                ]
+              },
+              {
+                "field": "power-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "max-temperature",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "air-flow",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "input-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "battery-platform",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "heat gun",
+              "heat guns",
+              "hot air gun"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "soldering-rework",
+        "name": "Soldering & Rework",
+        "icon": "soldering",
+        "tracking_mode": "individual",
+        "children": [
+          {
+            "key": "soldering-stations",
+            "name": "Soldering Irons & Stations",
+            "icon": "soldering",
+            "title_text": "Soldering Iron",
+            "tracking_mode": "individual",
+            "words": [
+              "soldering iron",
+              "soldering irons",
+              "soldering station",
+              "soldering stations",
+              "iron",
+              "pinecil"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "soldering-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "iron",
+                "values": [
+                  "iron",
+                  "station",
+                  "gun",
+                  "smd-tweezers"
+                ]
+              },
+              {
+                "field": "tip-system",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "power-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "max-temperature",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "input-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "channels",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Outputs"
+              },
+              {
+                "field": "control-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "mains-plug",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "soldering-tips",
+            "name": "Soldering Tips",
+            "icon": "soldering",
+            "title_text": "Soldering Tip",
+            "words": [
+              "soldering tip",
+              "soldering tips",
+              "iron tip",
+              "iron tips",
+              "tip",
+              "tips"
+            ],
+            "fields": [
+              {
+                "field": "tip-system",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "tip-shape",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Tip Code"
+              },
+              {
+                "field": "width",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Tip Width"
+              },
+              {
+                "field": "tip-use",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "soldering"
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Tip Diameter"
+              }
+            ]
+          },
+          {
+            "key": "hot-air-rework",
+            "name": "Hot Air Rework",
+            "icon": "soldering",
+            "title_text": "Hot Air Station",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "soldering-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "hot-air",
+                  "preheater"
+                ]
+              },
+              {
+                "field": "power-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "max-temperature",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "air-flow",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "input-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "control-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "mains-plug",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "hot air station",
+              "rework station",
+              "hot air rework",
+              "preheater"
+            ]
+          },
+          {
+            "key": "desoldering-tools",
+            "name": "Desoldering Tools",
+            "icon": "soldering",
+            "title_text": "Desoldering Tool",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "soldering-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "desoldering-pump",
+                  "desoldering-gun"
+                ]
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "esd-safe",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "desoldering pump",
+              "solder sucker",
+              "desoldering gun",
+              "desoldering tool"
+            ]
+          },
+          {
+            "key": "fume-extractors",
+            "name": "Fume Extractors",
+            "icon": "soldering",
+            "title_text": "Fume Extractor",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "extractor-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "bench-top"
+              },
+              {
+                "field": "air-flow",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "filter-type",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Filter",
+                "values": [
+                  "carbon",
+                  "hepa",
+                  "carbon-hepa"
+                ]
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "input-voltage",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "fume extractor",
+              "fume extractors",
+              "smoke absorber"
+            ]
+          },
+          {
+            "key": "holders-helping-hands",
+            "name": "Holders & Helping Hands",
+            "icon": "soldering",
+            "title_text": "Holder",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "holder-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "helping hands",
+              "pcb holder",
+              "iron stand",
+              "soldering stand",
+              "third hand"
+            ]
+          },
+          {
+            "key": "stencils",
+            "name": "Stencils",
+            "icon": "soldering",
+            "title_text": "Stencil",
+            "fields": [
+              {
+                "field": "thickness",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "stencil-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "framed"
+              },
+              {
+                "field": "sheet-size",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "package-family",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "positions",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "stencil",
+              "solder stencil",
+              "smd stencil",
+              "stencil frame"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "test-measurement",
+        "name": "Test & Measurement",
+        "icon": "gauge",
+        "tracking_mode": "individual",
+        "fields": [
+          {
+            "field": "type-number",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true,
+            "label": "Model"
+          }
+        ],
+        "children": [
+          {
+            "key": "meters-testers",
+            "name": "Multimeters",
+            "icon": "meter",
+            "title_text": "Multimeter",
+            "tracking_mode": "individual",
+            "words": [
+              "multimeter",
+              "multimeters",
+              "dmm",
+              "clamp meter"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "meter-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "multimeter",
+                "values": [
+                  "multimeter",
+                  "clamp-meter",
+                  "voltage-tester",
+                  "insulation",
+                  "thermometer",
+                  "thermal-camera"
+                ]
+              },
+              {
+                "field": "display-counts",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "true-rms",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "cat-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "cat-ii",
+                  "cat-iii",
+                  "cat-iv"
+                ]
+              },
+              {
+                "field": "auto-ranging",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Voltage"
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Current"
+              },
+              {
+                "field": "maker",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "bench-equipment",
+            "name": "Oscilloscopes & Bench Instruments",
+            "icon": "oscilloscope",
+            "title_text": "Oscilloscope",
+            "tracking_mode": "individual",
+            "words": [
+              "oscilloscope",
+              "oscilloscopes",
+              "scope",
+              "signal generator",
+              "logic analyzer",
+              "spectrum analyzer",
+              "bench equipment"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "bench-equipment-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "oscilloscope",
+                  "signal-generator",
+                  "logic-analyzer",
+                  "electronic-load",
+                  "spectrum-analyzer",
+                  "frequency-counter",
+                  "vna",
+                  "bench-multimeter",
+                  "smu"
+                ]
+              },
+              {
+                "field": "channels",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bandwidth",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "sample-rate",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "resolution",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "interface",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "maker",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "bench-power-supplies",
+            "name": "Bench Power Supplies",
+            "icon": "oscilloscope",
+            "title_text": "Bench Power Supply",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "output-voltage",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Max Voltage"
+              },
+              {
+                "field": "output-current",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Max Current"
+              },
+              {
+                "field": "channels",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "power-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "interface",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "maker",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "bench supply",
+              "bench power supply",
+              "lab power supply",
+              "electronic load"
+            ]
+          },
+          {
+            "key": "component-testers",
+            "name": "Component Testers",
+            "icon": "meter",
+            "title_text": "Tester",
+            "tracking_mode": "individual",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "meter-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "component-tester",
+                  "lcr",
+                  "usb-tester",
+                  "battery-tester"
+                ]
+              },
+              {
+                "field": "frequency",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Test Frequency"
+              },
+              {
+                "field": "maker",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "tester",
+              "testers",
+              "component tester",
+              "lcr meter",
+              "usb tester",
+              "battery tester",
+              "voltage tester",
+              "thermal camera"
+            ]
+          },
+          {
+            "key": "test-leads",
+            "name": "Test Leads & Probes",
+            "icon": "meter",
+            "title_text": "Test Lead",
+            "tracking_mode": "individual",
+            "words": [
+              "test lead",
+              "test leads",
+              "scope probe",
+              "alligator leads",
+              "test hook"
+            ],
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Model"
+              },
+              {
+                "field": "test-lead-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "bandwidth",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "insulation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "cat-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "measuring-tools",
+            "name": "Measuring Tools",
+            "icon": "ruler",
+            "title_text": "Measuring Tool",
+            "tracking_mode": "individual",
+            "words": [
+              "calipers",
+              "caliper",
+              "micrometer",
+              "ruler",
+              "tape measure",
+              "measuring tool",
+              "measuring tools"
+            ],
+            "fields": [
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true,
+                "label": "Range"
+              },
+              {
+                "field": "measuring-tool-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "measuring-resolution",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "display",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Digital"
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "magnifiers-microscopes",
+            "name": "Magnifiers & Microscopes",
+            "icon": "microscope",
+            "title_text": "Magnifier",
+            "tracking_mode": "individual",
+            "words": [
+              "magnifier",
+              "magnifiers",
+              "microscope",
+              "microscopes",
+              "loupe",
+              "magnifying glass"
+            ],
+            "fields": [
+              {
+                "field": "magnification",
+                "level": "identifying",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "magnifier-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "illuminated",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Lens Diameter"
+              },
+              {
+                "field": "interface",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "safety-esd",
+        "name": "Safety & ESD",
+        "icon": "safety",
+        "title_text": "Safety Equipment",
+        "tracking_mode": "individual",
+        "words": [
+          "safety glasses",
+          "gloves",
+          "wrist strap",
+          "esd mat",
+          "esd strap",
+          "safety"
+        ],
+        "fields": [
+          {
+            "field": "safety-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "size",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "resistance",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Resistance to Ground"
+          },
+          {
+            "field": "optical-density",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "wavelength",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Protects Against"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "position": 1,
+  "renamed": {
+    "old": "gone"
+  },
+  "category": {
+    "key": "a",
+    "name": "A",
+    "icon": "part",
+    "children": [
+      {
+        "key": "thing",
+        "name": "Thing",
+        "icon": "part"
+      }
+    ]
+  }
+}

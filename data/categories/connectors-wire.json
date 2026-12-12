@@ -1,0 +1,4072 @@
+{
+  "version": 9,
+  "position": 2,
+  "renamed": {
+    "cable-assemblies": "usb-cables",
+    "cable-clips-grommets": "cable-clips-supports"
+  },
+  "category": {
+    "key": "connectors-wire",
+    "name": "Connectors & Wire",
+    "icon": "connectors",
+    "children": [
+      {
+        "key": "connectors",
+        "name": "Connectors",
+        "icon": "connectors",
+        "children": [
+          {
+            "key": "headers-sockets",
+            "name": "Headers & Sockets",
+            "icon": "header",
+            "children": [
+              {
+                "key": "pin-headers",
+                "name": "Pin Headers",
+                "icon": "header",
+                "title_text": "Pin Header",
+                "words": [
+                  "pin header",
+                  "pin headers",
+                  "header",
+                  "headers",
+                  "male header",
+                  "box header",
+                  "shrouded header"
+                ],
+                "fields": [
+                  {
+                    "field": "header-layout",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "orientation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "vertical"
+                  },
+                  {
+                    "field": "mounting",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "through-hole",
+                    "values": [
+                      "through-hole",
+                      "surface-mount"
+                    ]
+                  },
+                  {
+                    "field": "shrouded",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "rows",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "positions-per-row",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "mating-length",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "tail-length",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "row-spacing",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pin-shape",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "contact-plating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ]
+              },
+              {
+                "key": "female-headers",
+                "name": "Female Headers",
+                "icon": "header",
+                "title_text": "Female Header",
+                "fields": [
+                  {
+                    "field": "header-layout",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "orientation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "vertical"
+                  },
+                  {
+                    "field": "mounting",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "through-hole",
+                    "values": [
+                      "through-hole",
+                      "surface-mount"
+                    ]
+                  },
+                  {
+                    "field": "height",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true,
+                    "label": "Body Height"
+                  },
+                  {
+                    "field": "rows",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "positions-per-row",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "socket-contacts",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "tail-length",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "row-spacing",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "contact-plating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "female header",
+                  "female headers",
+                  "header socket",
+                  "socket strip"
+                ]
+              },
+              {
+                "key": "stacking-headers",
+                "name": "Stacking Headers",
+                "icon": "header",
+                "title_text": "Stacking Header",
+                "fields": [
+                  {
+                    "field": "header-layout",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "tail-length",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "stack-height",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "rows",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "positions-per-row",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "mating-length",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "row-spacing",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "contact-plating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "stacking header",
+                  "stacking headers",
+                  "long pin header",
+                  "board stacker"
+                ]
+              },
+              {
+                "key": "shunts-jumpers",
+                "name": "Shunts & Jumpers",
+                "icon": "header",
+                "title_text": "Jumper Cap",
+                "fields": [
+                  {
+                    "field": "pitch",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "shunt-top",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pull-tab",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "positions",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "contact-plating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "shunt",
+                  "jumper cap",
+                  "jumper caps",
+                  "jumper shunt"
+                ]
+              },
+              {
+                "key": "pogo-pins",
+                "name": "Pogo Pins & Spring Contacts",
+                "icon": "header",
+                "title_text": "Pogo Pin",
+                "fields": [
+                  {
+                    "field": "positions",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "gender",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "mounting",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "through-hole"
+                  },
+                  {
+                    "field": "height",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "label": "Working Height"
+                  },
+                  {
+                    "field": "rows",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "travel",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "spring-force",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "contact-plating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "pogo pin",
+                  "pogo pins",
+                  "spring contact",
+                  "spring loaded pin"
+                ]
+              }
+            ],
+            "fields": [
+              {
+                "field": "pitch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "contact-plating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wire-to-board",
+            "name": "Wire-to-Board Connectors",
+            "icon": "connectors",
+            "title_text": "Connector",
+            "words": [
+              "wire to board",
+              "wire-to-board",
+              "jst",
+              "jst connector",
+              "molex connector",
+              "connector housing"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "jst-xh",
+                  "jst-ph",
+                  "jst-sh",
+                  "jst-gh",
+                  "jst-zh",
+                  "jst-eh",
+                  "jst-vh",
+                  "jst-sm",
+                  "molex-kk",
+                  "molex-kk-396",
+                  "molex-picoblade",
+                  "molex-microfit",
+                  "molex-minifit",
+                  "dupont",
+                  "grove",
+                  "mate-n-lok"
+                ]
+              },
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "w2b-part",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "vertical"
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "through-hole",
+                  "surface-mount",
+                  "panel",
+                  "in-line"
+                ]
+              },
+              {
+                "field": "pitch",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "rows",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "crimp-contacts",
+            "name": "Crimp Contacts",
+            "icon": "connectors",
+            "title_text": "Crimp Contact",
+            "words": [
+              "crimp contact",
+              "crimp contacts",
+              "crimp pin",
+              "crimp pins",
+              "dupont pins"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "jst-xh",
+                  "jst-ph",
+                  "jst-sh",
+                  "jst-gh",
+                  "jst-zh",
+                  "jst-eh",
+                  "jst-vh",
+                  "jst-sm",
+                  "molex-kk",
+                  "molex-kk-396",
+                  "molex-picoblade",
+                  "molex-microfit",
+                  "molex-minifit",
+                  "dupont",
+                  "grove",
+                  "mate-n-lok",
+                  "xt30",
+                  "xt60",
+                  "xt90",
+                  "deans",
+                  "ec3",
+                  "ec5",
+                  "anderson",
+                  "anderson-sb",
+                  "jst-rcy",
+                  "tamiya",
+                  "mr30",
+                  "sae",
+                  "mate-n-lok"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "wire-range",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "contact-plating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "board-to-board",
+            "name": "Board-to-Board Connectors",
+            "icon": "header",
+            "title_text": "Board-to-Board Connector",
+            "fields": [
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "stack-height",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "rows",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "default": "vertical"
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "surface-mount",
+                  "through-hole"
+                ]
+              }
+            ],
+            "words": [
+              "board to board connector",
+              "board-to-board",
+              "mezzanine connector"
+            ]
+          },
+          {
+            "key": "terminals-splices",
+            "name": "Terminals & Splices",
+            "icon": "terminal",
+            "children": [
+              {
+                "key": "terminals",
+                "name": "Ring & Spade Terminals",
+                "icon": "terminal",
+                "title_text": "Terminal",
+                "words": [
+                  "terminal",
+                  "terminals",
+                  "ring terminal",
+                  "spade terminal",
+                  "fork terminal",
+                  "crimp terminal"
+                ],
+                "fields": [
+                  {
+                    "field": "terminal-size",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-type",
+                    "level": "identifying",
+                    "role": "title",
+                    "filterable": true,
+                    "values": [
+                      "ring",
+                      "spade",
+                      "fork",
+                      "hook",
+                      "flag",
+                      "solder-lug"
+                    ]
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  }
+                ]
+              },
+              {
+                "key": "quick-disconnects",
+                "name": "Quick-Disconnect Terminals",
+                "icon": "terminal",
+                "title_text": "Quick Disconnect",
+                "fields": [
+                  {
+                    "field": "tab-width",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "gender",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "thickness",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "label": "Tab Thickness"
+                  }
+                ],
+                "words": [
+                  "quick disconnect",
+                  "faston",
+                  "spade connector",
+                  "female disconnect",
+                  "6.3mm terminal"
+                ]
+              },
+              {
+                "key": "bullet-connectors",
+                "name": "Bullet Connectors",
+                "icon": "terminal",
+                "title_text": "Bullet Connector",
+                "fields": [
+                  {
+                    "field": "diameter",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "gender",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "termination",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "values": [
+                      "crimp",
+                      "solder"
+                    ]
+                  }
+                ],
+                "words": [
+                  "bullet connector",
+                  "bullet connectors"
+                ]
+              },
+              {
+                "key": "butt-splices",
+                "name": "Butt Splices",
+                "icon": "terminal",
+                "title_text": "Butt Splice",
+                "fields": [
+                  {
+                    "field": "wire-range",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-type",
+                    "level": "identifying",
+                    "role": "title",
+                    "filterable": true,
+                    "values": [
+                      "butt-splice",
+                      "solder-seal",
+                      "closed-end",
+                      "tap"
+                    ]
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "butt splice",
+                  "butt splices",
+                  "butt connector",
+                  "solder seal",
+                  "heat shrink connector",
+                  "splice"
+                ]
+              },
+              {
+                "key": "wire-connectors",
+                "name": "Lever & Push-In Wire Connectors",
+                "icon": "terminal",
+                "title_text": "Wire Connector",
+                "fields": [
+                  {
+                    "field": "positions",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-type",
+                    "level": "identifying",
+                    "role": "title",
+                    "filterable": true,
+                    "values": [
+                      "lever-splice",
+                      "push-in",
+                      "wire-nut"
+                    ]
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "voltage-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "wago",
+                  "lever connector",
+                  "lever nut",
+                  "push-in connector",
+                  "wire nut",
+                  "wire nuts"
+                ]
+              },
+              {
+                "key": "wire-ferrules",
+                "name": "Wire Ferrules",
+                "icon": "terminal",
+                "title_text": "Ferrule",
+                "fields": [
+                  {
+                    "field": "wire-gauge",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "insulated",
+                      "non-insulated"
+                    ]
+                  },
+                  {
+                    "field": "length",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "label": "Pin Length"
+                  },
+                  {
+                    "field": "conductors",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "label": "Wires"
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "ferrule",
+                  "ferrules",
+                  "wire ferrule",
+                  "bootlace ferrule",
+                  "wire end sleeve"
+                ]
+              },
+              {
+                "key": "lugs",
+                "name": "Lugs",
+                "icon": "terminal",
+                "title_text": "Lug",
+                "fields": [
+                  {
+                    "field": "wire-gauge",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-size",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "termination",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "crimp",
+                      "solder",
+                      "compression",
+                      "clamp"
+                    ]
+                  },
+                  {
+                    "field": "terminal-insulation",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "material",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "values": [
+                      "copper",
+                      "aluminum",
+                      "brass"
+                    ]
+                  }
+                ],
+                "words": [
+                  "lug",
+                  "lugs",
+                  "battery lug",
+                  "cable lug",
+                  "copper lug"
+                ]
+              }
+            ]
+          },
+          {
+            "key": "terminal-block-group",
+            "name": "Terminal Blocks",
+            "icon": "terminal",
+            "children": [
+              {
+                "key": "terminal-blocks",
+                "name": "PCB Terminal Blocks",
+                "icon": "terminal",
+                "title_text": "Terminal Block",
+                "words": [
+                  "terminal block",
+                  "terminal blocks",
+                  "screw terminal",
+                  "screw terminals",
+                  "pcb terminal block"
+                ],
+                "fields": [
+                  {
+                    "field": "positions",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-block-type",
+                    "level": "identifying",
+                    "role": "title",
+                    "filterable": true,
+                    "default": "screw",
+                    "values": [
+                      "screw",
+                      "spring"
+                    ]
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "orientation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "vertical"
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "levels",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "voltage-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ]
+              },
+              {
+                "key": "pluggable-terminal-blocks",
+                "name": "Pluggable Terminal Blocks",
+                "icon": "terminal",
+                "title_text": "Pluggable Terminal Block",
+                "fields": [
+                  {
+                    "field": "positions",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "gender",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "male",
+                      "female"
+                    ]
+                  },
+                  {
+                    "field": "orientation",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "default": "vertical"
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-block-type",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "values": [
+                      "screw",
+                      "spring"
+                    ]
+                  },
+                  {
+                    "field": "levels",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "pluggable terminal block",
+                  "plug-in terminal block"
+                ]
+              },
+              {
+                "key": "barrier-strips",
+                "name": "Barrier Strips",
+                "icon": "terminal",
+                "title_text": "Barrier Strip",
+                "fields": [
+                  {
+                    "field": "positions",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true
+                  },
+                  {
+                    "field": "pitch",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "rows",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "thread-size",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "label": "Screw Size"
+                  },
+                  {
+                    "field": "mounting",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "through-hole",
+                      "chassis",
+                      "panel",
+                      "din-rail"
+                    ]
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "voltage-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "barrier strip",
+                  "barrier block",
+                  "terminal strip"
+                ]
+              },
+              {
+                "key": "din-rail-terminal-blocks",
+                "name": "DIN Rail Terminal Blocks",
+                "icon": "terminal",
+                "title_text": "DIN Rail Terminal",
+                "fields": [
+                  {
+                    "field": "wire-gauge",
+                    "level": "required",
+                    "role": "key",
+                    "filterable": true,
+                    "label": "Rated Wire Size"
+                  },
+                  {
+                    "field": "terminal-function",
+                    "level": "identifying",
+                    "role": "title",
+                    "filterable": true
+                  },
+                  {
+                    "field": "terminal-block-type",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "values": [
+                      "screw",
+                      "spring"
+                    ]
+                  },
+                  {
+                    "field": "width",
+                    "level": "identifying",
+                    "role": "details",
+                    "filterable": true,
+                    "label": "Terminal Width"
+                  },
+                  {
+                    "field": "levels",
+                    "level": "descriptive",
+                    "role": "details",
+                    "filterable": true
+                  },
+                  {
+                    "field": "current-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "wire-range",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "positions",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true,
+                    "label": "Connection Points"
+                  },
+                  {
+                    "field": "voltage-rating",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  },
+                  {
+                    "field": "color",
+                    "level": "descriptive",
+                    "role": "none",
+                    "filterable": true
+                  }
+                ],
+                "words": [
+                  "din rail terminal",
+                  "din terminal block",
+                  "feed-through terminal"
+                ]
+              }
+            ],
+            "fields": [
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "wire-range",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "usb-connectors",
+            "name": "USB & HDMI Connectors",
+            "icon": "usb",
+            "title_text": "USB Connector",
+            "words": [
+              "usb connector",
+              "usb connectors",
+              "usb jack",
+              "usb socket",
+              "usb port",
+              "hdmi connector",
+              "displayport connector"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "usb-c",
+                  "usb-a",
+                  "usb-b",
+                  "usb-mini-b",
+                  "usb-micro-b",
+                  "hdmi",
+                  "mini-hdmi",
+                  "micro-hdmi",
+                  "displayport"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "positions",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Contacts"
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "ports",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "dc-power-connectors",
+            "name": "DC Barrel Connectors",
+            "icon": "plug",
+            "title_text": "DC Barrel Connector",
+            "words": [
+              "dc jack",
+              "dc connector",
+              "barrel jack",
+              "barrel plug",
+              "dc plug",
+              "power jack"
+            ],
+            "fields": [
+              {
+                "field": "barrel-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "switched",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "inside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "power-connectors",
+            "name": "Power Connectors",
+            "icon": "plug",
+            "title_text": "Power Connector",
+            "words": [
+              "power connector",
+              "power connectors",
+              "battery connector"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "xt30",
+                  "xt60",
+                  "xt90",
+                  "deans",
+                  "ec3",
+                  "ec5",
+                  "anderson",
+                  "anderson-sb",
+                  "jst-rcy",
+                  "tamiya",
+                  "mr30",
+                  "sae",
+                  "mate-n-lok"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female",
+                  "genderless"
+                ]
+              },
+              {
+                "field": "current-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "positions",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "wire-range",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "ac-power-connectors",
+            "name": "AC Power Entry",
+            "icon": "plug",
+            "title_text": "AC Power Connector",
+            "words": [
+              "ac power connector",
+              "iec inlet",
+              "iec connector",
+              "power entry",
+              "power inlet",
+              "mains connector"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "iec-c5",
+                  "iec-c6",
+                  "iec-c7",
+                  "iec-c8",
+                  "iec-c13",
+                  "iec-c14",
+                  "iec-c15",
+                  "iec-c19",
+                  "iec-c20",
+                  "nema-1-15",
+                  "nema-5-15",
+                  "schuko",
+                  "bs-1363",
+                  "europlug",
+                  "as-3112",
+                  "nema-5-20",
+                  "nema-6-20",
+                  "gb-2099"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "built-in-switch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "fused",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "emi-filter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "panel-fixing",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "termination",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "audio-video-connectors",
+            "name": "Audio Connectors",
+            "icon": "audio-jack",
+            "title_text": "Audio Connector",
+            "words": [
+              "audio jack",
+              "audio connector",
+              "headphone jack",
+              "3.5mm jack",
+              "rca jack",
+              "xlr",
+              "trs jack",
+              "video connector"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "trs-3.5",
+                  "trrs-3.5",
+                  "ts-3.5",
+                  "trs-2.5",
+                  "trs-6.35",
+                  "ts-6.35",
+                  "rca",
+                  "xlr",
+                  "toslink",
+                  "din-5",
+                  "mini-din-4",
+                  "mini-din-6"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "switched",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "positions",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Contacts"
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "rf-connectors",
+            "name": "RF Connectors",
+            "icon": "antenna",
+            "title_text": "RF Connector",
+            "words": [
+              "rf connector",
+              "rf connectors",
+              "coax connector",
+              "coaxial connector"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "sma",
+                  "rp-sma",
+                  "u-fl",
+                  "mhf4",
+                  "mmcx",
+                  "mcx",
+                  "bnc",
+                  "n-type",
+                  "f-type",
+                  "tnc",
+                  "smb",
+                  "uhf"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "impedance",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "coax-type",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Fits Cable"
+              },
+              {
+                "field": "termination",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "crimp",
+                  "solder",
+                  "clamp",
+                  "press-fit",
+                  "smd"
+                ]
+              },
+              {
+                "field": "orientation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "panel-fixing",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "frequency",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Frequency"
+              }
+            ]
+          },
+          {
+            "key": "rf-adapters",
+            "name": "RF Adapters",
+            "icon": "antenna",
+            "title_text": "RF Adapter",
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "jumper-ends",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Genders",
+                "values": [
+                  "m-m",
+                  "m-f",
+                  "f-f"
+                ]
+              },
+              {
+                "field": "impedance",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End",
+                "values": [
+                  "sma",
+                  "rp-sma",
+                  "u-fl",
+                  "mhf4",
+                  "mmcx",
+                  "mcx",
+                  "bnc",
+                  "n-type",
+                  "f-type",
+                  "tnc",
+                  "smb",
+                  "uhf"
+                ]
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "sma",
+                  "rp-sma",
+                  "u-fl",
+                  "mhf4",
+                  "mmcx",
+                  "mcx",
+                  "bnc",
+                  "n-type",
+                  "f-type",
+                  "tnc",
+                  "smb",
+                  "uhf"
+                ]
+              },
+              {
+                "field": "panel-fixing",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "frequency",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Max Frequency"
+              }
+            ],
+            "words": [
+              "rf adapter",
+              "sma adapter",
+              "coax adapter"
+            ]
+          },
+          {
+            "key": "circular-connectors",
+            "name": "Circular Connectors",
+            "icon": "circular",
+            "title_text": "Circular Connector",
+            "words": [
+              "circular connector",
+              "circular connectors",
+              "aviation connector",
+              "aviation plug"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "gx12",
+                  "gx16",
+                  "gx20",
+                  "m8-circular",
+                  "m12-circular"
+                ]
+              },
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "panel",
+                  "in-line",
+                  "through-hole"
+                ]
+              },
+              {
+                "field": "coding",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "a",
+                  "b",
+                  "d",
+                  "x",
+                  "l",
+                  "s",
+                  "t"
+                ]
+              },
+              {
+                "field": "termination",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "solder-cup",
+                  "screw-terminal",
+                  "crimp",
+                  "pc-pin",
+                  "wire-leads"
+                ]
+              },
+              {
+                "field": "panel-fixing",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "d-sub-connectors",
+            "name": "D-Sub Connectors",
+            "icon": "connectors",
+            "title_text": "D-Sub Connector",
+            "words": [
+              "d-sub",
+              "dsub",
+              "d-sub connector",
+              "d sub"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "de-9",
+                  "da-15",
+                  "de-15-hd",
+                  "db-25",
+                  "dc-37",
+                  "dd-50"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "through-hole",
+                  "panel",
+                  "in-line"
+                ]
+              },
+              {
+                "field": "orientation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "termination",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "solder-cup",
+                  "crimp",
+                  "idc",
+                  "pc-pin",
+                  "press-fit"
+                ]
+              }
+            ]
+          },
+          {
+            "key": "ffc-fpc-connectors",
+            "name": "FFC & FPC Connectors",
+            "icon": "ffc",
+            "title_text": "FFC Connector",
+            "words": [
+              "ffc connector",
+              "fpc connector",
+              "ffc",
+              "fpc",
+              "flex connector",
+              "zif connector"
+            ],
+            "fields": [
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "contact-side",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "ffc-lock",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Height Above Board"
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Cable Thickness"
+              }
+            ]
+          },
+          {
+            "key": "modular-connectors",
+            "name": "Modular & Ethernet Connectors",
+            "icon": "ethernet",
+            "title_text": "Modular Connector",
+            "words": [
+              "modular connector",
+              "modular jack",
+              "ethernet jack"
+            ],
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "rj45",
+                  "rj11",
+                  "rj12",
+                  "rj9"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "magnetics",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shielded",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "cat-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "cat3",
+                  "cat5",
+                  "cat5e",
+                  "cat6",
+                  "cat6a",
+                  "cat7",
+                  "cat8"
+                ]
+              },
+              {
+                "field": "illuminated",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "With LEDs"
+              },
+              {
+                "field": "ports",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "banana-test-points",
+            "name": "Banana Jacks & Binding Posts",
+            "icon": "banana",
+            "title_text": "Banana Jack",
+            "words": [
+              "banana",
+              "banana jack",
+              "banana plug",
+              "binding post",
+              "alligator clip",
+              "test clip"
+            ],
+            "fields": [
+              {
+                "field": "banana-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "banana-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "jack",
+                  "plug",
+                  "binding-post"
+                ]
+              },
+              {
+                "field": "color",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shrouded",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "panel",
+                  "through-hole",
+                  "in-line"
+                ]
+              }
+            ]
+          },
+          {
+            "key": "test-points",
+            "name": "Test Points",
+            "icon": "banana",
+            "title_text": "Test Point",
+            "fields": [
+              {
+                "field": "type-number",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "through-hole",
+                  "surface-mount"
+                ]
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Height Above Board"
+              },
+              {
+                "field": "panel-hole",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Board Hole"
+              }
+            ],
+            "words": [
+              "test point",
+              "test points",
+              "pcb test point",
+              "test loop"
+            ]
+          },
+          {
+            "key": "ic-sockets",
+            "name": "IC & Component Sockets",
+            "icon": "chip",
+            "title_text": "IC Socket",
+            "words": [
+              "ic socket",
+              "ic sockets",
+              "dip socket",
+              "chip socket",
+              "zif socket"
+            ],
+            "fields": [
+              {
+                "field": "package",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "socket-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "dip"
+              },
+              {
+                "field": "socket-contacts",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "contact-plating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "card-edge-connectors",
+            "name": "Card Edge Connectors",
+            "icon": "connectors",
+            "title_text": "Card Edge Connector",
+            "words": [
+              "card edge",
+              "card edge connector",
+              "edge connector"
+            ],
+            "fields": [
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "card-edge-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "orientation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "coding",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "b",
+                  "e",
+                  "m",
+                  "b-m"
+                ]
+              },
+              {
+                "field": "thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Card Thickness"
+              },
+              {
+                "field": "contact-side",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "memory-card-sockets",
+            "name": "Memory Card Sockets",
+            "icon": "chip",
+            "title_text": "Card Socket",
+            "fields": [
+              {
+                "field": "card-type",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "card-eject",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "switched",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Card Detect"
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Height Above Board"
+              },
+              {
+                "field": "mounting",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "sd card socket",
+              "microsd socket",
+              "sd card slot",
+              "card socket",
+              "sim card holder"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "wire-cable",
+        "name": "Wire & Cable",
+        "icon": "wire",
+        "children": [
+          {
+            "key": "hookup-wire",
+            "name": "Hookup Wire",
+            "icon": "wire",
+            "title_text": "Wire",
+            "stock_unit": "length",
+            "badge_field": "color",
+            "words": [
+              "wire",
+              "hookup wire",
+              "hook-up wire"
+            ],
+            "fields": [
+              {
+                "field": "wire-gauge",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "insulation",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "conductor",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "defines_variant": true
+              },
+              {
+                "field": "conductor-material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "temperature-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "multi-conductor-cable",
+            "name": "Multi-Conductor Cable",
+            "icon": "cable",
+            "title_text": "Cable",
+            "stock_unit": "length",
+            "words": [
+              "multi-conductor cable",
+              "multicore cable",
+              "cable",
+              "shielded cable",
+              "speaker wire"
+            ],
+            "fields": [
+              {
+                "field": "cable-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "cable-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "multi-conductor",
+                  "twisted-pair",
+                  "speaker"
+                ]
+              },
+              {
+                "field": "shielded",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "insulation",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Jacket"
+              },
+              {
+                "field": "conductor",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "conductors",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shield-type",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "cat-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "cat3",
+                  "cat5",
+                  "cat5e",
+                  "cat6",
+                  "cat6a",
+                  "cat7",
+                  "cat8"
+                ]
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "voltage-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "ribbon-cable",
+            "name": "Ribbon Cable",
+            "icon": "cable",
+            "title_text": "Ribbon Cable",
+            "stock_unit": "length",
+            "fields": [
+              {
+                "field": "conductors",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "conductor",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "ribbon cable",
+              "flat cable",
+              "idc cable",
+              "rainbow cable"
+            ]
+          },
+          {
+            "key": "coaxial-cable",
+            "name": "Coaxial Cable",
+            "icon": "cable",
+            "title_text": "Coaxial Cable",
+            "stock_unit": "length",
+            "words": [
+              "coax",
+              "coaxial",
+              "coaxial cable",
+              "coax cable"
+            ],
+            "fields": [
+              {
+                "field": "coax-type",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "impedance",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "Center Conductor"
+              },
+              {
+                "field": "outside-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "magnet-wire",
+            "name": "Magnet Wire",
+            "icon": "wire",
+            "title_text": "Magnet Wire",
+            "stock_unit": "length",
+            "words": [
+              "magnet wire",
+              "enamelled wire",
+              "enameled wire",
+              "winding wire"
+            ],
+            "fields": [
+              {
+                "field": "wire-gauge",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "temperature-rating",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true,
+                "label": "Enamel",
+                "values": [
+                  "polyurethane",
+                  "polyester",
+                  "polyimide"
+                ]
+              },
+              {
+                "field": "wire-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "conductor-material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "bare-copper",
+                  "aluminum",
+                  "copper-alloy"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wire-wrap-wire",
+            "name": "Wire Wrap Wire",
+            "icon": "wire",
+            "title_text": "Wire Wrap Wire",
+            "stock_unit": "length",
+            "fields": [
+              {
+                "field": "wire-gauge",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "wire wrap",
+              "wire wrap wire",
+              "kynar wire"
+            ]
+          },
+          {
+            "key": "jumper-wires",
+            "name": "Jumper Wires",
+            "icon": "wire",
+            "title_text": "Jumper Wire",
+            "words": [
+              "jumper wire",
+              "jumper wires",
+              "jumpers",
+              "dupont wire",
+              "dupont wires",
+              "breadboard wire",
+              "breadboard jumper"
+            ],
+            "fields": [
+              {
+                "field": "jumper-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "m-m",
+                  "m-f",
+                  "f-f"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "pre-crimped-leads",
+            "name": "Pre-Crimped Leads",
+            "icon": "wire",
+            "title_text": "Pre-Crimped Lead",
+            "fields": [
+              {
+                "field": "connector-family",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "jst-xh",
+                  "jst-ph",
+                  "jst-sh",
+                  "jst-gh",
+                  "jst-zh",
+                  "jst-eh",
+                  "jst-vh",
+                  "jst-sm",
+                  "molex-kk",
+                  "molex-kk-396",
+                  "molex-picoblade",
+                  "molex-microfit",
+                  "molex-minifit",
+                  "dupont",
+                  "grove",
+                  "mate-n-lok",
+                  "xt30",
+                  "xt60",
+                  "xt90",
+                  "deans",
+                  "ec3",
+                  "ec5",
+                  "anderson",
+                  "anderson-sb",
+                  "jst-rcy",
+                  "tamiya",
+                  "mr30",
+                  "sae",
+                  "mate-n-lok"
+                ]
+              },
+              {
+                "field": "gender",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "male",
+                  "female"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "wire-gauge",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "contact-plating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "pre-crimped lead",
+              "pre-crimped wire",
+              "crimped lead",
+              "jst lead"
+            ]
+          }
+        ],
+        "fields": [
+          {
+            "field": "wire-gauge",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "cable-assembly-group",
+        "name": "Cable Assemblies",
+        "icon": "cable",
+        "when_taken": "lent_out",
+        "children": [
+          {
+            "key": "usb-cables",
+            "name": "USB Cables",
+            "icon": "cable",
+            "title_text": "USB Cable",
+            "words": [
+              "cable assembly",
+              "usb cable",
+              "usb cables",
+              "micro usb cable"
+            ],
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "usb-data",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "data-rate",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End",
+                "values": [
+                  "usb-c",
+                  "usb-a",
+                  "usb-b",
+                  "usb-mini-b",
+                  "usb-micro-b"
+                ]
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "usb-c",
+                  "usb-a",
+                  "usb-b",
+                  "usb-mini-b",
+                  "usb-micro-b"
+                ]
+              },
+              {
+                "field": "current-rating",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "network-cables",
+            "name": "Network Cables",
+            "icon": "cable",
+            "title_text": "Network Cable",
+            "fields": [
+              {
+                "field": "cat-rating",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "values": [
+                  "cat5",
+                  "cat5e",
+                  "cat6",
+                  "cat6a",
+                  "cat7",
+                  "cat8"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "shielded",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "ethernet cable",
+              "patch cable",
+              "network cable",
+              "cat6 cable"
+            ]
+          },
+          {
+            "key": "av-cables",
+            "name": "Audio & Video Cables",
+            "icon": "cable",
+            "title_text": "AV Cable",
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End",
+                "values": [
+                  "trs-3.5",
+                  "trrs-3.5",
+                  "ts-3.5",
+                  "trs-2.5",
+                  "trs-6.35",
+                  "ts-6.35",
+                  "rca",
+                  "xlr",
+                  "toslink",
+                  "din-5",
+                  "mini-din-4",
+                  "mini-din-6",
+                  "hdmi",
+                  "mini-hdmi",
+                  "micro-hdmi",
+                  "displayport"
+                ]
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "trs-3.5",
+                  "trrs-3.5",
+                  "ts-3.5",
+                  "trs-2.5",
+                  "trs-6.35",
+                  "ts-6.35",
+                  "rca",
+                  "xlr",
+                  "toslink",
+                  "din-5",
+                  "mini-din-4",
+                  "mini-din-6",
+                  "hdmi",
+                  "mini-hdmi",
+                  "micro-hdmi",
+                  "displayport",
+                  "free-end"
+                ]
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "hdmi cable",
+              "audio cable",
+              "aux cable",
+              "video cable",
+              "rca cable"
+            ]
+          },
+          {
+            "key": "rf-cables",
+            "name": "RF Cable Assemblies",
+            "icon": "cable",
+            "title_text": "RF Cable",
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "jumper-ends",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Genders",
+                "values": [
+                  "m-m",
+                  "m-f",
+                  "f-f"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "coax-type",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Cable"
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End",
+                "values": [
+                  "sma",
+                  "rp-sma",
+                  "u-fl",
+                  "mhf4",
+                  "mmcx",
+                  "mcx",
+                  "bnc",
+                  "n-type",
+                  "f-type",
+                  "tnc",
+                  "smb",
+                  "uhf"
+                ]
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "sma",
+                  "rp-sma",
+                  "u-fl",
+                  "mhf4",
+                  "mmcx",
+                  "mcx",
+                  "bnc",
+                  "n-type",
+                  "f-type",
+                  "tnc",
+                  "smb",
+                  "uhf",
+                  "free-end"
+                ]
+              },
+              {
+                "field": "impedance",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "rf cable",
+              "pigtail",
+              "u.fl pigtail",
+              "sma cable",
+              "coax jumper"
+            ]
+          },
+          {
+            "key": "ffc-jumpers",
+            "name": "FFC & Ribbon Jumpers",
+            "icon": "cable",
+            "title_text": "FFC Cable",
+            "fields": [
+              {
+                "field": "positions",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "cable-assembly-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "ffc",
+                  "ribbon"
+                ]
+              },
+              {
+                "field": "pitch",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "ffc-ends",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "ffc cable",
+              "fpc cable",
+              "flex cable",
+              "ribbon jumper"
+            ]
+          },
+          {
+            "key": "rectangular-cables",
+            "name": "D-Sub & Rectangular Cables",
+            "icon": "cable",
+            "title_text": "Cable",
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "positions",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "jumper-ends",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Genders",
+                "values": [
+                  "m-m",
+                  "m-f",
+                  "f-f"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End"
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "pitch",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "rows",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shielded",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "serial cable",
+              "d-sub cable",
+              "rectangular cable"
+            ]
+          },
+          {
+            "key": "circular-cables",
+            "name": "Circular Cable Assemblies",
+            "icon": "cable",
+            "title_text": "Circular Cable",
+            "fields": [
+              {
+                "field": "cable-ends",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "positions",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "jumper-ends",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Genders",
+                "values": [
+                  "m-m",
+                  "m-f",
+                  "f-f"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "connector-family",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "label": "First End",
+                "values": [
+                  "gx12",
+                  "gx16",
+                  "gx20",
+                  "m8-circular",
+                  "m12-circular"
+                ]
+              },
+              {
+                "field": "second-end",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "gx12",
+                  "gx16",
+                  "gx20",
+                  "m8-circular",
+                  "m12-circular",
+                  "free-end"
+                ]
+              },
+              {
+                "field": "coding",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "a",
+                  "b",
+                  "d",
+                  "x",
+                  "l",
+                  "s",
+                  "t"
+                ]
+              },
+              {
+                "field": "orientation",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "shielded",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "circular cable",
+              "sensor cable",
+              "aviation cable"
+            ]
+          }
+        ],
+        "fields": [
+          {
+            "field": "length",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "cable-management",
+        "name": "Cable Management",
+        "icon": "cable-tie",
+        "children": [
+          {
+            "key": "heat-shrink",
+            "name": "Heat Shrink Tubing",
+            "icon": "heat-shrink",
+            "title_text": "Heat Shrink Tubing",
+            "stock_unit": "length",
+            "badge_field": "color",
+            "words": [
+              "heat shrink",
+              "heatshrink",
+              "shrink tube",
+              "heat shrink tubing"
+            ],
+            "fields": [
+              {
+                "field": "inside-diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "shrink-ratio",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "default": "2-1"
+              },
+              {
+                "field": "adhesive-lined",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "recovered-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true,
+                "values": [
+                  "polyolefin",
+                  "pvc",
+                  "ptfe",
+                  "fep",
+                  "pvdf",
+                  "silicone",
+                  "fkm"
+                ]
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "heat-shrink-boots",
+            "name": "Heat Shrink Boots & Solder Sleeves",
+            "icon": "heat-shrink",
+            "title_text": "Solder Sleeve",
+            "badge_field": "color",
+            "fields": [
+              {
+                "field": "inside-diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "heat-shrink-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "solder-sleeve",
+                  "boot",
+                  "end-cap"
+                ]
+              },
+              {
+                "field": "adhesive-lined",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "recovered-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "solder sleeve",
+              "solder sleeves",
+              "heat shrink boot",
+              "heat shrink cap"
+            ]
+          },
+          {
+            "key": "cable-ties",
+            "name": "Cable Ties",
+            "icon": "cable-tie",
+            "title_text": "Cable Tie",
+            "words": [
+              "cable tie",
+              "cable ties",
+              "zip tie",
+              "zip ties"
+            ],
+            "fields": [
+              {
+                "field": "tie-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "cable-tie-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "tie",
+                "values": [
+                  "tie",
+                  "releasable",
+                  "hook-and-loop",
+                  "stainless"
+                ]
+              },
+              {
+                "field": "tensile-force",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "bundle-diameter",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "cable-tie-mounts",
+            "name": "Cable Tie Mounts",
+            "icon": "cable-tie",
+            "title_text": "Tie Mount",
+            "fields": [
+              {
+                "field": "width",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Max Tie Width"
+              },
+              {
+                "field": "cable-tie-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "adhesive-mount",
+                  "screw-mount"
+                ]
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "tie mount",
+              "cable tie mount",
+              "adhesive mount",
+              "tie base"
+            ]
+          },
+          {
+            "key": "sleeving",
+            "name": "Sleeving & Spiral Wrap",
+            "icon": "cable-tie",
+            "title_text": "Sleeving",
+            "stock_unit": "length",
+            "words": [
+              "sleeving",
+              "braided sleeving",
+              "spiral wrap",
+              "split loom",
+              "cable sleeve"
+            ],
+            "fields": [
+              {
+                "field": "inside-diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "sleeving-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "default": "braided"
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "cable-clips-supports",
+            "name": "Cable Clips & Supports",
+            "icon": "cable-tie",
+            "title_text": "Cable Clip",
+            "words": [
+              "cable clip",
+              "cable clips",
+              "p-clip",
+              "edge guard",
+              "cable saddle"
+            ],
+            "fields": [
+              {
+                "field": "inside-diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Cable Diameter"
+              },
+              {
+                "field": "clip-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true,
+                "values": [
+                  "clip",
+                  "strain-relief",
+                  "edge-guard"
+                ]
+              },
+              {
+                "field": "mounting",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "screw",
+                  "adhesive",
+                  "push-in",
+                  "panel"
+                ]
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "panel-hole",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "panel-thickness",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "grommets",
+            "name": "Grommets & Bushings",
+            "icon": "cable-tie",
+            "title_text": "Grommet",
+            "fields": [
+              {
+                "field": "inside-diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Cable Diameter"
+              },
+              {
+                "field": "panel-hole",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "panel-thickness",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "grommet",
+              "grommets",
+              "rubber grommet"
+            ]
+          },
+          {
+            "key": "cable-glands",
+            "name": "Cable Glands & Cord Grips",
+            "icon": "cable-tie",
+            "title_text": "Cable Gland",
+            "fields": [
+              {
+                "field": "gland-thread",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "diameter",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "label": "Cable Diameter"
+              },
+              {
+                "field": "material",
+                "level": "identifying",
+                "role": "details",
+                "filterable": true,
+                "values": [
+                  "nylon",
+                  "brass",
+                  "stainless-a2",
+                  "aluminum"
+                ]
+              },
+              {
+                "field": "ingress-protection",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "cable gland",
+              "cable glands",
+              "cord grip",
+              "strain relief"
+            ]
+          },
+          {
+            "key": "wire-ducts",
+            "name": "Wire Ducts",
+            "icon": "cable-tie",
+            "title_text": "Wire Duct",
+            "stock_unit": "length",
+            "words": [
+              "wire duct",
+              "wire ducts",
+              "cable duct",
+              "raceway",
+              "trunking"
+            ],
+            "fields": [
+              {
+                "field": "duct-size",
+                "level": "required",
+                "role": "key",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "width",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "height",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              },
+              {
+                "field": "length",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ]
+          },
+          {
+            "key": "wire-markers",
+            "name": "Wire Markers",
+            "icon": "label",
+            "title_text": "Wire Marker",
+            "fields": [
+              {
+                "field": "diameter",
+                "level": "required",
+                "role": "key",
+                "filterable": true,
+                "label": "Wire Diameter"
+              },
+              {
+                "field": "wire-marker-type",
+                "level": "identifying",
+                "role": "title",
+                "filterable": true
+              },
+              {
+                "field": "color",
+                "level": "descriptive",
+                "role": "details",
+                "filterable": true
+              },
+              {
+                "field": "material",
+                "level": "descriptive",
+                "role": "none",
+                "filterable": true
+              }
+            ],
+            "words": [
+              "wire marker",
+              "wire markers",
+              "cable marker",
+              "wire label"
+            ]
+          }
+        ],
+        "fields": [
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      }
+    ]
+  }
+}

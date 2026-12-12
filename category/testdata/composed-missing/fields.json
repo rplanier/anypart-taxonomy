@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "fields": [
+    {
+      "key": "cells",
+      "label": "Cells",
+      "type": "number"
+    },
+    {
+      "key": "pack",
+      "label": "Pack",
+      "type": "composed",
+      "template": "{cells}S"
+    }
+  ]
+}

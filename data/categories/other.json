@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "position": 12,
+  "category": {
+    "key": "other",
+    "name": "Other",
+    "icon": "other",
+    "fields": [
+      {
+        "field": "type-number",
+        "level": "identifying",
+        "role": "key",
+        "filterable": true,
+        "label": "Part Number"
+      },
+      {
+        "field": "maker",
+        "level": "descriptive",
+        "role": "none",
+        "filterable": true
+      }
+    ]
+  }
+}

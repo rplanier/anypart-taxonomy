@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "position": 1,
+  "category": {
+    "key": "a",
+    "name": "A",
+    "icon": "part",
+    "colour": "red"
+  }
+}

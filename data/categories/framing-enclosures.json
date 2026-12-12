@@ -1,0 +1,348 @@
+{
+  "version": 6,
+  "position": 7,
+  "category": {
+    "key": "framing-enclosures",
+    "name": "Framing & Enclosures",
+    "icon": "framing",
+    "skip_sources": [
+      "digikey",
+      "mouser"
+    ],
+    "children": [
+      {
+        "key": "aluminum-extrusion",
+        "name": "Aluminum Extrusion",
+        "icon": "extrusion",
+        "title_text": "Extrusion",
+        "badge_field": "extrusion-profile",
+        "words": [
+          "extrusion",
+          "extrusions",
+          "aluminum extrusion",
+          "aluminium extrusion",
+          "aluminum profile",
+          "aluminium profile",
+          "t-slot extrusion",
+          "v-slot"
+        ],
+        "fields": [
+          {
+            "field": "extrusion-profile",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "extrusion-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "t-slot"
+          },
+          {
+            "field": "length",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true,
+            "defines_variant": true
+          },
+          {
+            "field": "slot-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "finish",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true,
+            "default": "anodized",
+            "values": [
+              "anodized",
+              "black-anodized",
+              "plain"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "extrusion-brackets",
+        "name": "Extrusion Brackets & Connectors",
+        "icon": "bracket",
+        "title_text": "Extrusion Bracket",
+        "badge_field": "extrusion-profile",
+        "words": [
+          "extrusion bracket",
+          "extrusion brackets",
+          "corner bracket",
+          "corner brackets",
+          "gusset",
+          "gussets",
+          "joining plate",
+          "hidden corner"
+        ],
+        "fields": [
+          {
+            "field": "extrusion-profile",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Fits"
+          },
+          {
+            "field": "extrusion-bracket-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "corner",
+              "gusset",
+              "joining-plate",
+              "hidden-corner",
+              "anchor",
+              "foot",
+              "pivot"
+            ]
+          },
+          {
+            "field": "slot-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "thread-size",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true,
+            "label": "Bolt Size"
+          },
+          {
+            "field": "finish",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "extrusion-covers",
+        "name": "Extrusion Panels & Covers",
+        "icon": "bracket",
+        "title_text": "Extrusion Cover",
+        "badge_field": "extrusion-profile",
+        "fields": [
+          {
+            "field": "extrusion-profile",
+            "level": "required",
+            "role": "key",
+            "filterable": true,
+            "label": "Fits"
+          },
+          {
+            "field": "extrusion-bracket-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "values": [
+              "end-cap",
+              "cover-strip"
+            ]
+          },
+          {
+            "field": "slot-size",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "end cap",
+          "slot cover",
+          "cover strip",
+          "extrusion panel",
+          "panel holder"
+        ]
+      },
+      {
+        "key": "project-boxes",
+        "name": "Project Boxes & Enclosures",
+        "icon": "enclosure",
+        "title_text": "Enclosure",
+        "words": [
+          "project box",
+          "project boxes",
+          "enclosure",
+          "enclosures",
+          "box",
+          "junction box"
+        ],
+        "fields": [
+          {
+            "field": "box-size",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "required",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "enclosure-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true,
+            "default": "project-box"
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "ingress-protection",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ]
+      },
+      {
+        "key": "board-cases",
+        "name": "Board Cases",
+        "icon": "enclosure",
+        "title_text": "Board Case",
+        "fields": [
+          {
+            "field": "fits-platform",
+            "level": "required",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "identifying",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "length",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "width",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          },
+          {
+            "field": "height",
+            "level": "descriptive",
+            "role": "none",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "pi case",
+          "raspberry pi case",
+          "board case",
+          "arduino case"
+        ]
+      },
+      {
+        "key": "enclosure-accessories",
+        "name": "Enclosure Accessories",
+        "icon": "enclosure",
+        "title_text": "Enclosure Accessory",
+        "fields": [
+          {
+            "field": "for-use-with",
+            "level": "identifying",
+            "role": "key",
+            "filterable": true
+          },
+          {
+            "field": "enclosure-accessory-type",
+            "level": "identifying",
+            "role": "title",
+            "filterable": true
+          },
+          {
+            "field": "material",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          },
+          {
+            "field": "color",
+            "level": "descriptive",
+            "role": "details",
+            "filterable": true
+          }
+        ],
+        "words": [
+          "enclosure accessory",
+          "mounting plate",
+          "enclosure panel",
+          "enclosure mounting plate"
+        ]
+      }
+    ]
+  }
+}

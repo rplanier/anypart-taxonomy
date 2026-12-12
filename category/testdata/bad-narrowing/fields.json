@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "fields": [
+    {
+      "key": "color",
+      "label": "Color",
+      "type": "choice",
+      "values": [
+        {
+          "key": "red",
+          "label": "Red"
+        },
+        {
+          "key": "blue",
+          "label": "Blue"
+        }
+      ]
+    }
+  ]
+}
