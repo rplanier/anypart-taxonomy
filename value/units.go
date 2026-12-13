@@ -235,6 +235,17 @@ func MeasureOf(u Unit) (Measure, bool) {
 	return m, ok
 }
 
+// UnitText is how a number in base unit u times ten to exp is labelled: -3 in metres is "mm".
+// False when the exponent has no prefix or the unit no symbol.
+func UnitText(exp int, u Unit) (string, bool) {
+	prefix, ok := table.displayPrefixes[exp]
+	symbol := table.displayUnits[u]
+	if (!ok && exp != 0) || symbol == "" {
+		return "", false
+	}
+	return prefix + symbol, true
+}
+
 // ToBase converts a number in the named unit ("inch", "fahrenheit") to its measure's base unit.
 func ToBase(d Decimal, unit string) (Decimal, Unit, error) {
 	c, ok := table.conversions[unit]

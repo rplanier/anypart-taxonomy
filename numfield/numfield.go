@@ -210,17 +210,27 @@ func Show(written *string, r value.Reading, f value.NumberFormat, rule Rule) str
 	return r.Format(f)
 }
 
-// Written is text as it is kept: a number typed alone gets the unit it was read in, so it keeps
-// its meaning if the field changes, and shows as it did: the field's default unit after it, or
-// else the number as Show gives it. A number with only a prefix (4k7, 20u) is kept as typed: a
-// prefix fits only the measure's own unit.
+// Written is text as it is kept: a number typed alone gets the unit it was read in after it, so it
+// keeps its meaning if the field changes: the field's default unit, or the unit of the power of
+// ten it sets (12 mm). A tolerance is written ±1%. A number with only a prefix (4k7, 20u) is kept
+// as typed: a prefix fits only the measure's own unit.
 // Text with a unit, plain numbers, gauges and text that does not read are kept as they are.
 func Written(text string, f value.NumberFormat, rule Rule) string {
 	text = strings.TrimSpace(text)
 	if rule.Unit == value.Plain || rule.Gauge || !Bare(text, f) || hasLetter(text) {
 		return text
 	}
+	if _, err := Read(text, f, rule); err != nil {
+		return text
+	}
 	if symbol, ok := symbolOf(rule); ok && symbol != "" && !rule.Symmetric {
+		return text + " " + symbol
+	}
+	exp := 0
+	if rule.EntryExponent != nil {
+		exp = *rule.EntryExponent
+	}
+	if symbol, ok := value.UnitText(exp, rule.Unit); ok && !rule.Symmetric {
 		return text + " " + symbol
 	}
 	r, err := Read(text, f, rule)

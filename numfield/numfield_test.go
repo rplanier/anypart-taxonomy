@@ -1,6 +1,7 @@
 package numfield_test
 
 import (
+	"cmp"
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
@@ -100,11 +101,14 @@ func TestShowKeepsTheWordingAValueWasWrittenIn(t *testing.T) {
 	}
 }
 
+// A number written with its unit reads as it did and shows as it did, unless Show reformatted it:
+// then it shows as typed (shown).
 func TestWrittenGivesABareNumberItsUnit(t *testing.T) {
 	tests := []struct {
 		name, text string
 		rule       numfield.Rule
 		want       string
+		shown      string
 	}{
 		{"the default unit", "0.4", numfield.Rule{Unit: value.Metre, DefaultUnit: "millimetre"}, "0.4 mm"},
 		{"the power of ten the field sets", "12", numfield.Rule{Unit: value.Metre, EntryExponent: exp(-3)}, "12 mm"},
@@ -116,6 +120,7 @@ func TestWrittenGivesABareNumberItsUnit(t *testing.T) {
 		{"a plain number", "12", numfield.Rule{}, "12"},
 		{"a gauge", "22", numfield.Rule{Gauge: true}, "22"},
 		{"spaces trimmed", " 5 ", numfield.Rule{Unit: value.Volt}, "5 V"},
+		{"the wording kept", "0.0047", numfield.Rule{Unit: value.Farad, EntryExponent: exp(-6)}, "0.0047 µF", "0.0047 µF"},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -131,8 +136,9 @@ func TestWrittenGivesABareNumberItsUnit(t *testing.T) {
 			if err != nil || after.Format(value.US) != before.Format(value.US) {
 				t.Errorf("Read(%q) = %v, %v; want %s as before", got, after.Format(value.US), err, before.Format(value.US))
 			}
-			if now, was := numfield.Show(new(got), after, value.US, tt.rule), numfield.Show(new(tt.text), before, value.US, tt.rule); now != was {
-				t.Errorf("Show(%q) = %q, want %q as before", got, now, was)
+			want := cmp.Or(tt.shown, numfield.Show(new(tt.text), before, value.US, tt.rule))
+			if now := numfield.Show(new(got), after, value.US, tt.rule); now != want {
+				t.Errorf("Show(%q) = %q, want %q", got, now, want)
 			}
 		})
 	}
