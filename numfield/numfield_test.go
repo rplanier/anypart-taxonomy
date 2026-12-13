@@ -111,7 +111,7 @@ func TestWrittenGivesABareNumberItsUnit(t *testing.T) {
 		{"the base unit", "10", numfield.Rule{Unit: value.Ohm}, "10 Ω"},
 		{"a tolerance", "1", numfield.Rule{Unit: value.Percent, Symmetric: true}, "±1%"},
 		{"a unit already typed", "3/4in", numfield.Rule{Unit: value.Metre, DefaultUnit: "millimetre"}, "3/4in"},
-		{"a prefix already typed", "4k7", numfield.Rule{Unit: value.Ohm}, "4.7 kΩ"},
+		{"a prefix already typed", "4k7", numfield.Rule{Unit: value.Ohm}, "4k7"},
 		{"text that does not read", "about 5", numfield.Rule{Unit: value.Volt}, "about 5"},
 		{"a plain number", "12", numfield.Rule{}, "12"},
 		{"a gauge", "22", numfield.Rule{Gauge: true}, "22"},
