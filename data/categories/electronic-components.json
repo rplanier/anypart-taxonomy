@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "position": 0,
   "renamed": {
     "power-management-ics": "battery-charger-ics",
@@ -135,12 +135,6 @@
               },
               {
                 "field": "voltage-rating",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
-              },
-              {
-                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -890,12 +884,6 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
-              },
-              {
-                "field": "operating-temperature",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
               }
             ]
           },
@@ -961,12 +949,6 @@
               },
               {
                 "field": "tolerance",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
-              },
-              {
-                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -1424,12 +1406,6 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
-              },
-              {
-                "field": "operating-temperature",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
               }
             ]
           },
@@ -1489,12 +1465,6 @@
               },
               {
                 "field": "lines",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
-              },
-              {
-                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -1645,12 +1615,6 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
-              },
-              {
-                "field": "operating-temperature",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
               }
             ],
             "words": [
@@ -1711,12 +1675,6 @@
               },
               {
                 "field": "thread-size",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
-              },
-              {
-                "field": "operating-temperature",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true
@@ -2290,12 +2248,6 @@
                 "default": "fundamental"
               },
               {
-                "field": "operating-temperature",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
-              },
-              {
                 "field": "crystal-type",
                 "level": "descriptive",
                 "role": "none",
@@ -2374,12 +2326,6 @@
                 "role": "none",
                 "filterable": true,
                 "label": "Resonant Impedance"
-              },
-              {
-                "field": "operating-temperature",
-                "level": "descriptive",
-                "role": "none",
-                "filterable": true
               }
             ],
             "words": [
