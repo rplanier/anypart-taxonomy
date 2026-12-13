@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "position": 9,
   "renamed": {
     "fabric-hook-loop": "felt-fabric"

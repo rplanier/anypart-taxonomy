@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "fields": [
     { "key": "package", "label": "Package", "type": "choice", "values": [
       { "key": "0402", "label": "0402", "aliases": ["1005 metric"] },
