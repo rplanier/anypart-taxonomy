@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "position": 3,
   "category": {
     "key": "power",
@@ -40,7 +40,8 @@
             "field": "battery-top",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Top"
           },
           {
             "field": "protected",
@@ -106,13 +107,15 @@
             "field": "cell-config",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Cells"
           },
           {
             "field": "cells",
             "level": "identifying",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Cell Count"
           },
           {
             "field": "c-rating",
@@ -209,6 +212,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "holder"
           },
           {
@@ -240,7 +244,8 @@
             "field": "cells",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Cells"
           },
           {
             "field": "operating-temperature",
@@ -274,7 +279,8 @@
             "field": "charger-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "chemistry",
@@ -300,13 +306,15 @@
             "field": "charger-input",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Input"
           },
           {
             "field": "cell-config",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Cells"
           },
           {
             "field": "bays",
@@ -318,7 +326,8 @@
             "field": "cells",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Cell Count"
           },
           {
             "field": "battery-size",
@@ -339,13 +348,15 @@
             "field": "cell-config",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Cells"
           },
           {
             "field": "cells",
             "level": "required",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Cell Count"
           },
           {
             "field": "chemistry",
@@ -413,6 +424,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "enclosed",
               "open-frame",
@@ -481,7 +493,8 @@
             "field": "input-kind",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Input"
           },
           {
             "field": "outputs",
@@ -513,6 +526,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "wall-adapter",
               "usb",
@@ -537,7 +551,8 @@
             "field": "barrel-polarity",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Polarity"
           },
           {
             "field": "plug-region",
@@ -666,6 +681,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Topology",
             "values": [
               "buck",
               "boost",
@@ -741,6 +757,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Topology",
             "values": [
               "buck",
               "boost",
@@ -802,7 +819,8 @@
             "field": "poe-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "output-voltage",
@@ -822,7 +840,8 @@
             "field": "ethernet-speed",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Data Rate"
           },
           {
             "field": "output-current",
@@ -861,13 +880,15 @@
             "field": "cable-ends",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Ends"
           },
           {
             "field": "cord-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "length",

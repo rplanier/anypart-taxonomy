@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "position": 4,
   "category": {
     "key": "fans-thermal",
@@ -24,13 +24,15 @@
             "field": "fan-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "fan-type",
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "axial"
           },
           {
@@ -68,7 +70,8 @@
             "field": "rpm",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Speed"
           },
           {
             "field": "noise",
@@ -134,6 +137,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "guard"
           },
           {
@@ -166,13 +170,15 @@
             "field": "heatsink-fits",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Fits"
           },
           {
             "field": "heatsink-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "dimensions",
@@ -184,7 +190,8 @@
             "field": "heatsink-mounting",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Mounting"
           },
           {
             "field": "thermal-resistance",
@@ -240,6 +247,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "heat-pipe"
           },
           {
@@ -314,6 +322,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "pad",
               "tape",
@@ -339,7 +348,8 @@
             "field": "adhesive-sides",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Adhesive"
           },
           {
             "field": "length",
@@ -373,6 +383,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "paste",
               "putty",
@@ -419,6 +430,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "tec"
           },
           {
@@ -503,7 +515,8 @@
             "field": "heater-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "supply-voltage",
@@ -546,7 +559,8 @@
             "field": "adhesive-sides",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Adhesive"
           }
         ]
       },
@@ -568,6 +582,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "water-block"
           },
           {

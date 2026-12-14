@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "position": 1,
+  "category": {
+    "key": "parts",
+    "name": "Parts",
+    "icon": "part",
+    "fields": [
+      { "field": "thread", "level": "descriptive", "role": "none", "filterable": true, "label": "Size" }
+    ],
+    "children": [
+      {
+        "key": "screws",
+        "name": "Screws",
+        "icon": "part",
+        "fields": [
+          { "field": "size", "level": "descriptive", "role": "none", "filterable": true }
+        ]
+      }
+    ]
+  }
+}

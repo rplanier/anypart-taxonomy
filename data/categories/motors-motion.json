@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "position": 5,
   "category": {
     "key": "motors-motion",
@@ -36,7 +36,8 @@
                 "field": "nema-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Frame Size"
               },
               {
                 "field": "length",
@@ -120,6 +121,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "default": "hybrid"
               },
               {
@@ -162,13 +164,15 @@
                 "field": "motor-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "dc-motor-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "brushed",
                 "values": [
                   "brushed",
@@ -276,7 +280,8 @@
                 "field": "motor-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "voltage-rating",
@@ -411,7 +416,7 @@
                 "level": "identifying",
                 "role": "none",
                 "filterable": true,
-                "label": "Rated Cells"
+                "label": "Rated Cell Count"
               },
               {
                 "field": "shaft-diameter",
@@ -424,6 +429,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "default": "outrunner"
               },
               {
@@ -475,13 +481,15 @@
                 "field": "motor-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "vibration-type",
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Type",
                 "default": "erm"
               },
               {
@@ -561,7 +569,8 @@
                 "field": "servo-size",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "torque",
@@ -575,6 +584,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Rotation",
                 "default": "180"
               },
               {
@@ -634,6 +644,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "push-pull",
                   "push",
@@ -700,6 +711,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "linear-actuator"
               },
               {
@@ -731,7 +743,8 @@
                 "field": "actuator-drive",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Drive"
               },
               {
                 "field": "feedback",
@@ -788,7 +801,8 @@
                 "field": "pump-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "flow-rate",
@@ -902,13 +916,15 @@
                 "field": "bearing-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "bearing-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "ball",
                 "default_when": {
                   "bearing-size:mf105": "flanged",
@@ -1000,13 +1016,15 @@
                 "field": "linear-bearing-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "linear-bearing-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "ball",
                 "default_when": {
                   "linear-bearing-size:lmk8uu": "flanged",
@@ -1075,13 +1093,15 @@
                 "field": "rail-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "rail-part",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Part",
                 "default": "rail-carriage",
                 "default_when": {
                   "rail-size:sk8": "shaft-support",
@@ -1140,13 +1160,15 @@
                 "field": "lead-screw-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "lead-screw-part",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Part",
                 "default": "screw",
                 "values": [
                   "screw",
@@ -1192,13 +1214,15 @@
                 "field": "lead-screw-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "lead-screw-part",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Part",
                 "values": [
                   "ball-screw",
                   "ball-nut"
@@ -1263,6 +1287,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "smooth"
               },
               {
@@ -1330,7 +1355,8 @@
                 "field": "coupler-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "coupler-fastening",
@@ -1393,7 +1419,8 @@
                 "field": "belt-profile",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Profile"
               },
               {
                 "field": "width",
@@ -1406,6 +1433,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Form",
                 "default": "open"
               },
               {
@@ -1450,13 +1478,15 @@
                 "field": "belt-profile",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Profile"
               },
               {
                 "field": "pulley-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "pulley"
               },
               {
@@ -1517,6 +1547,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "spur"
               },
               {
@@ -1577,6 +1608,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Part",
                 "default": "sprocket"
               },
               {
@@ -1644,6 +1676,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "compression",
                 "values": [
                   "compression",
@@ -1707,7 +1740,8 @@
                 "field": "spring-ends",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Ends"
               }
             ]
           },
@@ -1885,7 +1919,8 @@
                 "field": "wheel-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "bore",

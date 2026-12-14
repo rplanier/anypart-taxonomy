@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "position": 8,
   "category": {
     "key": "printing-cnc",
@@ -22,13 +22,15 @@
             "field": "nozzle-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Diameter"
           },
           {
             "field": "hotend-system",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "System"
           },
           {
             "field": "material",
@@ -85,13 +87,15 @@
             "field": "hotend-system",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "System"
           },
           {
             "field": "hotend-part",
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Part",
             "default": "hotend"
           },
           {
@@ -154,6 +158,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "cartridge",
               "ceramic",
@@ -255,7 +260,8 @@
             "field": "build-surface-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "surface-texture",
@@ -316,13 +322,15 @@
             "field": "extruder-part",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Part"
           },
           {
             "field": "extruder-style",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Style"
           },
           {
             "field": "filament-diameter",
@@ -416,6 +424,7 @@
             "level": "descriptive",
             "role": "none",
             "filterable": true,
+            "label": "Type",
             "values": [
               "tft",
               "graphic-lcd",
@@ -450,7 +459,8 @@
             "field": "probe-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "supply-voltage",
@@ -463,6 +473,7 @@
             "level": "identifying",
             "role": "details",
             "filterable": true,
+            "label": "Output",
             "values": [
               "npn",
               "pnp",
@@ -509,13 +520,15 @@
             "field": "filament-material",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Material"
           },
           {
             "field": "filament-form",
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Form",
             "default": "filament"
           },
           {
@@ -581,13 +594,15 @@
             "field": "collet-system",
             "level": "identifying",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "System"
           },
           {
             "field": "spindle-part",
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Part",
             "default": "collet"
           },
           {
@@ -655,6 +670,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Part",
             "default": "module"
           },
           {

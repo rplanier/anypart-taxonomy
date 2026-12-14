@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "position": 1,
+  "category": {
+    "key": "parts",
+    "name": "Parts",
+    "icon": "part",
+    "fields": [
+      { "field": "material", "level": "descriptive", "role": "none", "filterable": true, "values": ["steel"] },
+      { "field": "body-material", "level": "descriptive", "role": "none", "filterable": true, "label": "Body" }
+    ]
+  }
+}

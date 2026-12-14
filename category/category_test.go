@@ -67,6 +67,16 @@ func TestValidateReportsEveryProblem(t *testing.T) {
 		{"renamed target missing", "renamed-missing", []string{
 			`category "a" renames "old" to "gone", which is no category`,
 		}},
+		{"lists", "bad-lists", []string{
+			`list "material" has entry "brass" twice`,
+			`list "material" is defined twice`,
+			`lists "material" and "metal" are both named "MATERIAL"`,
+			`field "material" names list "material" and has values of its own`,
+			`field "finish" names unknown list "ghost"`,
+			`field "length" names list "material" but is not a choice field`,
+			`fields "size" and "bearing-size" are both labeled "size"`,
+			`category "screws" shows fields "size" and "thread" both as "Size"`,
+		}},
 		{"several at once", "everything", []string{
 			`field "resistance" is defined twice`,
 			`category "a" links unknown field "ghost"`,
@@ -82,6 +92,19 @@ func TestValidateReportsEveryProblem(t *testing.T) {
 				t.Errorf("LoadFS(%s) problems mismatch (-want +got):\n%s", tt.dir, diff)
 			}
 		})
+	}
+}
+
+func TestAFieldNamingAListTakesItsEntries(t *testing.T) {
+	s, err := category.LoadFS(os.DirFS("testdata/lists"), ".")
+	if err != nil {
+		t.Fatalf("LoadFS() = %v", err)
+	}
+	want := []category.Value{{Key: "brass", Label: "Brass"}, {Key: "steel", Label: "Steel", Aliases: []string{"carbon steel"}}}
+	for _, f := range s.Fields {
+		if diff := cmp.Diff(want, f.Values); diff != "" {
+			t.Errorf("field %q values mismatch (-want +got):\n%s", f.Key, diff)
+		}
 	}
 }
 

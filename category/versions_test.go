@@ -26,7 +26,7 @@ var versionLine = regexp.MustCompile(`(?m)^\s*"version": (\d+),\n`)
 // An install takes a starter file only when its version goes up, so every change to a file's
 // content needs a new version. The golden file holds each file's version and a hash of the rest.
 func TestEveryChangedStarterFileHasANewVersion(t *testing.T) {
-	paths := []string{"data/fields.json"}
+	paths := []string{"data/fields.json", "data/lists.json"}
 	cats, err := fs.Glob(taxonomy.Data, "data/categories/*.json")
 	if err != nil {
 		t.Fatal(err)

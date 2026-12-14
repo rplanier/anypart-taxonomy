@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "position": 9,
   "renamed": {
     "fabric-hook-loop": "felt-fabric"
@@ -35,13 +35,15 @@
             "field": "sheet-material",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Material"
           },
           {
             "field": "sheet-size",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "color",
@@ -101,7 +103,8 @@
             "field": "stock-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "diameter",
@@ -126,6 +129,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Shape",
             "default": "round"
           },
           {
@@ -190,7 +194,8 @@
             "field": "tube-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "outside-diameter",
@@ -209,6 +214,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Shape",
             "default": "round"
           },
           {
@@ -275,7 +281,8 @@
             "field": "magnet-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "diameter",
@@ -312,13 +319,15 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Shape",
             "default": "disc"
           },
           {
             "field": "magnet-grade",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Grade"
           },
           {
             "field": "magnetization",
@@ -363,7 +372,8 @@
             "field": "foam-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "adhesive-backed",
@@ -375,7 +385,8 @@
             "field": "sheet-size",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "color",
@@ -411,7 +422,8 @@
             "field": "stock-form",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Form"
           },
           {
             "field": "diameter",
@@ -474,7 +486,8 @@
             "field": "sheet-size",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "width",
@@ -492,7 +505,8 @@
             "field": "stock-form",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Form"
           },
           {
             "field": "diameter",
@@ -551,6 +565,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "webbing",
               "elastic",
@@ -614,6 +629,7 @@
             "level": "descriptive",
             "role": "none",
             "filterable": true,
+            "label": "Form",
             "values": [
               "sheet",
               "roll",
@@ -642,7 +658,8 @@
             "field": "tubing-size",
             "level": "identifying",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "inside-diameter",
@@ -660,13 +677,15 @@
             "field": "tubing-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "fitting-thread",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Thread"
           },
           {
             "field": "color",
@@ -717,7 +736,8 @@
             "field": "o-ring-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "inside-diameter",
@@ -736,6 +756,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "o-ring"
           },
           {
@@ -803,6 +824,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "rope"
           },
           {

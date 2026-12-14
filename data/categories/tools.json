@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "position": 11,
   "category": {
     "key": "tools",
@@ -45,6 +45,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "needle-nose",
                   "flat-nose",
@@ -96,6 +97,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "flush-cutters",
                   "diagonal-cutters",
@@ -109,7 +111,8 @@
                 "field": "cut-edge",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Cut"
               },
               {
                 "field": "cutting-capacity",
@@ -168,13 +171,15 @@
                 "field": "tip-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "screwdriver-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "screwdriver"
               },
               {
@@ -238,6 +243,7 @@
                 "level": "identifying",
                 "role": "key",
                 "filterable": true,
+                "label": "Size",
                 "values": [
                   "hex-0.7",
                   "hex-0.9",
@@ -284,6 +290,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "l-key"
               },
               {
@@ -320,13 +327,15 @@
                 "field": "wrench-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "wrench-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "combination"
               },
               {
@@ -334,6 +343,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Drive",
                 "values": [
                   "1-4in",
                   "3-8in",
@@ -393,6 +403,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "crimper",
                 "values": [
                   "crimper",
@@ -419,6 +430,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Power",
                 "default": "manual"
               }
             ]
@@ -441,6 +453,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "stripper",
                   "automatic-stripper",
@@ -491,7 +504,8 @@
                 "field": "tweezer-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "tweezer-tip",
@@ -613,13 +627,15 @@
                 "field": "file-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "file-cut",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Cut"
               },
               {
                 "field": "length",
@@ -657,7 +673,8 @@
                 "field": "cutting-tool-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "length",
@@ -693,7 +710,8 @@
                 "field": "clamp-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "length",
@@ -794,13 +812,15 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "tap"
               },
               {
                 "field": "tap-style",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Style"
               },
               {
                 "field": "material",
@@ -913,6 +933,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "drill",
                   "impact-driver",
@@ -983,6 +1004,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "twist-drill",
                   "pcb-drill",
@@ -1058,6 +1080,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "end-mill",
                   "ball-end-mill",
@@ -1151,6 +1174,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "saw-blade",
                   "cut-off-wheel",
@@ -1233,6 +1257,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "heat-gun",
                 "values": [
                   "heat-gun",
@@ -1311,6 +1336,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "iron",
                 "values": [
                   "iron",
@@ -1388,7 +1414,8 @@
                 "field": "tip-shape",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Shape"
               },
               {
                 "field": "type-number",
@@ -1439,6 +1466,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "hot-air",
                   "preheater"
@@ -1507,6 +1535,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "desoldering-pump",
                   "desoldering-gun"
@@ -1551,6 +1580,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "bench-top"
               },
               {
@@ -1601,7 +1631,8 @@
                 "field": "holder-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               }
             ],
             "words": [
@@ -1629,13 +1660,15 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "framed"
               },
               {
                 "field": "sheet-size",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "package-family",
@@ -1717,6 +1750,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "multimeter",
                 "values": [
                   "multimeter",
@@ -1806,6 +1840,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "oscilloscope",
                   "signal-generator",
@@ -1945,6 +1980,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "component-tester",
                   "lcr",
@@ -2081,13 +2117,15 @@
                 "field": "measuring-tool-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "measuring-resolution",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Resolution"
               },
               {
                 "field": "display",
@@ -2136,7 +2174,8 @@
                 "field": "magnifier-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "illuminated",
@@ -2183,7 +2222,8 @@
             "field": "safety-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "size",

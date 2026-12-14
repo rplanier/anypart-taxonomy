@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "position": 7,
   "category": {
     "key": "framing-enclosures",
@@ -96,6 +96,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "corner",
               "gusset",
@@ -177,6 +178,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "end-cap",
               "cover-strip"
@@ -251,7 +253,8 @@
             "field": "box-size",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "length",
@@ -276,6 +279,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "project-box",
             "values": [
               "project-box",
@@ -351,7 +355,8 @@
             "field": "fits-platform",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Fits"
           },
           {
             "field": "material",
@@ -422,13 +427,15 @@
             "field": "for-use-with",
             "level": "identifying",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Fits"
           },
           {
             "field": "enclosure-accessory-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "material",

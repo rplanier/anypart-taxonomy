@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "lists": [
+    { "key": "material", "name": "Material", "entries": [
+      { "key": "brass", "label": "Brass" },
+      { "key": "steel", "label": "Steel", "aliases": ["carbon steel"] }
+    ] }
+  ]
+}

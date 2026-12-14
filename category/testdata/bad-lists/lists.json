@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "lists": [
+    { "key": "material", "name": "Material", "entries": [
+      { "key": "brass", "label": "Brass" },
+      { "key": "brass", "label": "Yellow Brass" }
+    ] },
+    { "key": "material", "name": "Metals", "entries": [] },
+    { "key": "metal", "name": "MATERIAL", "entries": [] }
+  ]
+}

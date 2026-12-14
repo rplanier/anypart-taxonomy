@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "position": 0,
   "renamed": {
     "power-management-ics": "battery-charger-ics",
@@ -164,7 +164,8 @@
                 "field": "resistor-circuit",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Circuit"
               },
               {
                 "field": "elements",
@@ -598,6 +599,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "mlcc"
               },
               {
@@ -871,6 +873,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "mno2"
               },
               {
@@ -1088,6 +1091,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "run"
               },
               {
@@ -1132,7 +1136,8 @@
                 "field": "variable-capacitor-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "voltage-rating",
@@ -1185,6 +1190,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "power",
                   "rf",
@@ -1494,7 +1500,8 @@
                 "field": "cable-ferrite-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "impedance",
@@ -1538,7 +1545,8 @@
                 "field": "filter-topology",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Topology"
               },
               {
                 "field": "channels",
@@ -1754,7 +1762,8 @@
                 "field": "coil-function",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "current-rating",
@@ -1800,7 +1809,8 @@
                 "field": "core-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "core-material",
@@ -1908,6 +1918,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "toroid",
                   "e-core"
@@ -1944,6 +1955,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "audio",
                   "signal"
@@ -2009,6 +2021,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "general"
               },
               {
@@ -2027,7 +2040,8 @@
                 "field": "ethernet-speed",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Data Rate"
               },
               {
                 "field": "poe-standard",
@@ -2070,7 +2084,8 @@
                 "field": "ct-type",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "frequency",
@@ -2114,6 +2129,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Topology",
                 "values": [
                   "flyback",
                   "forward",
@@ -2245,13 +2261,15 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Mode",
                 "default": "fundamental"
               },
               {
                 "field": "crystal-type",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               }
             ]
           },
@@ -2272,6 +2290,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "resonator",
                 "values": [
                   "resonator",
@@ -2358,6 +2377,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "xo",
                   "tcxo",
@@ -2410,7 +2430,8 @@
                 "field": "oscillator-output",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "frequency-stability",
@@ -2422,7 +2443,8 @@
                 "field": "oscillator-function",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "supply-current",
@@ -2490,13 +2512,15 @@
                 "field": "oscillator-output",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "oscillator-type",
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "xo",
                   "tcxo",
@@ -2516,7 +2540,8 @@
                 "field": "oscillator-function",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "supply-current",
@@ -2707,6 +2732,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Configuration",
                 "default": "single"
               },
               {
@@ -2805,7 +2831,8 @@
                 "field": "diode-configuration",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Configuration"
               },
               {
                 "field": "reverse-voltage",
@@ -2879,6 +2906,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Configuration",
                 "default": "single"
               },
               {
@@ -3228,6 +3256,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Channel",
                 "values": [
                   "n",
                   "p"
@@ -3286,6 +3315,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Technology",
                 "default": "mosfet",
                 "values": [
                   "mosfet",
@@ -3323,7 +3353,8 @@
                 "field": "mosfet-channel",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Channel"
               },
               {
                 "field": "elements",
@@ -3372,6 +3403,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Configuration",
                 "values": [
                   "half-bridge",
                   "full-bridge",
@@ -3383,6 +3415,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Technology",
                 "default": "mosfet",
                 "values": [
                   "mosfet",
@@ -3417,7 +3450,8 @@
                 "field": "jfet-channel",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Channel"
               },
               {
                 "field": "idss",
@@ -3501,7 +3535,8 @@
                 "field": "igbt-type",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Technology"
               },
               {
                 "field": "power-rating",
@@ -3535,6 +3570,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Configuration",
                 "values": [
                   "half-bridge",
                   "full-bridge",
@@ -3647,6 +3683,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Technology",
                 "values": [
                   "mosfet",
                   "gan",
@@ -3782,6 +3819,7 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
+                "label": "Type",
                 "default": "standard"
               },
               {
@@ -3819,6 +3857,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "diac",
                   "sidac"
@@ -4396,6 +4435,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "op-amp",
                       "instrumentation",
@@ -4501,6 +4541,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "open-drain",
                       "push-pull",
@@ -4550,6 +4591,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "general-purpose",
                       "window",
@@ -4585,7 +4627,8 @@
                     "field": "amplifier-class",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Class"
                   },
                   {
                     "field": "output-power",
@@ -4709,7 +4752,8 @@
                     "field": "amplifier-type",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "channels",
@@ -4780,6 +4824,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "linear",
                       "ldo"
@@ -4807,7 +4852,8 @@
                     "field": "output-adjust",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "polarity",
@@ -4889,7 +4935,8 @@
                     "field": "reference-type",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "temperature-coefficient",
@@ -4901,7 +4948,8 @@
                     "field": "output-adjust",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "input-voltage",
@@ -4950,6 +4998,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Topology",
                     "values": [
                       "buck",
                       "boost",
@@ -5008,7 +5057,8 @@
                     "field": "output-adjust",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "channels",
@@ -5042,6 +5092,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Topology",
                     "values": [
                       "buck",
                       "boost",
@@ -5134,6 +5185,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Topology",
                     "values": [
                       "flyback",
                       "buck",
@@ -5225,13 +5277,15 @@
                     "field": "cell-config",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Cells"
                   },
                   {
                     "field": "cells",
                     "level": "identifying",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Cell Count"
                   },
                   {
                     "field": "output-current",
@@ -5290,6 +5344,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "protection",
                       "fuel-gauge",
@@ -5316,13 +5371,15 @@
                     "field": "cell-config",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Cells"
                   },
                   {
                     "field": "cells",
                     "level": "identifying",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Cell Count"
                   },
                   {
                     "field": "package",
@@ -5366,7 +5423,8 @@
                     "field": "supervisor-type",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "threshold-voltage",
@@ -5379,6 +5437,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "open-drain",
                       "push-pull"
@@ -5471,13 +5530,15 @@
                     "field": "load-switch-type",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "gate-driver-type",
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Configuration",
                     "values": [
                       "high-side",
                       "low-side"
@@ -5520,7 +5581,8 @@
                     "field": "power-path-type",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "input-voltage",
@@ -5582,7 +5644,8 @@
                     "field": "gate-driver-type",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Configuration"
                   },
                   {
                     "field": "peak-current",
@@ -5689,6 +5752,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Topology",
                     "values": [
                       "linear",
                       "buck",
@@ -5758,7 +5822,8 @@
                     "field": "motor-driver-type",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "output-current",
@@ -5846,7 +5911,8 @@
                     "field": "poe-role",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Role"
                   },
                   {
                     "field": "internal-switch",
@@ -5896,7 +5962,8 @@
                     "field": "pfc-mode",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Mode"
                   },
                   {
                     "field": "package",
@@ -5935,6 +6002,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "current-monitor",
                       "current-regulator",
@@ -6059,6 +6127,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "open-drain",
@@ -6102,6 +6171,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "buffer",
                       "transceiver"
@@ -6124,6 +6194,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "open-drain",
@@ -6178,6 +6249,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "flip-flop",
                       "latch"
@@ -6187,7 +6259,8 @@
                     "field": "flip-flop-type",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "logic-family",
@@ -6212,6 +6285,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "tri-state",
@@ -6223,7 +6297,8 @@
                     "field": "trigger-edge",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Trigger"
                   },
                   {
                     "field": "elements",
@@ -6274,7 +6349,8 @@
                     "field": "shift-function",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Function"
                   },
                   {
                     "field": "bits",
@@ -6299,6 +6375,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "tri-state",
@@ -6345,7 +6422,8 @@
                     "field": "counter-type",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "bits",
@@ -6369,7 +6447,8 @@
                     "field": "count-direction",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Direction"
                   },
                   {
                     "field": "timing",
@@ -6381,7 +6460,8 @@
                     "field": "trigger-edge",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Trigger"
                   },
                   {
                     "field": "frequency",
@@ -6432,6 +6512,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "mux",
                       "decoder",
@@ -6443,7 +6524,8 @@
                     "field": "mux-circuit",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Configuration"
                   },
                   {
                     "field": "logic-family",
@@ -6518,13 +6600,15 @@
                     "field": "signal-direction",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Direction"
                   },
                   {
                     "field": "output-stage",
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "open-drain",
@@ -6578,7 +6662,8 @@
                     "field": "multivibrator-mode",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Mode"
                   },
                   {
                     "field": "logic-family",
@@ -6640,7 +6725,8 @@
                     "field": "logic-function",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Function"
                   },
                   {
                     "field": "logic-family",
@@ -6703,13 +6789,15 @@
                 "field": "memory-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "memory-size",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "interface",
@@ -6820,7 +6908,8 @@
                     "field": "adc-input",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Input"
                   },
                   {
                     "field": "reference-source",
@@ -6882,7 +6971,8 @@
                     "field": "dac-output",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "settling-time",
@@ -6961,13 +7051,15 @@
                     "field": "memory-retention",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Memory"
                   },
                   {
                     "field": "digipot-config",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Configuration"
                   },
                   {
                     "field": "taper",
@@ -7040,7 +7132,8 @@
                     "field": "filter-response",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Response"
                   },
                   {
                     "field": "filter-order",
@@ -7108,6 +7201,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "rs-485",
                       "rs-232",
@@ -7146,7 +7240,8 @@
                     "field": "transceiver-role",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Role"
                   },
                   {
                     "field": "data-rate",
@@ -7185,6 +7280,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Function",
                     "values": [
                       "usb-serial",
                       "usb-bridge",
@@ -7286,6 +7382,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "push-pull",
                       "open-drain"
@@ -7333,7 +7430,8 @@
                     "field": "mux-circuit",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Configuration"
                   },
                   {
                     "field": "channels",
@@ -7413,7 +7511,8 @@
                     "field": "buffer-type",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "interface",
@@ -7473,7 +7572,8 @@
                     "field": "serdes-function",
                     "level": "identifying",
                     "role": "title",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Function"
                   },
                   {
                     "field": "data-rate",
@@ -7596,7 +7696,8 @@
                     "field": "display-drive",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Display"
                   },
                   {
                     "field": "interface",
@@ -7862,7 +7963,8 @@
                     "field": "oscillator-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "package",
@@ -7936,7 +8038,8 @@
                     "field": "oscillator-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "frequency",
@@ -8180,6 +8283,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "transceiver",
                       "receiver",
@@ -8221,7 +8325,8 @@
                     "field": "rx-sensitivity",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Sensitivity"
                   },
                   {
                     "field": "interface",
@@ -8352,7 +8457,8 @@
                     "field": "rf-switch-topology",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Topology"
                   },
                   {
                     "field": "impedance",
@@ -8453,7 +8559,8 @@
                     "field": "rfid-role",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Role"
                   },
                   {
                     "field": "rfid-standard",
@@ -8905,6 +9012,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "ir",
                   "uv"
@@ -9143,6 +9251,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "7-segment",
                   "14-segment",
@@ -9340,6 +9449,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "led",
                   "neon",
@@ -9483,6 +9593,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "lens"
               },
               {
@@ -9580,7 +9691,8 @@
                 "field": "lamp-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "lamp-base",
@@ -9632,6 +9744,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Output",
                 "values": [
                   "transistor",
                   "darlington",
@@ -9684,6 +9797,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Input",
                 "default": "dc"
               },
               {
@@ -9775,6 +9889,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "default": "triac",
                 "values": [
                   "triac",
@@ -9861,6 +9976,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "ntc",
                       "ptc"
@@ -10165,6 +10281,7 @@
                     "level": "descriptive",
                     "role": "none",
                     "filterable": true,
+                    "label": "Type",
                     "default": "ic",
                     "values": [
                       "ic",
@@ -10236,7 +10353,8 @@
                     "field": "sensor-output",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "supply-voltage",
@@ -10541,6 +10659,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "ambient",
                       "color",
@@ -10693,6 +10812,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "slot",
                       "reflective"
@@ -10703,6 +10823,7 @@
                     "level": "identifying",
                     "role": "details",
                     "filterable": true,
+                    "label": "Output",
                     "values": [
                       "transistor",
                       "darlington",
@@ -10765,7 +10886,8 @@
                     "field": "imager-type",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Type"
                   },
                   {
                     "field": "pixel-array",
@@ -10974,6 +11096,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "gyroscope",
                       "imu"
@@ -11081,6 +11204,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "tilt",
                       "vibration"
@@ -11090,7 +11214,8 @@
                     "field": "sensor-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "angle-range",
@@ -11187,6 +11312,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "default": "mechanical"
                   },
                   {
@@ -11223,7 +11349,8 @@
                     "field": "sensor-output",
                     "level": "descriptive",
                     "role": "none",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "supply-voltage",
@@ -11267,13 +11394,15 @@
                     "field": "position-kind",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Measures"
                   },
                   {
                     "field": "position-technology",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Technology"
                   },
                   {
                     "field": "interface",
@@ -11406,6 +11535,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "switch",
                       "latch",
@@ -11417,13 +11547,15 @@
                     "field": "magnetic-polarity",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Polarity"
                   },
                   {
                     "field": "sensor-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "package",
@@ -11616,7 +11748,8 @@
                     "field": "ultrasonic-role",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Role"
                   },
                   {
                     "field": "diameter",
@@ -11668,6 +11801,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "tof",
                       "ir"
@@ -11710,6 +11844,7 @@
                     "level": "identifying",
                     "role": "title",
                     "filterable": true,
+                    "label": "Type",
                     "values": [
                       "inductive",
                       "capacitive"
@@ -11725,7 +11860,8 @@
                     "field": "sensor-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "normal-state",
@@ -11797,7 +11933,8 @@
                     "field": "sensor-output",
                     "level": "identifying",
                     "role": "details",
-                    "filterable": true
+                    "filterable": true,
+                    "label": "Output"
                   },
                   {
                     "field": "package",
@@ -11994,7 +12131,8 @@
                 "field": "fitting-thread",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Thread"
               },
               {
                 "field": "accuracy",
@@ -12086,7 +12224,8 @@
                 "field": "current-sensor-type",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "ac-dc",
@@ -12104,7 +12243,8 @@
                 "field": "current-direction",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Direction"
               },
               {
                 "field": "isolation-voltage",
@@ -12212,7 +12352,8 @@
                 "field": "gas-sensor-technology",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Technology"
               },
               {
                 "field": "interface",
@@ -12302,13 +12443,15 @@
                 "field": "load-capacity",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Capacity"
               },
               {
                 "field": "force-sensor-type",
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "fsr",
                   "load-cell",
@@ -12326,7 +12469,8 @@
                 "field": "sensor-output",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "accuracy",
@@ -12413,13 +12557,15 @@
                 "field": "touch-sensor-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "sensor-output",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "channels",
@@ -12469,7 +12615,8 @@
                 "field": "sensor-output",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "normal-state",
@@ -12481,7 +12628,8 @@
                 "field": "fitting-thread",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Thread"
               },
               {
                 "field": "material",
@@ -12537,13 +12685,15 @@
                 "field": "fitting-thread",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Thread"
               },
               {
                 "field": "sensor-output",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "supply-voltage",
@@ -12933,7 +13083,8 @@
                 "field": "ssr-output",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               },
               {
                 "field": "voltage-rating",
@@ -13038,7 +13189,8 @@
                 "field": "ssr-output",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Output"
               }
             ],
             "words": [
@@ -13110,7 +13262,8 @@
                 "field": "tact-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "height",
@@ -13262,6 +13415,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "default": "standard"
               },
               {
@@ -13338,6 +13492,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "toggle",
                 "values": [
                   "toggle",
@@ -13348,7 +13503,8 @@
                 "field": "switch-positions",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "current-rating",
@@ -13432,7 +13588,8 @@
                 "field": "switch-positions",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "current-rating",
@@ -13549,7 +13706,8 @@
                 "field": "switch-positions",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "pitch",
@@ -13611,6 +13769,7 @@
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
+                "label": "Style",
                 "default": "slide"
               },
               {
@@ -13791,7 +13950,8 @@
                 "field": "switch-positions",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Function"
               },
               {
                 "field": "poles",
@@ -13880,13 +14040,15 @@
                 "field": "limit-actuator",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Actuator"
               },
               {
                 "field": "micro-switch-size",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "circuit",
@@ -14008,6 +14170,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Body",
                 "default": "glass"
               }
             ]
@@ -14037,7 +14200,8 @@
                 "field": "keyboard-switch-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "keyboard-stem",
@@ -14077,13 +14241,15 @@
                 "field": "navigation-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "sensor-output",
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Output",
                 "values": [
                   "analog",
                   "digital"
@@ -14208,7 +14374,8 @@
                 "field": "fits-switch",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Fits"
               },
               {
                 "field": "type-number",
@@ -14302,6 +14469,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "active",
                   "passive"
@@ -14318,7 +14486,8 @@
                 "field": "sound-technology",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Technology"
               },
               {
                 "field": "mounting",
@@ -14426,6 +14595,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "general-purpose"
               },
               {
@@ -14476,6 +14646,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Technology",
                 "default": "magnetic"
               },
               {
@@ -14508,13 +14679,15 @@
                 "field": "mic-sensitivity",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Sensitivity"
               },
               {
                 "field": "mic-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "interface",
@@ -14618,7 +14791,8 @@
                 "field": "fuse-speed",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Speed"
               },
               {
                 "field": "voltage-rating",
@@ -14642,13 +14816,15 @@
                 "field": "fuse-body",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Body"
               },
               {
                 "field": "fuse-class",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Class"
               },
               {
                 "field": "operating-temperature",
@@ -14699,7 +14875,8 @@
                 "field": "fuse-speed",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Speed"
               },
               {
                 "field": "operating-temperature",
@@ -14874,7 +15051,8 @@
                 "field": "fuse-holder-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "current-rating",
@@ -14919,7 +15097,8 @@
                 "field": "breaker-type",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "poles",
@@ -14977,7 +15156,8 @@
                 "field": "tvs-direction",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Direction"
               },
               {
                 "field": "package",
@@ -15086,6 +15266,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Type",
                 "default": "zener"
               },
               {
@@ -15175,7 +15356,8 @@
                 "field": "tvs-direction",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Direction"
               },
               {
                 "field": "clamping-voltage",
@@ -15425,7 +15607,8 @@
                 "field": "spd-form",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true
+                "filterable": true,
+                "label": "Form"
               }
             ],
             "words": [
@@ -15462,7 +15645,8 @@
                 "field": "antenna-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "connector-family",
@@ -15488,7 +15672,8 @@
                 "field": "antenna-gain",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Gain"
               },
               {
                 "field": "mounting",
@@ -15520,7 +15705,8 @@
                 "field": "filter-technology",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Technology"
               },
               {
                 "field": "filter-type",
@@ -15613,6 +15799,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "attenuator",
                   "terminator"
@@ -15715,6 +15902,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "balun",
                   "coupler",
@@ -15817,6 +16005,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "circulator",
                   "isolator"
@@ -15874,7 +16063,8 @@
                 "field": "box-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "shield-type",
@@ -15942,13 +16132,15 @@
                 "field": "emi-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "gasket-profile",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Profile"
               },
               {
                 "field": "material",
@@ -16017,7 +16209,8 @@
                 "field": "rfid-style",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Style"
               },
               {
                 "field": "chip",
@@ -16042,6 +16235,7 @@
                 "level": "descriptive",
                 "role": "none",
                 "filterable": true,
+                "label": "Power",
                 "default": "passive"
               }
             ],

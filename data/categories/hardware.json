@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "position": 6,
   "renamed": {
     "brackets-din-rail": "brackets"
@@ -90,7 +90,8 @@
                 "field": "fastener-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -218,7 +219,8 @@
                 "field": "fastener-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -284,7 +286,8 @@
                 "field": "shoulder-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "shoulder-diameter",
@@ -351,7 +354,8 @@
                 "field": "fastener-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -371,6 +375,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "rod"
               },
               {
@@ -415,7 +420,8 @@
                 "field": "fastener-size",
                 "level": "identifying",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -447,7 +453,8 @@
                 "field": "eye-bolt-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "inside-diameter",
@@ -500,14 +507,15 @@
                 "field": "gauge-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "screw-gauge",
                 "level": "required",
                 "role": "none",
                 "filterable": true,
-                "label": "Size",
+                "label": "Gauge",
                 "values": [
                   "2",
                   "3",
@@ -547,6 +555,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "sheet-metal"
               },
               {
@@ -629,7 +638,8 @@
                 "field": "gauge-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "screw-gauge",
@@ -929,7 +939,8 @@
                 "field": "fastener-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -949,6 +960,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "heat-set"
               },
               {
@@ -1000,7 +1012,8 @@
                 "field": "fastener-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "thread-size",
@@ -1019,13 +1032,15 @@
                 "field": "standoff-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "standoff-shape",
                 "level": "descriptive",
                 "role": "details",
                 "filterable": true,
+                "label": "Shape",
                 "default": "hex"
               },
               {
@@ -1167,7 +1182,8 @@
                 "field": "diameter-length",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "diameter",
@@ -1187,6 +1203,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "blind"
               },
               {
@@ -1194,6 +1211,7 @@
                 "level": "identifying",
                 "role": "details",
                 "filterable": true,
+                "label": "Head",
                 "default": "dome"
               },
               {
@@ -1255,7 +1273,8 @@
                 "field": "diameter-length",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "diameter",
@@ -1274,7 +1293,8 @@
                 "field": "pin-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "material",
@@ -1317,7 +1337,8 @@
                 "field": "retaining-ring-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "material",
@@ -1358,7 +1379,8 @@
                 "field": "diameter-length",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "diameter",
@@ -1377,7 +1399,8 @@
                 "field": "anchor-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "screw-gauge",
@@ -1446,13 +1469,15 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "common"
               },
               {
                 "field": "nail-size",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "material",
@@ -1511,7 +1536,8 @@
                 "field": "outline-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "width",
@@ -1532,6 +1558,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "butt"
               },
               {
@@ -1607,7 +1634,8 @@
                 "field": "latch-type",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Type"
               },
               {
                 "field": "keyed",
@@ -1670,6 +1698,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "pull"
               },
               {
@@ -1747,7 +1776,8 @@
                 "field": "knob-style",
                 "level": "identifying",
                 "role": "title",
-                "filterable": true
+                "filterable": true,
+                "label": "Style"
               },
               {
                 "field": "shaft-diameter",
@@ -1770,7 +1800,8 @@
                 "field": "knob-mounting",
                 "level": "descriptive",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Mounting"
               },
               {
                 "field": "color",
@@ -1846,7 +1877,8 @@
                 "field": "diameter-height",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "diameter",
@@ -1865,13 +1897,15 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "adhesive-bumper"
               },
               {
                 "field": "bumper-shape",
                 "level": "identifying",
                 "role": "details",
-                "filterable": true
+                "filterable": true,
+                "label": "Shape"
               },
               {
                 "field": "material",
@@ -1942,7 +1976,8 @@
                 "field": "outline-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "width",
@@ -1961,6 +1996,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "values": [
                   "angle",
                   "corner-brace",
@@ -2003,7 +2039,8 @@
                 "field": "outline-size",
                 "level": "required",
                 "role": "key",
-                "filterable": true
+                "filterable": true,
+                "label": "Size"
               },
               {
                 "field": "width",
@@ -2023,6 +2060,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Profile",
                 "default": "top-hat"
               },
               {
@@ -2096,6 +2134,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "hole-plug"
               },
               {
@@ -2164,6 +2203,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "worm"
               },
               {
@@ -2212,6 +2252,7 @@
                 "level": "identifying",
                 "role": "title",
                 "filterable": true,
+                "label": "Type",
                 "default": "pair"
               },
               {

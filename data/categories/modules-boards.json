@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "position": 1,
   "category": {
     "key": "modules-boards",
@@ -143,7 +143,8 @@
             "field": "board-type",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           }
         ]
       },
@@ -274,19 +275,22 @@
             "field": "expansion-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "fits-platform",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Fits"
           },
           {
             "field": "board-function",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Function"
           },
           {
             "field": "chip",
@@ -475,7 +479,8 @@
             "field": "camera-lens",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Lens"
           },
           {
             "field": "fits-platform",
@@ -578,7 +583,8 @@
             "field": "rx-sensitivity",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Sensitivity"
           },
           {
             "field": "supply-voltage",
@@ -641,7 +647,8 @@
             "field": "rx-sensitivity",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Sensitivity"
           },
           {
             "field": "supply-voltage",
@@ -687,13 +694,15 @@
             "field": "display-resolution",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Resolution"
           },
           {
             "field": "display-tech",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "display-size",
@@ -774,7 +783,8 @@
             "field": "input-module-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "interface",
@@ -839,6 +849,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "strip"
           },
           {
@@ -919,7 +930,8 @@
             "field": "motor-driver-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "output-current",
@@ -939,7 +951,8 @@
             "field": "driver-form",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Form"
           },
           {
             "field": "channels",
@@ -1002,7 +1015,8 @@
             "field": "trigger-level",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Trigger"
           },
           {
             "field": "isolated",
@@ -1050,7 +1064,8 @@
             "field": "audio-module-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "output-power",
@@ -1068,7 +1083,8 @@
             "field": "amplifier-class",
             "level": "descriptive",
             "role": "none",
-            "filterable": true
+            "filterable": true,
+            "label": "Class"
           },
           {
             "field": "supply-voltage",
@@ -1118,7 +1134,8 @@
             "field": "interface-function",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Function"
           },
           {
             "field": "logic-voltage",
@@ -1184,7 +1201,8 @@
             "field": "meter-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "display-digits",
@@ -1246,7 +1264,8 @@
             "field": "programmer-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "programmer-target",
@@ -1294,6 +1313,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "values": [
               "perfboard",
               "stripboard",
@@ -1350,6 +1370,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "board"
           }
         ],
@@ -1376,13 +1397,15 @@
             "field": "storage-capacity",
             "level": "required",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Capacity"
           },
           {
             "field": "card-type",
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "microsd"
           },
           {

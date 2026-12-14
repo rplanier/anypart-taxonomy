@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "fields": [
+    { "key": "material", "label": "Material", "type": "choice", "list": "material", "values": [{ "key": "wood", "label": "Wood" }] },
+    { "key": "finish", "label": "Finish", "type": "choice", "list": "ghost" },
+    { "key": "length", "label": "Length", "type": "number", "list": "material" },
+    { "key": "size", "label": "Size", "type": "text" },
+    { "key": "bearing-size", "label": "size", "type": "text" },
+    { "key": "thread", "label": "Thread", "type": "text" }
+  ]
+}

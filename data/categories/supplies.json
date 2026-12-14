@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "position": 10,
   "category": {
     "key": "supplies",
@@ -33,6 +33,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Form",
             "default": "wire",
             "values": [
               "wire",
@@ -44,7 +45,8 @@
             "field": "solder-diameter",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Diameter"
           },
           {
             "field": "flux-type",
@@ -107,7 +109,8 @@
             "field": "flux-form",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Form"
           }
         ]
       },
@@ -176,7 +179,8 @@
             "field": "adhesive-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "diameter",
@@ -213,13 +217,15 @@
             "field": "tape-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "tape-adhesive",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Adhesive"
           },
           {
             "field": "color",
@@ -285,7 +291,8 @@
             "field": "lubricant-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           }
         ]
       },
@@ -315,6 +322,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "sheet"
           },
           {
@@ -327,7 +335,8 @@
             "field": "sheet-size",
             "level": "descriptive",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "diameter",
@@ -373,7 +382,8 @@
             "field": "cleaning-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "esd-safe",
@@ -408,13 +418,15 @@
             "field": "chemical-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "coating-chemistry",
             "level": "identifying",
             "role": "details",
-            "filterable": true
+            "filterable": true,
+            "label": "Chemistry"
           },
           {
             "field": "color",
@@ -441,7 +453,8 @@
             "field": "outline-size",
             "level": "identifying",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "width",
@@ -459,7 +472,8 @@
             "field": "label-type",
             "level": "identifying",
             "role": "title",
-            "filterable": true
+            "filterable": true,
+            "label": "Type"
           },
           {
             "field": "for-use-with",
@@ -515,7 +529,8 @@
             "field": "outline-size",
             "level": "identifying",
             "role": "key",
-            "filterable": true
+            "filterable": true,
+            "label": "Size"
           },
           {
             "field": "width",
@@ -534,6 +549,7 @@
             "level": "identifying",
             "role": "title",
             "filterable": true,
+            "label": "Type",
             "default": "zip"
           },
           {
