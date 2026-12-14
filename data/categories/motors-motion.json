@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "position": 5,
   "category": {
     "key": "motors-motion",
@@ -16,7 +16,7 @@
             "level": "descriptive",
             "role": "none",
             "filterable": true,
-            "label": "Voltage"
+            "label": "Voltage Rating"
           }
         ],
         "children": [
@@ -100,8 +100,7 @@
                 "field": "voltage-rating",
                 "level": "descriptive",
                 "role": "none",
-                "filterable": true,
-                "label": "Rated Voltage"
+                "filterable": true
               },
               {
                 "field": "dc-resistance",

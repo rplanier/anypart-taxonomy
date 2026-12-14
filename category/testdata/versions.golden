@@ -5,7 +5,7 @@ data/categories/framing-enclosures.json 8 cb52acc3bc4c70bd
 data/categories/hardware.json 13 64aeff8639748629
 data/categories/materials.json 7 50d977141a00b7d6
 data/categories/modules-boards.json 10 e576f2329a84319d
-data/categories/motors-motion.json 6 da9e368604e23487
+data/categories/motors-motion.json 7 df595e90cd512216
 data/categories/other.json 2 550838d13938e9d7
 data/categories/power.json 12 9a43b764059967a6
 data/categories/printing-cnc.json 6 557d5c46d2650d8f
